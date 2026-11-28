@@ -129,3 +129,32 @@ def test_invalid_action_raises_error():
 
     with pytest.raises(ValueError):
         env.step(3)
+
+
+def test_target_action_sets_exact_worker_count_and_normalizes_observation():
+    env = InferenceScalingEnv(workloads=[WORKLOAD], calibration=CALIBRATION,
+                              target_actions=True, normalized_observation=True)
+    observation, _ = env.reset(seed=1)
+    assert env.action_space.n == 10
+    assert observation[2] == pytest.approx(10 / 120)
+    assert observation[3] == pytest.approx(0.1)
+
+    _, _, _, _, info = env.step(4)
+    assert info['action'] == ('target', 5)
+    assert info['workers'] == 5
+    assert info['applied_scaling_changes'] == 4
+
+
+def test_noisy_environment_repeats_with_same_seed():
+    env = InferenceScalingEnv(workloads=[WORKLOAD], calibration=CALIBRATION,
+                              service_time_std_seconds=0.01)
+
+    def run():
+        env.reset(seed=7)
+        rewards = []
+        for _ in range(5):
+            _, reward, _, _, _ = env.step(env.KEEP_CAPACITY)
+            rewards.append(reward)
+        return rewards, env.simulator.latencies_seconds
+
+    assert run() == run()

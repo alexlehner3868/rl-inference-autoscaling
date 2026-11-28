@@ -1,0 +1,13 @@
+{
+  "schema_version": 4,
+  "source_summary": "summary.json",
+  "batch_size": 1,
+  "service_time_mean_seconds": 0.11784851516200837,
+  "service_time_p95_seconds": 0.13324826925818342,
+  "startup_mean_seconds": 3.692608199978713,
+  "startup_p95_seconds": 5.028353338362649,
+  "worker_capacity_fps": 8.485469660990493,
+  "worker_memory_peak_bytes": 1241399296,
+  "includes_video_decode": false,
+  "memory_caveat": "Process RSS alone does not describe GPU memory limits."
+}

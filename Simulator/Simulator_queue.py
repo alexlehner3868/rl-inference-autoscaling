@@ -6,6 +6,7 @@ from datetime import datetime
 from pathlib import Path
 import csv
 import json
+import random
 
 
 def calculate_reward(on_time, failed, worker_seconds, scaling_changes, *,
@@ -21,7 +22,9 @@ class SimulatorConfig:
     camera_fps: float = 10.0
     
     service_seconds: float = 0.07197132544888889 # Measured CPU means from profiling
+    service_time_std_seconds: float = 0.0125 # See results/calibration/rayserve_live_timing_estimates.json
     startup_seconds: float = 2.3057613082 # Measured CPU means from profiling
+    startup_time_std_seconds: float = 0.5 # See results/calibration/rayserve_live_timing_estimates.json
     deadline_seconds: float = 1.0
     decision_seconds: float = 1.0
     tick_seconds: float = 0.001
@@ -34,8 +37,11 @@ class SimulatorConfig:
 
 
 class Simulator:
-    def __init__(self, config=None):
+    def __init__(self, config=None, seed=0):
         self.config = config or SimulatorConfig()
+        self.seed = seed
+        self.random = random.Random(seed)
+        self.startup_random = random.Random(f"{seed}:startup" if seed is not None else None)
 
 
         if not (1 <= self.config.min_serving_workers <= self.config.initial_workers):
@@ -54,6 +60,9 @@ class Simulator:
             self.config.queue_capacity_frames) <= 0:
 
             raise ValueError("Times, frame rate, and queue capacity must be positive")
+
+        if self.config.service_time_std_seconds < 0 or self.config.startup_time_std_seconds < 0:
+            raise ValueError("Service and startup time spreads must be nonnegative")
 
         def ticks(seconds):
             return max(1, round(seconds / self.config.tick_seconds))
@@ -90,6 +99,18 @@ class Simulator:
     # define a New worker with ready_at, finish_at, frame, and retiring attributes
     def _new_worker(self, ready_at):
         return {"ready_at": ready_at,"finish_at": None,"frame": None,"retiring": False}
+
+    def _sample_service_ticks(self):
+        if self.config.service_time_std_seconds == 0:
+            return self.service_ticks
+        seconds = self.random.gauss(self.config.service_seconds, self.config.service_time_std_seconds)
+        return max(1, round(seconds / self.config.tick_seconds))
+
+    def _sample_startup_ticks(self):
+        if self.config.startup_time_std_seconds == 0:
+            return self.startup_ticks
+        seconds = self.startup_random.gauss(self.config.startup_seconds, self.config.startup_time_std_seconds)
+        return max(1, round(seconds / self.config.tick_seconds))
     
     # Defines what happens with each action: hold, add, or remove workers. Returns True if the action was applied, False otherwise.
     def _scale(self, action):
@@ -100,7 +121,7 @@ class Simulator:
             # Starting and retiring workers still occupy allocations.
             if self.max_workers is not None and len(self.workers) >= self.max_workers:
                 return False
-            self.workers.append(self._new_worker(self.tick + self.startup_ticks))
+            self.workers.append(self._new_worker(self.tick + self._sample_startup_ticks()))
             return True
 
         if action == "remove":
@@ -170,7 +191,7 @@ class Simulator:
         # Finish frames whose processing ends now.
         for worker in self.workers[:]:
             if (worker["finish_at"] is not None and worker["finish_at"] <= now):
-                camera_id, arrival_tick = worker["frame"]
+                camera_id, arrival_tick, _ = worker["frame"]
                 latency = now - arrival_tick
                 self.latencies_seconds.append(latency * self.config.tick_seconds)
 
@@ -189,7 +210,7 @@ class Simulator:
 
         # A frame still waiting at its deadline is dropped.
         while (self.queue and now - self.queue[0][1] >= self.deadline_ticks):
-            camera_id, _ = self.queue.popleft()
+            camera_id, _, _ = self.queue.popleft()
             self.dropped_deadline += 1
             self.camera_stats[camera_id]["dropped_deadline"] += 1
 
@@ -202,8 +223,9 @@ class Simulator:
                 })
                 self.arrived += 1
                 camera["arrived"] += 1
+                service_ticks = self._sample_service_ticks()
                 if len(self.queue) < self.queue_capacity:
-                    self.queue.append((camera_id, now))
+                    self.queue.append((camera_id, now, service_ticks))
                 else:
                     self.dropped_full += 1
                     camera["dropped_full"] += 1
@@ -212,7 +234,7 @@ class Simulator:
         for worker in self.workers:
             if (self.queue and worker["ready_at"] <= now and worker["finish_at"] is None and not worker["retiring"]):
                 worker["frame"] = self.queue.popleft()
-                worker["finish_at"] = now + self.service_ticks
+                worker["finish_at"] = now + worker["frame"][2]
 
         # Record capacity changes 
         capacity = self._serving_workers() / (self.service_ticks * self.config.tick_seconds)
@@ -313,7 +335,8 @@ class Simulator:
             "total_reward": sum(row["reward"] for row in self.history) if "reward" in final else calculate_reward(
                 self.on_time, self.late + self.dropped_deadline + self.dropped_full,
                 self.worker_seconds, scaling_changes),
-            "configuration": asdict(self.config), "duration_seconds": final["time_seconds"],
+            "configuration": asdict(self.config), "service_noise_seed": self.seed,
+            "duration_seconds": final["time_seconds"],
             "effective_service_seconds": self.service_ticks * self.config.tick_seconds,
             "effective_startup_seconds": self.startup_ticks * self.config.tick_seconds,
             "arrived": self.arrived, "on_time": self.on_time, "late": self.late,
@@ -331,7 +354,9 @@ class Simulator:
                                   for t, rate in self.capacity_timeline],
             "notes": ["On-time percentage uses all arrived frames, including drops and unfinished work.",
                       "Latency statistics include completed frames only. No drain period is added.",
-                      "Capacity uses ready, non-retiring workers and the tick-rounded service time.",
+                      "Service times use the configured Gaussian spread at arrival and are rounded to at least one tick.",
+                      "New workers use the configured Gaussian startup spread and are ready after at least one tick.",
+                      "Capacity uses ready, non-retiring workers and the tick-rounded mean service time.",
                       "Starting workers consume worker-seconds but provide no serving capacity."],
         }
         (output / "summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")

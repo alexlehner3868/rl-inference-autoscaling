@@ -43,6 +43,10 @@ def train_variant(
     worker_cost: float,
     scaling_penalty: float,
     output: Path,
+    *,
+    normalize_observation: bool = False,
+    target_actions: bool = False,
+    service_noise_std_ms: float | None = None,
 ):
     config = VARIANTS[variant]
 
@@ -52,6 +56,9 @@ def train_variant(
         failed_frame_penalty=failed_frame_penalty,
         worker_cost=worker_cost,
         scaling_penalty=scaling_penalty,
+        normalize_observation=normalize_observation,
+        target_actions=target_actions,
+        service_noise_std_ms=service_noise_std_ms,
     )
 
     check_env(
@@ -93,6 +100,11 @@ def train_variant(
         "batch_size": 64,
         "buffer_size": 50000,
         "learning_starts": 1000,
+        "action_mode": "target_1_to_10" if target_actions else "delta_3",
+        "normalized_observation": normalize_observation or target_actions,
+        "service_noise_std_ms": env.service_time_std_seconds * 1000,
+        "startup_noise_std_seconds": env.startup_time_std_seconds,
+        "max_workers": env.max_workers,
     }
 
     metadata_path = output.with_suffix(
@@ -172,6 +184,9 @@ def main():
         type=Path,
         default=None,
     )
+    parser.add_argument('--normalize-observation', action='store_true')
+    parser.add_argument('--target-actions', action='store_true')
+    parser.add_argument('--service-noise-std-ms', type=float, default=None)
 
     args = parser.parse_args()
 
@@ -194,6 +209,9 @@ def main():
         worker_cost=args.worker_cost,
         scaling_penalty=args.scaling_penalty,
         output=output,
+        normalize_observation=args.normalize_observation,
+        target_actions=args.target_actions,
+        service_noise_std_ms=args.service_noise_std_ms,
     )
 
 

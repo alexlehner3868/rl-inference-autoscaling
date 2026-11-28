@@ -80,7 +80,8 @@ def train_rollout(model, callback):
     if model.num_timesteps > model.learning_starts:
         model.train(gradient_steps=model.gradient_steps, batch_size=model.batch_size)
 
-def train_two_dqn(total_timesteps=30000, seed=0, save_path=DEFAULT_MODEL_PATH, *, worker_cost=1.0):
+def train_two_dqn(total_timesteps=30000, seed=0, save_path=DEFAULT_MODEL_PATH, *, worker_cost=1.0,
+                  normalize_observation=False, target_actions=False, service_noise_std_ms=None):
     # Split the data into two distinct sets (one for each DQN)
     if total_timesteps <= 2000 or total_timesteps % 8:
         raise ValueError("Total timesteps must be a multiple of 8 greater than 2000")
@@ -88,9 +89,13 @@ def train_two_dqn(total_timesteps=30000, seed=0, save_path=DEFAULT_MODEL_PATH, *
 
     with ExitStack() as cleanup:
         # Create two training enviornments, each drawing from same pool of data but maintainng their own states
-        env_a = make_env("train", worker_cost=worker_cost)
+        env_a = make_env("train", worker_cost=worker_cost,
+                         normalize_observation=normalize_observation,
+                         target_actions=target_actions, service_noise_std_ms=service_noise_std_ms)
         cleanup.callback(env_a.close)
-        env_b = make_env("train", worker_cost=worker_cost)
+        env_b = make_env("train", worker_cost=worker_cost,
+                         normalize_observation=normalize_observation,
+                         target_actions=target_actions, service_noise_std_ms=service_noise_std_ms)
         cleanup.callback(env_b.close)
 
         # Create selector with the custom SelectingDQN class
@@ -136,6 +141,10 @@ def train_two_dqn(total_timesteps=30000, seed=0, save_path=DEFAULT_MODEL_PATH, *
             "failed_frame_penalty": env_a.failed_frame_penalty,
             "scaling_penalty": env_a.scaling_penalty,
             "max_workers": env_a.max_workers,
+            "action_mode": "target_1_to_10" if target_actions else "delta_3",
+            "normalized_observation": normalize_observation or target_actions,
+            "service_noise_std_ms": env_a.service_time_std_seconds * 1000,
+            "startup_noise_std_seconds": env_a.startup_time_std_seconds,
         }, indent=2) + "\n")
        
         return save_path
@@ -147,8 +156,16 @@ def main():
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--worker-cost", type=float, default=1.0)
     parser.add_argument("--output", type=Path, default=DEFAULT_MODEL_PATH)
+    parser.add_argument('--normalize-observation', action='store_true')
+    parser.add_argument('--target-actions', action='store_true')
+    parser.add_argument('--service-noise-std-ms', type=float, default=None)
     args = parser.parse_args()
-    print(f"Saved network A checkpoint to {train_two_dqn(args.timesteps, args.seed, args.output, worker_cost=args.worker_cost)}")
+    saved = train_two_dqn(args.timesteps, args.seed, args.output,
+                          worker_cost=args.worker_cost,
+                          normalize_observation=args.normalize_observation,
+                          target_actions=args.target_actions,
+                          service_noise_std_ms=args.service_noise_std_ms)
+    print(f"Saved network A checkpoint to {saved}")
 
 
 if __name__ == "__main__":

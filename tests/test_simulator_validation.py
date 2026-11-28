@@ -11,6 +11,82 @@ from Simulator.Simulator_queue import (
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
+def fixed_config(**settings):
+    return SimulatorConfig(service_time_std_seconds=0.0, startup_time_std_seconds=0.0, **settings)
+
+
+def test_service_time_noise_is_seeded_and_changes_frame_times():
+    config = SimulatorConfig(service_seconds=0.05, service_time_std_seconds=0.01,
+                             startup_seconds=0.2, decision_seconds=1.0)
+
+    def run(seed):
+        sim = Simulator(config, seed=seed)
+        for _ in range(3):
+            sim.step('hold', [0])
+        return sim.latencies_seconds
+
+    first = run(7)
+    assert first == run(7)
+    assert first != run(8)
+    assert len(set(first)) > 1
+    assert min(first) > 0
+
+
+def test_service_time_draws_do_not_depend_on_scaling_actions():
+    config = SimulatorConfig(service_seconds=0.05, service_time_std_seconds=0.01,
+                             startup_seconds=0.2, decision_seconds=1.0)
+    first = Simulator(config, seed=7)
+    second = Simulator(config, seed=7)
+    first_draws = []
+    second_draws = []
+    first_sample = first._sample_service_ticks
+    second_sample = second._sample_service_ticks
+
+    def record_first():
+        draw = first_sample()
+        first_draws.append(draw)
+        return draw
+
+    def record_second():
+        draw = second_sample()
+        second_draws.append(draw)
+        return draw
+
+    first._sample_service_ticks = record_first
+    second._sample_service_ticks = record_second
+    for _ in range(3):
+        first.step('hold', [0])
+        second.step('add', [0])
+    assert first_draws == second_draws
+
+
+def test_startup_time_noise_is_seeded_and_changes_worker_ready_times():
+    config = SimulatorConfig(startup_seconds=2.3, startup_time_std_seconds=0.2,
+                             decision_seconds=1.0, initial_workers=1, max_workers=5)
+
+    def run(seed):
+        sim = Simulator(config, seed=seed)
+        sim.step(('target', 5), [])
+        return [worker['ready_at'] for worker in sim.workers[1:]]
+
+    first = run(7)
+    assert first == run(7)
+    assert first != run(8)
+    assert len(set(first)) > 1
+    assert min(first) > 0
+
+
+def test_exact_target_counts_each_worker_change():
+    config = SimulatorConfig(initial_workers=1, max_workers=10,
+                             startup_seconds=0.2, decision_seconds=1.0)
+    sim = Simulator(config)
+    result = sim.step(('target', 5), [0])
+    assert result['workers'] == 5
+    assert result['applied_scaling_changes'] == 4
+    assert sim.action_counts['add'] == 4
+    assert result['worker_seconds'] == pytest.approx(5.0)
+
 CALIBRATION_FILE = (
     ROOT
     / "results"
@@ -39,12 +115,13 @@ def frame_accounting(sim):
     return accounted
 
 
-def test_default_service_and_startup_match_calibration():
+def test_default_means_match_calibration_and_spreads_are_larger():
     calibration = json.loads(
         CALIBRATION_FILE.read_text()
     )
 
     config = SimulatorConfig()
+    summary = json.loads((ROOT / 'results' / 'calibration' / 'summary.json').read_text())
 
     assert config.service_seconds == pytest.approx(
         calibration[
@@ -57,10 +134,12 @@ def test_default_service_and_startup_match_calibration():
             "startup_mean_seconds"
         ]
     )
+    assert config.service_time_std_seconds > summary['timings_ms']['service_ms']['std'] / 1000
+    assert config.startup_time_std_seconds > summary['startup_seconds']['std']
 
 
 def test_frame_accounting_is_conserved():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=10.0,
         service_seconds=0.1,
         startup_seconds=0.5,
@@ -95,7 +174,7 @@ def test_frame_accounting_is_conserved():
 
 
 def test_queue_stays_small_when_capacity_exceeds_demand():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=5.0,
         service_seconds=0.05,
         startup_seconds=0.5,
@@ -121,7 +200,7 @@ def test_queue_stays_small_when_capacity_exceeds_demand():
 
 
 def test_queue_builds_when_demand_exceeds_capacity():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=10.0,
         service_seconds=0.2,
         startup_seconds=0.5,
@@ -145,7 +224,7 @@ def test_queue_builds_when_demand_exceeds_capacity():
 
 
 def test_added_worker_respects_startup_delay():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=1.0,
         service_seconds=0.1,
         startup_seconds=2.0,
@@ -182,7 +261,7 @@ def test_added_worker_respects_startup_delay():
 
 
 def test_idle_worker_is_removed_immediately():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=1.0,
         service_seconds=0.1,
         startup_seconds=0.5,
@@ -210,7 +289,7 @@ def test_idle_worker_is_removed_immediately():
 
 
 def test_busy_worker_finishes_before_removal():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=10.0,
         service_seconds=1.0,
         startup_seconds=0.5,
@@ -252,7 +331,7 @@ def test_busy_worker_finishes_before_removal():
 
 
 def test_starting_workers_count_toward_worker_seconds():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=1.0,
         service_seconds=0.1,
         startup_seconds=2.0,
@@ -277,7 +356,7 @@ def test_starting_workers_count_toward_worker_seconds():
 
 
 def test_full_queue_drops_frames_without_losing_accounting():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=100.0,
         service_seconds=1.0,
         startup_seconds=0.5,
@@ -307,7 +386,7 @@ def test_full_queue_drops_frames_without_losing_accounting():
 
 
 def test_reported_capacity_matches_processing_time():
-    config = SimulatorConfig(
+    config = fixed_config(
         camera_fps=1.0,
         service_seconds=0.2,
         startup_seconds=0.5,

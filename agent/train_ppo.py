@@ -2,28 +2,29 @@
 import argparse
 import csv
 from pathlib import Path
-from random import seed
 from stable_baselines3 import PPO
 from stable_baselines3.common.env_checker import check_env
 import json
 from agent.ppo_observation import NormalizedPPOEnv, TargetPPOEnv
 from agent.train_dqn import make_env, load_workloads, load_calibration
 
-from agent.train_dqn import make_env
-
 root = Path(__file__).resolve().parent.parent
 default_output = root / 'results/models/ppo_autoscaler'
 validation_folder = root / 'results/ppo_validation'
-def make_ppo_env(split, worker_cost, normalized, target_actions=False):
+def make_ppo_env(split, worker_cost, normalized, target_actions=False, service_noise_std_ms=None):
+    settings = dict(workloads=load_workloads(split), calibration=load_calibration(),
+                    worker_cost=worker_cost,
+                    service_time_std_seconds=service_noise_std_ms / 1000 if service_noise_std_ms is not None else None)
     if target_actions:
-        return TargetPPOEnv(workloads=load_workloads(split),calibration=load_calibration(),worker_cost=worker_cost)
+        return TargetPPOEnv(**settings)
     if normalized:
-        return NormalizedPPOEnv(workloads=load_workloads(split),calibration=load_calibration(),worker_cost=worker_cost)
-    return make_env(split, worker_cost=worker_cost)
+        return NormalizedPPOEnv(**settings)
+    return make_env(split, worker_cost=worker_cost, service_noise_std_ms=service_noise_std_ms)
 # Train PPO
-def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, normalize_observation=False, target_actions=False):
+def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, normalize_observation=False,
+              target_actions=False, service_noise_std_ms=None):
     
-    env = make_ppo_env('train', worker_cost, normalize_observation, target_actions)
+    env = make_ppo_env('train', worker_cost, normalize_observation, target_actions, service_noise_std_ms)
     check_env(env, warn=True)
 
     model = PPO('MlpPolicy', env,
@@ -44,6 +45,8 @@ def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, nor
     settings = {'worker_cost': worker_cost, 'timesteps': timesteps, 'seed': seed, 'max_workers': env.max_workers}
     settings['normalized_observation'] = normalize_observation or target_actions
     settings['action_mode'] = ('target_1_to_10' if target_actions else 'delta_3')
+    settings['service_noise_std_ms'] = env.service_time_std_seconds * 1000
+    settings['startup_noise_std_seconds'] = env.startup_time_std_seconds
     with open(output.with_suffix('.json'), 'w') as f:
         json.dump(settings, f, indent=2)
     env.close()
@@ -51,12 +54,13 @@ def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, nor
     print('Model saved:', saved_path)
     return model
 # Test the trained PPO model on every validation workload
-def validate_ppo(model, output, worker_cost=1, normalize_observation=False, target_actions=False):
-    env = make_ppo_env('validation', worker_cost, normalize_observation, target_actions)
+def validate_ppo(model, output, worker_cost=1, normalize_observation=False, target_actions=False,
+                 service_noise_std_ms=None):
+    env = make_ppo_env('validation', worker_cost, normalize_observation, target_actions, service_noise_std_ms)
     workload_files = sorted((root / 'workloads/validation').glob('*.json'))
     all_results = []
     for i, file in enumerate(workload_files):
-        obs, info = env.reset(options={'workload_index': i})
+        obs, info = env.reset(seed=0, options={'workload_index': i})
         done = False
         while not done:
             action, _ = model.predict(obs, deterministic=True)
@@ -67,6 +71,7 @@ def validate_ppo(model, output, worker_cost=1, normalize_observation=False, targ
         average_workers = sim.worker_seconds / env.workload['duration_seconds']
         result = {
             'total_reward': env.total_reward,
+            'service_noise_seed': sim.seed,
             'workload': file.stem,
             'arrived': sim.arrived,
             'on_time': sim.on_time,
@@ -120,10 +125,22 @@ if __name__ == '__main__':
     parser.add_argument('--worker-cost', type=float, default=1.0)
     parser.add_argument('--normalize-observation', action='store_true')
     parser.add_argument('--target-actions', action='store_true')
+    parser.add_argument('--service-noise-std-ms', type=float, default=None)
     args = parser.parse_args()
     if args.eval_only:
+        metadata_file = Path(args.output).with_suffix('.json')
+        if metadata_file.exists():
+            settings = json.loads(metadata_file.read_text())
+            args.target_actions = settings.get('action_mode') == 'target_1_to_10'
+            args.normalize_observation = settings.get('normalized_observation', False)
+            args.service_noise_std_ms = settings.get('service_noise_std_ms')
         model = PPO.load(str(args.output))
+        expected_actions = 10 if args.target_actions else 3
+        if model.action_space.n != expected_actions:
+            parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
     else:
-        model = train_ppo(args.timesteps, args.seed, args.output, args.worker_cost, args.normalize_observation, target_actions=args.target_actions)
+        model = train_ppo(args.timesteps, args.seed, args.output, args.worker_cost, args.normalize_observation,
+                          target_actions=args.target_actions, service_noise_std_ms=args.service_noise_std_ms)
 
-    validate_ppo(model, args.output, args.worker_cost, args.normalize_observation, target_actions=args.target_actions)
+    validate_ppo(model, args.output, args.worker_cost, args.normalize_observation,
+                 target_actions=args.target_actions, service_noise_std_ms=args.service_noise_std_ms)

@@ -7,6 +7,7 @@ import numpy as np
 from gymnasium import spaces
 
 from Simulator.Simulator_queue import Simulator, SimulatorConfig, calculate_reward
+from agent.observation import normalize_observation
 
 
 class InferenceScalingEnv(gym.Env):
@@ -34,6 +35,10 @@ class InferenceScalingEnv(gym.Env):
         failed_frame_penalty: float = 2.0,
         worker_cost: float = 1.0,
         scaling_penalty: float = 0.25,
+        normalized_observation: bool = False,
+        target_actions: bool = False,
+        service_time_std_seconds: float | None = None,
+        startup_time_std_seconds: float | None = None,
     ):
         super().__init__()
 
@@ -51,8 +56,19 @@ class InferenceScalingEnv(gym.Env):
         self.failed_frame_penalty = failed_frame_penalty
         self.worker_cost = worker_cost
         self.scaling_penalty = scaling_penalty
+        self.normalized_observation = normalized_observation
+        self.target_actions = target_actions
+        self.service_time_std_seconds = (SimulatorConfig.service_time_std_seconds if service_time_std_seconds is None
+                                         else service_time_std_seconds)
+        self.startup_time_std_seconds = (SimulatorConfig.startup_time_std_seconds if startup_time_std_seconds is None
+                                         else startup_time_std_seconds)
 
-        self.action_space = spaces.Discrete(3)
+        if target_actions and max_workers is None:
+            raise ValueError("Target actions require a maximum worker count")
+
+        self.action_space = spaces.Discrete(max_workers if target_actions else 3)
+        if target_actions:
+            self.ACTIONS = {i: ("target", i + 1) for i in range(max_workers)}
 
         self.observation_space = spaces.Box(
             low=np.zeros(5, dtype=np.float32),
@@ -92,9 +108,11 @@ class InferenceScalingEnv(gym.Env):
             service_seconds=self.calibration[
                 "service_time_mean_seconds"
             ],
+            service_time_std_seconds=self.service_time_std_seconds,
             startup_seconds=self.calibration[
                 "startup_mean_seconds"
             ],
+            startup_time_std_seconds=self.startup_time_std_seconds,
             deadline_seconds=self.deadline_seconds,
             decision_seconds=self.workload["decision_seconds"],
             initial_workers=self.initial_workers,
@@ -103,10 +121,12 @@ class InferenceScalingEnv(gym.Env):
             queue_capacity_frames=self.queue_capacity_frames,
         )
 
-        self.simulator = Simulator(config)
+        noise_seed = int(self.np_random.integers(2**32)) if (self.service_time_std_seconds or self.startup_time_std_seconds) else None
+        self.simulator = Simulator(config, seed=noise_seed)
 
         return self._get_observation(), {
             "workload": self.workload.get("name", "unknown"),
+            "service_noise_seed": self.simulator.seed,
         }
 
     def step(self, action: int):
@@ -121,10 +141,7 @@ class InferenceScalingEnv(gym.Env):
         camera_ids = self._current_camera_ids()
         before = self._counters()
 
-        result = self.simulator.step(
-            self.ACTIONS[action],
-            camera_ids,
-        )
+        result = self.simulator.step(self.ACTIONS[action], camera_ids)
 
         after = self._counters()
 
@@ -243,7 +260,7 @@ class InferenceScalingEnv(gym.Env):
             * self.simulator.config.camera_fps
         )
 
-        return np.array(
+        observation = np.array(
             [
                 len(self.simulator.queue),
                 oldest_wait_time,
@@ -253,6 +270,7 @@ class InferenceScalingEnv(gym.Env):
             ],
             dtype=np.float32,
         )
+        return normalize_observation(observation) if self.normalized_observation else observation
 
     def _counters(self):
         return {

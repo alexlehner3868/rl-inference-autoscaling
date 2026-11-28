@@ -31,6 +31,9 @@ SEEDS = (0, 1, 2, 3, 4)
 TOTAL_STEPS = 61440
 METHODS = ("vanilla", "nstep", "dueling", "dueling_nstep", "two_dqn", "ppo")
 REWARD = dict(on_time_reward=1.0, failed_frame_penalty=2.0, worker_cost=1.0, scaling_penalty=0.25)
+NORMALIZE_OBSERVATION = True
+TARGET_ACTIONS = True
+SERVICE_NOISE_STD_MS = SimulatorConfig.service_time_std_seconds * 1000
 
 
 def totals(rows, latencies):
@@ -57,10 +60,11 @@ def evaluate(model, *, settings=None, output=None, controller="dqn"):
     calibration = load_calibration()
     for workload in load_workloads("validation"):
         options = {}
+        options['service_noise_std_ms'] = SERVICE_NOISE_STD_MS
         if settings is not None:
             method = settings["method"]
             if method == "fixed":
-                options = dict(action_selector=lambda sim, cameras: "hold",
+                options.update(action_selector=lambda sim, cameras: "hold",
                                initial_workers=settings["workers"])
             elif method == "predictive":
                 policy = PredictiveController(settings["window"], settings["scale_down_steps"])
@@ -69,6 +73,9 @@ def evaluate(model, *, settings=None, output=None, controller="dqn"):
                 policy = QueueThresholdController(settings["add_threshold"], settings["remove_threshold"],
                                                   settings["scale_down_steps"])
                 options["action_selector"] = policy.choose_action
+        else:
+            options['normalize_observation'] = NORMALIZE_OBSERVATION
+            options['target_actions'] = TARGET_ACTIONS
         row = evaluate_workload(model, workload, calibration, output=output, controller=controller, **options)
         latencies.extend(row.pop("latencies"))
         rows.append(row)
@@ -88,11 +95,17 @@ def train_model(task):
     model_path.parent.mkdir(parents=True, exist_ok=True)
     with (output / f"{name}.log").open("w") as log, redirect_stdout(log):
         if method == "two_dqn":
-            train_two_dqn(TOTAL_STEPS, seed, model_path, worker_cost=REWARD["worker_cost"])
+            train_two_dqn(TOTAL_STEPS, seed, model_path, worker_cost=REWARD["worker_cost"],
+                          normalize_observation=NORMALIZE_OBSERVATION, target_actions=TARGET_ACTIONS,
+                          service_noise_std_ms=SERVICE_NOISE_STD_MS)
         elif method == "ppo":
-            train_ppo(TOTAL_STEPS, seed, model_path)
+            train_ppo(TOTAL_STEPS, seed, model_path, worker_cost=REWARD['worker_cost'],
+                      normalize_observation=NORMALIZE_OBSERVATION, target_actions=TARGET_ACTIONS,
+                      service_noise_std_ms=SERVICE_NOISE_STD_MS)
         else:
-            train_variant(method, TOTAL_STEPS, seed, output=model_path, **REWARD)
+            train_variant(method, TOTAL_STEPS, seed, output=model_path,
+                          normalize_observation=NORMALIZE_OBSERVATION, target_actions=TARGET_ACTIONS,
+                          service_noise_std_ms=SERVICE_NOISE_STD_MS, **REWARD)
     algorithm = PPO if method == "ppo" else DQN
     model = algorithm.load(model_path)
     actual_steps = model.num_timesteps * (2 if method == "two_dqn" else 1)
@@ -101,7 +114,9 @@ def train_model(task):
     metadata_path = model_path.with_suffix(".json")
     metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
     metadata.update(method=method, seed=seed, total_timesteps=actual_steps, reward=REWARD,
-                    max_workers=SimulatorConfig.max_workers, simulator_configuration=vars(SimulatorConfig()))
+                    max_workers=SimulatorConfig.max_workers,
+                    simulator_configuration={**vars(SimulatorConfig()),
+                                             'service_time_std_seconds': SERVICE_NOISE_STD_MS / 1000})
     metadata_path.write_text(json.dumps(metadata, indent=2) + "\n")
     overall, rows = evaluate(model)
     result = dict(method=method, seed=seed, model_path=str(model_path.relative_to(ROOT)), **overall)
@@ -200,9 +215,13 @@ def main():
         "total_steps_per_run": TOTAL_STEPS, "seeds": SEEDS,
         "training_split": "train", "selection_split": "validation",
         "selection_metric": "total_reward", "test_workloads_used": False,
+        "normalized_observation": NORMALIZE_OBSERVATION,
+        "service_noise_std_ms": SERVICE_NOISE_STD_MS,
+        "startup_noise_std_seconds": SimulatorConfig.startup_time_std_seconds,
         "observation_order": ["queue_length", "oldest_wait_seconds", "demand_fps",
                               "serving_workers", "starting_workers"],
-        "actions": {0: "remove", 1: "hold", 2: "add"},
+        "actions": {i: f"target_{i + 1}" for i in range(SimulatorConfig.max_workers)} if TARGET_ACTIONS
+                   else {0: "remove", 1: "hold", 2: "add"},
     }, indent=2) + "\n")
     tasks = [(output, method, seed) for method, seed in product(METHODS, SEEDS)]
     results = []

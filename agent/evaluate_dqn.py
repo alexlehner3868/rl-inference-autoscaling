@@ -18,15 +18,20 @@ MODEL_PATH = ROOT / "results" / "models" / "dqn_autoscaler_30k.zip"
 
 
 def evaluate_workload(model, workload, calibration, output=None, controller="dqn", *,
-                      action_selector=None, initial_workers=1):
+                      action_selector=None, initial_workers=1, normalize_observation=False,
+                      target_actions=False, service_noise_std_ms=None):
     env = InferenceScalingEnv(
         workloads=[workload],
         calibration=calibration,
         initial_workers=initial_workers,
+        normalized_observation=normalize_observation or target_actions,
+        target_actions=target_actions,
+        service_time_std_seconds=service_noise_std_ms / 1000 if service_noise_std_ms is not None else None,
     )
 
     observation, _ = env.reset(seed=0)
     terminated = False
+    zero_demand_additions = 0
 
     while not terminated:
         if action_selector is None:
@@ -35,9 +40,13 @@ def evaluate_workload(model, workload, calibration, output=None, controller="dqn
             name = action_selector(env.simulator, env._current_camera_ids())
             action = next(index for index, value in env.ACTIONS.items() if value == name)
 
+        no_demand = not env._current_camera_ids()
+        adds_before = env.simulator.action_counts['add']
         observation, _, terminated, _, _ = env.step(
             int(action)
         )
+        if no_demand:
+            zero_demand_additions += env.simulator.action_counts['add'] - adds_before
 
     sim = env.simulator
     final = sim.history[-1]
@@ -50,10 +59,9 @@ def evaluate_workload(model, workload, calibration, output=None, controller="dqn
 
     return {
         "total_reward": total_reward,
+        "service_noise_seed": sim.seed,
         "peak_workers": max(row["workers"] for row in sim.history),
-        "zero_demand_additions": sum(
-            row["action"] == "add" and row["action_applied"] and row["demand_fps"] == 0
-            for row in sim.history),
+        "zero_demand_additions": zero_demand_additions,
         "workload": workload["name"],
         "pattern": workload["pattern"],
         "load_level": workload["load_level"],
@@ -95,6 +103,14 @@ def main():
     parser.add_argument("--model", type=Path, default=MODEL_PATH)
     args = parser.parse_args()
     model = DQN.load(args.model)
+    metadata_path = args.model.with_suffix('.json')
+    metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
+    target_actions = metadata.get('action_mode') == 'target_1_to_10'
+    normalized_observation = metadata.get('normalized_observation', False)
+    service_noise_std_ms = metadata.get('service_noise_std_ms', SimulatorConfig.service_time_std_seconds * 1000)
+    expected_actions = SimulatorConfig.max_workers if target_actions else 3
+    if model.action_space.n != expected_actions:
+        raise ValueError(f'Model has {model.action_space.n} actions but metadata expects {expected_actions}')
 
     workloads = load_workloads("validation")
     calibration = load_calibration()
@@ -111,6 +127,9 @@ def main():
             calibration,
             output=output,
             controller=args.model.stem,
+            normalize_observation=normalized_observation,
+            target_actions=target_actions,
+            service_noise_std_ms=service_noise_std_ms,
         )
 
         all_latencies.extend(result.pop("latencies"))
@@ -146,6 +165,9 @@ def main():
 
     overall = {
         "model": args.model.name,
+        "action_mode": metadata.get('action_mode', 'delta_3'),
+        "normalized_observation": normalized_observation,
+        "service_noise_std_ms": service_noise_std_ms,
         "max_workers": SimulatorConfig.max_workers,
         "reward_settings": {"on_time_reward": 1.0, "failed_frame_penalty": 2.0,
                             "worker_cost": 1.0, "scaling_penalty": 0.25},

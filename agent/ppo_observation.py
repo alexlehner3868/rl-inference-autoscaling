@@ -1,15 +1,14 @@
-import numpy as np
 from agent.dqn_env import InferenceScalingEnv
-from gymnasium import spaces
+from agent.observation import OBSERVATION_SCALE, normalize_observation
 
-PPO_SCALE = np.array([50.0, 1.0, 120.0, 10.0, 10.0], dtype=np.float32)
+PPO_SCALE = OBSERVATION_SCALE
 
 def normalize_ppo_observation(observation):
-    return np.asarray(observation, dtype=np.float32) / PPO_SCALE
+    return normalize_observation(observation)
 
 class NormalizedPPOEnv(InferenceScalingEnv):
-    def _get_observation(self):
-        return normalize_ppo_observation(super()._get_observation())
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, normalized_observation=True, **kwargs)
 
 
 
@@ -17,7 +16,6 @@ class TargetPPOEnv(NormalizedPPOEnv):
     ACTIONS = {i: ("target", i + 1) for i in range(10)}
 
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
+        super().__init__(*args, target_actions=True, **kwargs)
         if self.max_workers != 10:
             raise ValueError("TargetPPOEnv requires max_workers=10")
-        self.action_space = spaces.Discrete(10)

@@ -25,6 +25,9 @@ import matplotlib.pyplot as plt
 WORKER_COSTS = (0.1, 0.5, 1.0, 2.0)
 STEPS_PER_NETWORK = (15000, 30000)
 SEEDS = (0, 1, 2, 3, 4)
+NORMALIZE_OBSERVATION = True
+TARGET_ACTIONS = True
+SERVICE_NOISE_STD_MS = SimulatorConfig.service_time_std_seconds * 1000
 
 
 def summarize(settings, rows):
@@ -92,15 +95,23 @@ def run_configuration(task):
     torch.set_num_threads(1)
     name = f"cost_{cost:g}_steps_{steps}_seed_{seed}"
     model_path = output / "models" / f"{name}.zip"
-    settings = {"worker_cost": cost, "steps_per_network": steps, "seed": seed}
+    settings = {"worker_cost": cost, "steps_per_network": steps, "seed": seed,
+                "action_mode": "target_1_to_10" if TARGET_ACTIONS else "delta_3",
+                "normalized_observation": NORMALIZE_OBSERVATION or TARGET_ACTIONS,
+                "service_noise_std_ms": SERVICE_NOISE_STD_MS,
+                "startup_noise_std_seconds": SimulatorConfig.startup_time_std_seconds}
     with (output / f"{name}.log").open("w") as log, redirect_stdout(log):
-        train_two_dqn(2 * steps, seed, model_path, worker_cost=cost)
+        train_two_dqn(2 * steps, seed, model_path, worker_cost=cost,
+                      normalize_observation=NORMALIZE_OBSERVATION, target_actions=TARGET_ACTIONS,
+                      service_noise_std_ms=SERVICE_NOISE_STD_MS)
     model = DQN.load(model_path)
     rows = []
     calibration = load_calibration()
     for workload in load_workloads("validation"):
         # Use the agreed common objective for comparison across training costs.
-        row = evaluate_workload(model, workload, calibration)
+        row = evaluate_workload(model, workload, calibration,
+                                normalize_observation=NORMALIZE_OBSERVATION,
+                                target_actions=TARGET_ACTIONS, service_noise_std_ms=SERVICE_NOISE_STD_MS)
         row.pop("latencies")
         row.update(settings)
         row["training_weight_reward"] = calculate_reward(
@@ -121,6 +132,10 @@ def main():
         "evaluation_reward": {"on_time_reward": 1.0, "failed_frame_penalty": 2.0,
                               "worker_cost": 1.0, "scaling_penalty": 0.25},
         "training_split": "train", "evaluation_split": "validation", "max_workers": SimulatorConfig.max_workers,
+        "action_mode": "target_1_to_10" if TARGET_ACTIONS else "delta_3",
+        "normalized_observation": NORMALIZE_OBSERVATION or TARGET_ACTIONS,
+        "service_noise_std_ms": SERVICE_NOISE_STD_MS,
+        "startup_noise_std_seconds": SimulatorConfig.startup_time_std_seconds,
     }, indent=2) + "\n")
     tasks = [(output, steps, cost, seed) for steps, cost, seed in product(STEPS_PER_NETWORK, WORKER_COSTS, SEEDS)]
     summary, per_workload = [], []

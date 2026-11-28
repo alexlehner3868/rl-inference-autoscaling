@@ -178,9 +178,9 @@ def save_results(folder, summary, records, history, scaling):
 # Run the live workload with the selected controller.
 def run_experiment(args, workload, images, model=None):
     normalize_observation = None
-    if args.controller == 'ppo' and args.normalize_ppo_observation:
-        from agent.ppo_observation import normalize_ppo_observation
-        normalize_observation = normalize_ppo_observation
+    if args.controller in ('dqn', 'ppo') and args.normalize_observation:
+        from agent.observation import normalize_observation as normalize_inputs
+        normalize_observation = normalize_inputs
 
     duration = workload['duration_seconds'] if args.duration == 0 else min(args.duration, workload['duration_seconds'])
     events = make_events(workload, duration)
@@ -374,7 +374,7 @@ def run_experiment(args, workload, images, model=None):
                     selected, _ = model.predict(observation, deterministic=True)
 
 
-                    if args.controller == 'ppo' and args.ppo_target_actions:
+                    if args.target_actions:
                         desired_target = int(selected) + 1
                         action = 'set_target'
                     else:
@@ -463,6 +463,11 @@ def run_experiment(args, workload, images, model=None):
         'http_concurrency_limit': pool_workers,
         'queue_capacity_frames': args.queue_size,
         'max_workers': args.max_workers, 'initial_replicas': initial_workers,
+        'action_mode': ('target_1_to_10' if args.target_actions else 'delta_3')
+                       if args.controller in ('dqn', 'ppo') else None,
+        'normalized_observation': args.normalize_observation if args.controller in ('dqn', 'ppo') else None,
+        'model_training_service_noise_std_ms': args.model_training_service_noise_std_ms,
+        'model_training_startup_noise_std_seconds': args.model_training_startup_noise_std_seconds,
         'video': str(args.video), 'cached_video_frames': len(images)}
     summary['total_reward'] = calculate_reward(
         counts['on_time'], counts['late'] + counts['dropped_full'] + counts['dropped_deadline'] + counts['failed'],
@@ -495,16 +500,17 @@ def main():
     parser.add_argument('--output', type=Path, default=None)
     parser.add_argument('--normalize-ppo-observation', action='store_true')
     parser.add_argument('--ppo-target-actions', action='store_true')
+    parser.add_argument('--normalize-observation', action='store_true')
+    parser.add_argument('--target-actions', action='store_true')
     parser.add_argument('--controller',choices=['fixed', 'queue', 'predictive', 'ray_auto', 'dqn', 'ppo'],default='queue')
     args = parser.parse_args()
     if (args.calibrated_service <= 0 or args.calibrated_startup <= 0 or args.forecast_window < 1 or args.predictive_down_steps < 1):
         parser.error('Invalid predictive settings')
-    if args.ppo_target_actions:
+    if args.ppo_target_actions or args.normalize_ppo_observation:
         if args.controller != 'ppo':
-            parser.error('--ppo-target-actions requires --controller ppo')
-        if args.max_workers != 10:
-            parser.error('Target-action PPO requires --max-workers 10')
-        args.normalize_ppo_observation = True
+            parser.error('PPO observation and action flags require --controller ppo')
+        args.target_actions |= args.ppo_target_actions
+        args.normalize_observation |= args.normalize_ppo_observation
 
     if args.max_workers < 1 or not 1 <= args.workers <= args.max_workers:
         parser.error('Invalid worker limits')
@@ -518,6 +524,32 @@ def main():
         parser.error('Require 0 <= remove threshold < add threshold')
     if args.controller in ('dqn', 'ppo') and args.model is None:
         parser.error('DQN and PPO require --model checkpoint.zip')
+    if args.controller not in ('dqn', 'ppo') and (args.normalize_observation or args.target_actions):
+        parser.error('Observation and action flags require DQN or PPO')
+    args.model_training_service_noise_std_ms = None
+    args.model_training_startup_noise_std_seconds = None
+    if args.model is not None and args.controller in ('dqn', 'ppo'):
+        metadata_file = args.model.with_suffix('.json')
+        if metadata_file.exists():
+            metadata = json.loads(metadata_file.read_text())
+            action_mode = metadata.get('action_mode')
+            if action_mode not in (None, 'delta_3', 'target_1_to_10'):
+                parser.error(f'Unknown model action mode: {action_mode}')
+            if action_mode == 'delta_3' and args.target_actions:
+                parser.error('Model metadata says this is a three-action checkpoint')
+            if action_mode == 'target_1_to_10':
+                args.target_actions = True
+            normalized = metadata.get('normalized_observation')
+            if normalized is False and args.normalize_observation:
+                parser.error('Model metadata says this checkpoint uses raw observations')
+            if normalized is True:
+                args.normalize_observation = True
+            args.model_training_service_noise_std_ms = metadata.get('service_noise_std_ms')
+            args.model_training_startup_noise_std_seconds = metadata.get('startup_noise_std_seconds')
+    if args.target_actions:
+        if args.max_workers != 10:
+            parser.error('Target actions require --max-workers 10')
+        args.normalize_observation = True
 
     with open(args.workload) as f:
         workload = json.load(f)
@@ -530,6 +562,10 @@ def main():
     elif args.controller == 'ppo':
         from stable_baselines3 import PPO
         model = PPO.load(args.model)
+    if model is not None:
+        expected_actions = 10 if args.target_actions else 3
+        if model.action_space.n != expected_actions:
+            parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
 
     try:
         summary, records, history, scaling = run_experiment(args, workload, images, model)
