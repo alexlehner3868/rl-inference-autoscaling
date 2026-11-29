@@ -2,12 +2,21 @@
   "schema_version": 2,
   "source_summary": "summary.json",
   "batch_size": 1,
-  "service_time_mean_seconds": 0.07197132544888889,
-  "service_time_p95_seconds": 0.07435813925,
-  "startup_mean_seconds": 2.3057613082,
-  "startup_p95_seconds": 2.5415164578,
+  "service_time_mean_seconds": 0.09491,
+  "service_time_p95_seconds": null,
+  "startup_mean_seconds": 3.0,
+  "startup_p95_seconds": null,
   "worker_memory_peak_bytes": 550731776,
-  "worker_capacity_fps": 13.894422448981565,
+  "worker_capacity_fps": 10.536297545042673,
   "includes_video_decode": false,
-  "memory_caveat": "RSS and accelerator memory are separate accounting views. On MPS they share physical RAM."
+  "memory_caveat": "RSS and accelerator memory are separate accounting views. On MPS they share physical RAM.",
+  "service_time_std_seconds": 0.0104635,
+  "startup_time_std_seconds": 0.7,
+  "timing_formulas": {
+    "service_seconds": "((71.97 + 117.85)/2)/1000",
+    "service_time_std_seconds": "((12.5 + 8.427)/2)/1000",
+    "startup_seconds": "(2.31 + 3.69)/2",
+    "startup_time_std_seconds": "(0.5 + 0.984)/2"
+  },
+  "timing_notes": "Simulation timing settings average the supplied values. These means do not determine p95 percentiles; see source_summary for original profiling statistics."
 }

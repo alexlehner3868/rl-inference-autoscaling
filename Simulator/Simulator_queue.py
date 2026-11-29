@@ -21,10 +21,11 @@ def calculate_reward(on_time, failed, worker_seconds, scaling_changes, *,
 class SimulatorConfig:
     camera_fps: float = 10.0
     
-    service_seconds: float = 0.07197132544888889 # Measured CPU means from profiling
-    service_time_std_seconds: float = 0.0125 # See results/calibration/rayserve_live_timing_estimates.json
-    startup_seconds: float = 2.3057613082 # Measured CPU means from profiling
-    startup_time_std_seconds: float = 0.5 # See results/calibration/rayserve_live_timing_estimates.json
+    # Set values to be the average of two different runs (all in s)
+    service_seconds: float = ((71.97 + 117.85)/2)/1000
+    service_time_std_seconds: float = ((12.5 + 8.427)/2)/1000
+    startup_seconds: float = (2.31 + 3.69)/2
+    startup_time_std_seconds: float = (0.5 + 0.9) / 2 
     deadline_seconds: float = 1.0
     decision_seconds: float = 1.0
     tick_seconds: float = 0.001
@@ -32,7 +33,7 @@ class SimulatorConfig:
     initial_workers: int = 1
     min_serving_workers: int = 1
     max_workers: int | None = 10
-    queue_capacity_frames: int = 50    # Temporary
+    queue_capacity_frames: int = 50    
 
 
 
