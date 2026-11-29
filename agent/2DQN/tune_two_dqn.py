@@ -16,7 +16,7 @@ from Simulator.predictive_baseline import write_csv
 from Simulator.Simulator_queue import SimulatorConfig, calculate_reward
 from agent.evaluate_dqn import evaluate_workload
 from agent.train_dqn import ROOT, load_calibration, load_workloads
-from agent.train_two_dqn import train_two_dqn
+from .train_two_dqn import train_two_dqn
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt

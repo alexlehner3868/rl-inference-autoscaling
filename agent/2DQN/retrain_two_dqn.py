@@ -1,5 +1,3 @@
-"""Train three current 2DQN seeds and select a checkpoint by validation reward."""
-
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from datetime import datetime
 import json

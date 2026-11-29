@@ -3,6 +3,7 @@
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from contextlib import redirect_stdout
 from datetime import datetime
+from importlib import import_module
 from itertools import product
 import json
 from multiprocessing import get_context
@@ -21,7 +22,9 @@ from agent.evaluate_dqn import evaluate_workload
 from agent.train_dqn import ROOT, load_calibration, load_workloads
 from agent.train_dqn_variants import train_variant
 from agent.train_ppo import train_ppo
-from agent.train_two_dqn import train_two_dqn
+
+# The user's 2DQN folder starts with a digit, so import it by module name.
+train_two_dqn = import_module("agent.2DQN.train_two_dqn").train_two_dqn
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
