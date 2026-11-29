@@ -1,0 +1,316 @@
+{
+  "moves": [
+    {
+      "from": "results/two_dqn_tuning/run_20261119_104224_132857",
+      "to": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857"
+    },
+    {
+      "from": "results/two_dqn_tuning/multiseed_20261119_110708_984898",
+      "to": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898"
+    },
+    {
+      "from": "results/models/two_dqn_interleaved_a.zip",
+      "to": "results/two_dqn_tuning/archive/models/two_dqn_interleaved_a.zip"
+    },
+    {
+      "from": "results/models/two_dqn_autoscaler_a.zip",
+      "to": "results/two_dqn_tuning/archive/models/two_dqn_autoscaler_a.zip"
+    },
+    {
+      "from": "results/models/two_dqn_uncapped_a.zip",
+      "to": "results/two_dqn_tuning/archive/models/two_dqn_uncapped_a.zip"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed3.json",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed3.json"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.json",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.json"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed4.json",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed4.json"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed1.json",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed1.json"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed4.zip",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed4.zip"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed0.zip",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed0.zip"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed0.json",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed0.json"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed1.zip",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed1.zip"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed3.zip",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed3.zip"
+    },
+    {
+      "from": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.zip",
+      "to": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.zip"
+    },
+    {
+      "from": "results/dqn_validation/two_dqn_uncapped_a_20261119_103618_314824",
+      "to": "results/two_dqn_tuning/archive/dqn_validation/two_dqn_uncapped_a_20261119_103618_314824"
+    },
+    {
+      "from": "results/dqn_validation/cost_1_steps_30000_seed_0_20261119_112325_697457",
+      "to": "results/two_dqn_tuning/archive/dqn_validation/cost_1_steps_30000_seed_0_20261119_112325_697457"
+    },
+    {
+      "from": "results/dqn_validation/20261108_164523",
+      "to": "results/two_dqn_tuning/archive/dqn_validation/20261108_164523"
+    },
+    {
+      "from": "results/dqn_validation/20261108_135525",
+      "to": "results/two_dqn_tuning/archive/dqn_validation/20261108_135525"
+    }
+  ],
+  "checkpoints": [
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_0.5_steps_30000_seed_0.zip",
+      "sha256": "cb5e984dbd9bc301e1a9acd7db98055986d17b57279d0e5e95b30bff80467e07"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_0.1_steps_30000_seed_0.zip",
+      "sha256": "7b6d8d1aa1eac255e2a3c3f07d60d3514c3e24f697393db296a0d0ad5a798c5c"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_1_steps_15000_seed_0.zip",
+      "sha256": "86408fc1f78223089121266a1e219b57207198cadfbe5ada45b00f1eebf4922e"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_2_steps_15000_seed_0.zip",
+      "sha256": "8cabfc634fc96d8a2798b1ef02197bb94cc14d24e52dd5d22263f4c12e4141f2"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_0.5_steps_15000_seed_0.zip",
+      "sha256": "09b9dbab296bbee4b4a0e7b6d91a0e857dc40b06a267a65b64dbc8045272cdb5"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_0.1_steps_15000_seed_0.zip",
+      "sha256": "903d42fd5e046fde633753ee653315c88fbbfddcecbefbdec7d16886122b3524"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_1_steps_30000_seed_0.zip",
+      "sha256": "2b512a00c5fba18718fe5fb5c600a0a8acefae1a500be14ca9d6ae0bb8cc4774"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/run_20261119_104224_132857/models/cost_2_steps_30000_seed_0.zip",
+      "sha256": "803224284019b025a994053c737e56c20877c91bd33ca60bf86c9d4f17ab6722"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_30000_seed_1.zip",
+      "sha256": "abe8aace66ce46272e29a4aa072872cb5bc308ad7705ab324ab04fc833e2ac28"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_30000_seed_0.zip",
+      "sha256": "32dd03522a1888d6548348b2010384cc2f86b6987d9255320a352105d9e478ff"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_30000_seed_2.zip",
+      "sha256": "49effbc692b0e4f0ce8929a3a40cfc58bd4117990605b49834e258d0de1e2648"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_30000_seed_4.zip",
+      "sha256": "db308c2f8e7226c74141684a1685c69391f58d81469bbe4accb1f042d91fa9dd"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_30000_seed_3.zip",
+      "sha256": "0956ba01454c879c292ba6ea9739887f1be3dc77b71a231736bfc5857b5f25e0"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_30000_seed_1.zip",
+      "sha256": "da83cbda5f2db15c22a757bb5d9b9b786c96918fbf64cfae8482f46a5b391913"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_30000_seed_0.zip",
+      "sha256": "2ff8e501e08496feb47691b076f58b5c58fea6884b1b376d3dcbcb1a4b39f8de"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_30000_seed_4.zip",
+      "sha256": "4cae5c96ef7ebb2dbceb2ba364856d134ca24b6bf784ec0abdb262779c9743b2"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_30000_seed_2.zip",
+      "sha256": "80a6bd5db14e7368469824032d3a68d9eb2b01c3b656bc38b972919351bae543"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_30000_seed_3.zip",
+      "sha256": "463fb1f1f3c54a46d1f5fa63391da4c1227fa89d9492163702397f40e1bd26f2"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_15000_seed_2.zip",
+      "sha256": "e98a0ced49830be46a73452fd9f54ebd6b04a6c5ad70a54910b5934d39853ef8"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_15000_seed_3.zip",
+      "sha256": "8b2b3be8be40b74966915fa3cf8e0766232928e6e79b6f294d3113056cf94b89"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_15000_seed_1.zip",
+      "sha256": "3e75723ff814182f91d03c910f258162512088e1b580c880949c105f8df282fe"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_15000_seed_4.zip",
+      "sha256": "bef5dcc27615cc94da9807a80a1aa1ef3a74c06c1b6ea0bcf3f05a599d956ab7"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_15000_seed_0.zip",
+      "sha256": "1e8c3e0dce53c7cbeae55a23a27e3b5cdc9d314c0d9eee0cdc1f5e0e2401d7eb"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_15000_seed_4.zip",
+      "sha256": "72f2434b5d2d81db93b25750943894e185e2261f04b39e336bb217a1d1ba30b3"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_15000_seed_1.zip",
+      "sha256": "94520e380f15d259c24657b70df5d51820d64607737bd8e33c1c6a91e957765b"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_15000_seed_0.zip",
+      "sha256": "056789047483db780396a33301461e50d9a00820a752ce3e701a2bd85fc09063"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_15000_seed_2.zip",
+      "sha256": "39b50d8435218662ecb49fbfac5d614568c3818ed6ce3f79b535e6e2b3f875d8"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_15000_seed_3.zip",
+      "sha256": "3cef36ef8bd566aae410dab971f8ae1bc421fdc52c7e4605579caff6ad939071"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_15000_seed_2.zip",
+      "sha256": "db73a1e89584409e1e886489ce2d902df2e41ffdf0d33e166ee7e4e2c40590de"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_15000_seed_4.zip",
+      "sha256": "626635be4d3197962c6dd6b054e78e8cd3efef4d447b7e180df94ce9a174fea5"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_15000_seed_3.zip",
+      "sha256": "8acddd2fadf93648f6ab5961fea295632607024fe943bd974450b46f4bb15528"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_15000_seed_1.zip",
+      "sha256": "d7dd5e820530ab66e3fa01a07beb31f52b45b1a0eb9041349e73a98cc3928ad4"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_15000_seed_0.zip",
+      "sha256": "7433aebf3b96b3d8990c5c166167fc7a18956e66f2314d6e6a0d700e2027acde"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.5_steps_15000_seed_4.zip",
+      "sha256": "38f81287508d20116a39bdb5e92c1b0e2f66b020358cdc95085e39c75dddeea8"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_15000_seed_2.zip",
+      "sha256": "2565e3bfabcb3cac4c9f2ef41165e8cce172c8fbeceaab2ee08161f21c8055e4"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_15000_seed_3.zip",
+      "sha256": "cd8f694e222e626abca523a3e6a4aba05295dcb939830c6cc14d3f81877e4ebe"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_15000_seed_1.zip",
+      "sha256": "f2217f96a90e2dc5dea3cc1727d92a7674747289982d9a2053e492835c129eeb"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_0.1_steps_15000_seed_0.zip",
+      "sha256": "597a444fb01e5d68bcceadb0d2bd1761f2e35c88caeef09b9fe11a712d6e5327"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_30000_seed_1.zip",
+      "sha256": "4da5eab332242ba4968bbe036ebfeca92b3c101d48e1941232bfdfeea857d2e2"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_30000_seed_4.zip",
+      "sha256": "745f17426bc641d0ff32c52ac87f3e0ce5a68e403a42a79a1c693df71c1f9ad1"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_30000_seed_0.zip",
+      "sha256": "448cca8bda58ba88d79bed6b0927655affb345e2a851e3b629f35ddbefd1deed"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_30000_seed_2.zip",
+      "sha256": "acd93703088b2654131eb2a4426bbec7d6bae2e1fe8f3ed0506ee41cd4dfeed1"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_30000_seed_3.zip",
+      "sha256": "9513e73e8f0c769e73efedebc58e7b15b79334b920f0739b8fe08b1fb6628ac2"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_30000_seed_2.zip",
+      "sha256": "401620ed82c74875466782fdb02d7805e3e3f47874faa6408152827a1acc0e96"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_30000_seed_3.zip",
+      "sha256": "864cab6e717ad1808636084b8608e56a9908a16053a124fd8e4db19b5be6666a"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_1_steps_30000_seed_4.zip",
+      "sha256": "e044d3599a7b541225c3ba42ef4920428f231543b716ffb28f201aa7c19eaed0"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_30000_seed_1.zip",
+      "sha256": "0e150158fe4f185541dfc206476cbd4207f79bfb212200e97c9e2c60a3b4d9f1"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/two_dqn_tuning/multiseed_20261119_110708_984898/models/cost_2_steps_30000_seed_0.zip",
+      "sha256": "2058192539332dfc1890a977a43f5c042883fad46158a020cbe32c103688fbde"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/models/two_dqn_interleaved_a.zip",
+      "sha256": "acdfc22c0552e48618609cda2e46eb8f69b90c0f8b88d68f6ffff192ef0f586b"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/models/two_dqn_autoscaler_a.zip",
+      "sha256": "f60505a7cabb9ae520de6064de285484f1cce0de8a01cd75ccbe2ea2fb76a169"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/models/two_dqn_uncapped_a.zip",
+      "sha256": "cca898f675c60a30e77a65fe471a7e795e5085f4c8b856576b38457076e8d438"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed4.zip",
+      "sha256": "69852cf9d32bc18d933d5bde8b781b52fb410b82423ba6f3d9e484a7c7085f21"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed0.zip",
+      "sha256": "353addd7a2c00731b04a4ee9d184309f22622e5e05d2b35c3a773950a7e4c247"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed1.zip",
+      "sha256": "cd1945bff0180916761c113177f82b73413e8ec5a3bc531a48f5ad1214afb382"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed3.zip",
+      "sha256": "9201973a889f27f26bae1ff10245edafae1a4cb2247e504b5e3d975b40fb7196"
+    },
+    {
+      "path": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.zip",
+      "sha256": "c93d6ccb52b467a7c669f0178e52e665ad147fb35ccf409ab976f6d27d506da7"
+    }
+  ],
+  "updated_reference_files": [
+    "results/shared_objective/run_20261126_112432_666216/validation/two_dqn_seed4/overall.json",
+    "results/shared_objective/run_20261126_112432_666216/validation/two_dqn_seed3/overall.json",
+    "results/shared_objective/run_20261126_112432_666216/validation/two_dqn_seed2/overall.json",
+    "results/shared_objective/run_20261126_112432_666216/validation/two_dqn_seed0/overall.json",
+    "results/shared_objective/run_20261126_112432_666216/validation/two_dqn_seed1/overall.json",
+    "results/analysis/shared_objective_audit/candidate_metrics.csv",
+    "results/shared_objective/run_20261126_112432_666216/selected_models.csv",
+    "results/shared_objective/run_20261126_112432_666216/all_runs.csv"
+  ]
+}

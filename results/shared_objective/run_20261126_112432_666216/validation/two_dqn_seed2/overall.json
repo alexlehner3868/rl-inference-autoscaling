@@ -1,7 +1,7 @@
 {
   "method": "two_dqn",
   "seed": 2,
-  "model_path": "results/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.zip",
+  "model_path": "results/two_dqn_tuning/archive/shared_objective/run_20261126_112432_666216/models/two_dqn_seed2.zip",
   "workloads": 20,
   "arrived": 175650,
   "on_time": 157033,

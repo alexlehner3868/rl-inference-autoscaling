@@ -1,0 +1,18 @@
+{
+  "method": "two_dqn",
+  "seed": 2,
+  "model_path": "results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed2.zip",
+  "workloads": 20,
+  "arrived": 175650,
+  "on_time": 167551,
+  "on_time_percentage": 95.38912610304583,
+  "total_reward": 109373.57399987917,
+  "worker_seconds": 42154.42600012083,
+  "average_workers": 7.025737666686806,
+  "peak_workers": 8,
+  "late": 249,
+  "dropped_frames": 7736,
+  "unfinished_frames": 114,
+  "scaling_changes": 212,
+  "p95_latency_seconds": 0.742
+}

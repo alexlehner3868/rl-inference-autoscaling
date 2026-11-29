@@ -1,0 +1,15 @@
+{
+  "workloads": 20,
+  "arrived": 175650,
+  "on_time": 173203,
+  "on_time_percentage": 98.60688869911756,
+  "total_reward": 116862.55899991211,
+  "worker_seconds": 51449.941000087885,
+  "average_workers": 8.574990166681314,
+  "peak_workers": 9,
+  "late": 290,
+  "dropped_frames": 2079,
+  "unfinished_frames": 78,
+  "scaling_changes": 610,
+  "p95_latency_seconds": 0.556
+}

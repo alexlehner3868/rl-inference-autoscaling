@@ -18,7 +18,7 @@ A is the DQN agent that we train to run the autoscaler
 During training, B helps A train by scoring the action that A pickts. 
 """
 
-DEFAULT_MODEL_PATH = ROOT / "results" / "models" / "two_dqn_uncapped_a.zip"
+DEFAULT_MODEL_PATH = ROOT / "results" / "two_dqn_tuning" / "models" / "two_dqn_a.zip"
 
 # Subclass of DQN
 class SelectingDQN(DQN):

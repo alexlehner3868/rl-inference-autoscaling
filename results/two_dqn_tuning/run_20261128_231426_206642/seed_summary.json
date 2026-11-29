@@ -1,0 +1,11 @@
+{
+  "seeds": 3,
+  "total_reward_mean": 113851.76166657223,
+  "total_reward_std": 3954.2571837822284,
+  "on_time_percentage_mean": 97.58819622355063,
+  "on_time_percentage_std": 1.9061656721469296,
+  "worker_seconds_mean": 49185.0716667611,
+  "worker_seconds_std": 6215.795831832902,
+  "peak_workers_mean": 8.666666666666666,
+  "peak_workers_std": 0.5773502691896257
+}

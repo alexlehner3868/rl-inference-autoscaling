@@ -1,0 +1,56 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "total_steps_per_seed": 61440,
+  "steps_per_network": 30720,
+  "reward": {
+    "on_time_reward": 1.0,
+    "failed_frame_penalty": 2.0,
+    "worker_cost": 1.0,
+    "scaling_penalty": 0.25
+  },
+  "simulator_configuration": {
+    "camera_fps": 10.0,
+    "service_seconds": 0.09491,
+    "service_time_std_seconds": 0.0104635,
+    "startup_seconds": 3.0,
+    "startup_time_std_seconds": 0.7,
+    "deadline_seconds": 1.0,
+    "decision_seconds": 1.0,
+    "tick_seconds": 0.001,
+    "initial_workers": 1,
+    "min_serving_workers": 1,
+    "max_workers": 10,
+    "queue_capacity_frames": 50
+  },
+  "calibration": {
+    "schema_version": 2,
+    "source_summary": "summary.json",
+    "batch_size": 1,
+    "service_time_mean_seconds": 0.09491,
+    "service_time_p95_seconds": null,
+    "startup_mean_seconds": 3.0,
+    "startup_p95_seconds": null,
+    "worker_memory_peak_bytes": 550731776,
+    "worker_capacity_fps": 10.536297545042673,
+    "includes_video_decode": false,
+    "memory_caveat": "RSS and accelerator memory are separate accounting views. On MPS they share physical RAM.",
+    "service_time_std_seconds": 0.0104635,
+    "startup_time_std_seconds": 0.7,
+    "timing_formulas": {
+      "service_seconds": "((71.97 + 117.85)/2)/1000",
+      "service_time_std_seconds": "((12.5 + 8.427)/2)/1000",
+      "startup_seconds": "(2.31 + 3.69)/2",
+      "startup_time_std_seconds": "(0.5 + 0.9) / 2"
+    },
+    "timing_notes": "Simulation timing settings average the supplied values. These means do not determine p95 percentiles; see source_summary for original profiling statistics."
+  },
+  "normalized_observation": true,
+  "target_actions": true,
+  "service_noise_std_ms": 10.4635,
+  "training_split": "train",
+  "selection_split": "validation"
+}

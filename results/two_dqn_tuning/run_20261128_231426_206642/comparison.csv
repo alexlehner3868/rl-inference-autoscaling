@@ -1,0 +1,4 @@
+method,seed,model_path,workloads,arrived,on_time,on_time_percentage,total_reward,worker_seconds,average_workers,peak_workers,late,dropped_frames,unfinished_frames,scaling_changes,p95_latency_seconds
+two_dqn,0,results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed0.zip,20,175650,173487,98.76857386848847,115319.1519999254,53950.84800007458,8.99180800001243,9,290,1795,78,188,0.547
+two_dqn,1,results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed1.zip,20,175650,173203,98.60688869911756,116862.55899991211,51449.941000087885,8.574990166681314,9,290,2079,78,610,0.556
+two_dqn,2,results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed2.zip,20,175650,167551,95.38912610304583,109373.57399987917,42154.42600012083,7.025737666686806,8,249,7736,114,212,0.742
