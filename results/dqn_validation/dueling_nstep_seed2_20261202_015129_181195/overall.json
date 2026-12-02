@@ -1,0 +1,27 @@
+{
+  "model": "dueling_nstep_seed2.zip",
+  "action_mode": "target_1_to_10",
+  "normalized_observation": true,
+  "service_noise_std_ms": 10.4635,
+  "max_workers": 10,
+  "reward_settings": {
+    "on_time_reward": 1.0,
+    "failed_frame_penalty": 2.0,
+    "worker_cost": 1.0,
+    "scaling_penalty": 0.25
+  },
+  "total_reward": 116243.94299996397,
+  "workloads": 20,
+  "arrived": 175650,
+  "on_time": 173398,
+  "on_time_percentage": 98.7179049245659,
+  "late": 258,
+  "dropped_deadline": 315,
+  "dropped_full": 1601,
+  "unfinished_frames": 78,
+  "worker_seconds": 52711.05700003603,
+  "average_workers": 8.785176166672672,
+  "p95_latency_seconds": 0.548,
+  "scaling_changes": 380,
+  "blocked_actions": 0
+}

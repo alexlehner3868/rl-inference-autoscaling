@@ -2,7 +2,6 @@ import csv
 import json
 from pathlib import Path
 
-from Simulator.Simulator_queue import calculate_reward
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,7 +19,7 @@ INCLUDE_PREFIXES = (
 def main():
     rows = []
 
-    for path in sorted(RESULTS_DIR.glob("*/overall.json")):
+    for path in sorted(RESULTS_DIR.glob("*_20261202_*/overall.json")):
         data = json.loads(path.read_text())
 
         model = Path(data.get("model", "")).stem
@@ -36,10 +35,7 @@ def main():
         rows.append(
             {
                 "model": model,
-                "total_reward": round(calculate_reward(
-                    data["on_time"], data["late"] + dropped,
-                    data["worker_seconds"], data["scaling_changes"],
-                ), 2),
+                "total_reward": round(data["total_reward"], 2),
                 "on_time_percentage": round(
                     data["on_time_percentage"],
                     2,
