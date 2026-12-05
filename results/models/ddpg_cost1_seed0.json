@@ -1,0 +1,21 @@
+{
+  "algorithm": "DDPG",
+  "action_mode": "continuous_target_1_to_max",
+  "action_mapping": "target = min(max_workers, 1 + floor((clip(action, -1, 1) + 1) * max_workers / 2 + 1e-6))",
+  "normalized_observation": true,
+  "max_workers": 10,
+  "worker_cost": 1.0,
+  "seed": 0,
+  "timesteps": 30720,
+  "actual_timesteps": 30720,
+  "learning_rate": 0.001,
+  "buffer_size": 50000,
+  "learning_starts": 1000,
+  "batch_size": 256,
+  "action_noise_std": 0.2,
+  "calibration_dir": "/home/jasba/ECERL/rl-inference-autoscaling/results/calibration",
+  "service_mean_seconds": 0.09491,
+  "startup_mean_seconds": 3.0,
+  "service_noise_std_ms": 10.4635,
+  "startup_noise_std_seconds": 0.7
+}

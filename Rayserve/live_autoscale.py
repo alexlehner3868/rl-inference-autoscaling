@@ -178,9 +178,17 @@ def save_results(folder, summary, records, history, scaling):
 # Run the live workload with the selected controller.
 def run_experiment(args, workload, images, model=None):
     normalize_observation = None
-    if args.controller in ('dqn', 'ppo') and args.normalize_observation:
+    if args.controller in ('dqn', 'ppo', 'ddpg') and args.normalize_observation:
         from agent.observation import normalize_observation as normalize_inputs
         normalize_observation = normalize_inputs
+    continuous_to_target = None
+    if args.controller == 'ddpg':
+        from agent.train_ddpg import continuous_to_target as map_ddpg_action
+        continuous_to_target = map_ddpg_action
+    add_demand_history = None
+    if args.controller == 'ppo' and args.demand_history_steps:
+        from agent.ppo_observation import add_demand_history as append_history
+        add_demand_history = append_history
 
     duration = workload['duration_seconds'] if args.duration == 0 else min(args.duration, workload['duration_seconds'])
     events = make_events(workload, duration)
@@ -226,6 +234,7 @@ def run_experiment(args, workload, images, model=None):
     last_ready = status['ready']
     max_queue_length = 0
     blocked = 0
+    ppo_past_demand = deque(maxlen=args.demand_history_steps)
 
     # The built-in autoscaler must see requests waiting at the Serve proxy.
     pool_workers = args.queue_size + args.max_workers if args.controller == 'ray_auto' else args.max_workers
@@ -367,14 +376,21 @@ def run_experiment(args, workload, images, model=None):
                     else:
                         predictive_low_steps = 0
 
-                elif args.controller in ('dqn', 'ppo'):
+                elif args.controller in ('dqn', 'ppo', 'ddpg'):
                     observation = np.array([waiting, oldest, demand_fps, status['ready'], status['starting']], dtype=np.float32)
                     if normalize_observation is not None:
                         observation = normalize_observation(observation)
+                    if add_demand_history is not None:
+                        observation = add_demand_history(observation, ppo_past_demand, args.demand_history_steps)
                     selected, _ = model.predict(observation, deterministic=True)
+                    if add_demand_history is not None:
+                        ppo_past_demand.append(demand_fps)
 
 
-                    if args.target_actions:
+                    if args.controller == 'ddpg':
+                        desired_target = continuous_to_target(selected, args.max_workers)
+                        action = 'set_target'
+                    elif args.target_actions:
                         desired_target = int(selected) + 1
                         action = 'set_target'
                     else:
@@ -463,9 +479,11 @@ def run_experiment(args, workload, images, model=None):
         'http_concurrency_limit': pool_workers,
         'queue_capacity_frames': args.queue_size,
         'max_workers': args.max_workers, 'initial_replicas': initial_workers,
-        'action_mode': ('target_1_to_10' if args.target_actions else 'delta_3')
-                       if args.controller in ('dqn', 'ppo') else None,
-        'normalized_observation': args.normalize_observation if args.controller in ('dqn', 'ppo') else None,
+        'action_mode': ('continuous_target_1_to_max' if args.controller == 'ddpg' else
+                        ('target_1_to_10' if args.target_actions else 'delta_3')
+                        if args.controller in ('dqn', 'ppo') else None),
+        'normalized_observation': args.normalize_observation if args.controller in ('dqn', 'ppo', 'ddpg') else None,
+        'demand_history_steps': args.demand_history_steps if args.controller == 'ppo' else None,
         'model_training_service_noise_std_ms': args.model_training_service_noise_std_ms,
         'model_training_startup_noise_std_seconds': args.model_training_startup_noise_std_seconds,
         'video': str(args.video), 'cached_video_frames': len(images)}
@@ -502,7 +520,7 @@ def main():
     parser.add_argument('--ppo-target-actions', action='store_true')
     parser.add_argument('--normalize-observation', action='store_true')
     parser.add_argument('--target-actions', action='store_true')
-    parser.add_argument('--controller',choices=['fixed', 'queue', 'predictive', 'ray_auto', 'dqn', 'ppo'],default='queue')
+    parser.add_argument('--controller',choices=['fixed', 'queue', 'predictive', 'ray_auto', 'dqn', 'ppo', 'ddpg'],default='queue')
     args = parser.parse_args()
     if (args.calibrated_service <= 0 or args.calibrated_startup <= 0 or args.forecast_window < 1 or args.predictive_down_steps < 1):
         parser.error('Invalid predictive settings')
@@ -522,34 +540,53 @@ def main():
         parser.error('--ready-timeout must be positive')
     if args.add_threshold < 1 or not 0 <= args.remove_threshold < args.add_threshold:
         parser.error('Require 0 <= remove threshold < add threshold')
-    if args.controller in ('dqn', 'ppo') and args.model is None:
-        parser.error('DQN and PPO require --model checkpoint.zip')
-    if args.controller not in ('dqn', 'ppo') and (args.normalize_observation or args.target_actions):
-        parser.error('Observation and action flags require DQN or PPO')
+    if args.controller in ('dqn', 'ppo', 'ddpg') and args.model is None:
+        parser.error('DQN, PPO, and DDPG require --model checkpoint.zip')
+    if args.controller not in ('dqn', 'ppo', 'ddpg') and (args.normalize_observation or args.target_actions):
+        parser.error('Observation and action flags require DQN, PPO, or DDPG')
+    if args.controller == 'ddpg' and args.target_actions:
+        parser.error('DDPG uses a continuous worker target; omit --target-actions')
     args.model_training_service_noise_std_ms = None
     args.model_training_startup_noise_std_seconds = None
-    if args.model is not None and args.controller in ('dqn', 'ppo'):
+    args.demand_history_steps = 0
+    if args.model is not None and args.controller in ('dqn', 'ppo', 'ddpg'):
         metadata_file = args.model.with_suffix('.json')
+        if args.controller == 'ddpg' and not metadata_file.exists():
+            parser.error(f'DDPG model metadata is missing: {metadata_file}')
         if metadata_file.exists():
             metadata = json.loads(metadata_file.read_text())
             action_mode = metadata.get('action_mode')
-            if action_mode not in (None, 'delta_3', 'target_1_to_10'):
-                parser.error(f'Unknown model action mode: {action_mode}')
-            if action_mode == 'delta_3' and args.target_actions:
-                parser.error('Model metadata says this is a three-action checkpoint')
-            if action_mode == 'target_1_to_10':
-                args.target_actions = True
+            if args.controller == 'ddpg':
+                if metadata.get('algorithm') != 'DDPG' or action_mode != 'continuous_target_1_to_max':
+                    parser.error('DDPG model metadata has the wrong algorithm or action mode')
+                if metadata.get('max_workers') != args.max_workers:
+                    parser.error(f'DDPG checkpoint requires --max-workers {metadata.get("max_workers")}')
+            else:
+                if action_mode not in (None, 'delta_3', 'target_1_to_10'):
+                    parser.error(f'Unknown model action mode: {action_mode}')
+                if action_mode == 'delta_3' and args.target_actions:
+                    parser.error('Model metadata says this is a three-action checkpoint')
+                if action_mode == 'target_1_to_10':
+                    args.target_actions = True
             normalized = metadata.get('normalized_observation')
             if normalized is False and args.normalize_observation:
                 parser.error('Model metadata says this checkpoint uses raw observations')
             if normalized is True:
                 args.normalize_observation = True
+            if args.controller == 'ddpg' and normalized is not True:
+                parser.error('DDPG checkpoint requires normalized observations')
+            if args.controller == 'ppo':
+                args.demand_history_steps = metadata.get('demand_history_steps', 0)
+                if not isinstance(args.demand_history_steps, int) or args.demand_history_steps < 0:
+                    parser.error('Invalid demand_history_steps in model metadata')
             args.model_training_service_noise_std_ms = metadata.get('service_noise_std_ms')
             args.model_training_startup_noise_std_seconds = metadata.get('startup_noise_std_seconds')
     if args.target_actions:
         if args.max_workers != 10:
             parser.error('Target actions require --max-workers 10')
         args.normalize_observation = True
+    if args.demand_history_steps and not args.target_actions:
+        parser.error('PPO demand history requires target actions')
 
     with open(args.workload) as f:
         workload = json.load(f)
@@ -562,10 +599,25 @@ def main():
     elif args.controller == 'ppo':
         from stable_baselines3 import PPO
         model = PPO.load(args.model)
+    elif args.controller == 'ddpg':
+        from stable_baselines3 import DDPG
+        model = DDPG.load(args.model)
     if model is not None:
-        expected_actions = 10 if args.target_actions else 3
-        if model.action_space.n != expected_actions:
-            parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
+        if args.controller == 'ddpg':
+            if (model.action_space.shape != (1,) or
+                    not np.allclose(model.action_space.low, -1) or
+                    not np.allclose(model.action_space.high, 1)):
+                parser.error('DDPG model must have one continuous action between -1 and 1')
+            if model.observation_space.shape != (5,):
+                parser.error('DDPG model must have five observation inputs')
+        else:
+            expected_actions = 10 if args.target_actions else 3
+            if model.action_space.n != expected_actions:
+                parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
+        if args.controller == 'ppo':
+            expected_inputs = 5 + args.demand_history_steps
+            if model.observation_space.shape != (expected_inputs,):
+                parser.error(f'Model has observation shape {model.observation_space.shape}; expected ({expected_inputs},)')
 
     try:
         summary, records, history, scaling = run_experiment(args, workload, images, model)

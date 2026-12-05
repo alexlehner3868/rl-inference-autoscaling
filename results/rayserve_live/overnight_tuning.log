@@ -1,0 +1,7 @@
+nohup: ignoring input
+usage: tune_live_baselines.py [-h] [--service-seconds SERVICE_SECONDS]
+                              [--startup-seconds STARTUP_SECONDS]
+                              [--min-on-time MIN_ON_TIME]
+                              [--screen-duration SCREEN_DURATION]
+                              [--output OUTPUT]
+tune_live_baselines.py: error: Ray Serve dashboard is not ready: 'camera-app'

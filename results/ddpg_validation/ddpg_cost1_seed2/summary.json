@@ -1,0 +1,15 @@
+{
+  "workloads": 20,
+  "validation_seeds": [
+    0,
+    1,
+    2
+  ],
+  "on_time_percentage": 99.02514470063574,
+  "worst_workload": "mixed_churn_04",
+  "worst_workload_percentage": 89.73864093285083,
+  "average_workers": 7.566043777799574,
+  "worker_seconds_per_split": 45396.26266679744,
+  "workloads_at_least_99_percent": 15,
+  "runs_with_target_switches": 60
+}

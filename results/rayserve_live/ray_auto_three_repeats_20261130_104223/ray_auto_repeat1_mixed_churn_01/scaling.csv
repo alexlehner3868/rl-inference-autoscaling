@@ -1,0 +1,16 @@
+seconds,action,applied,target_before,target_after,ready_replicas,queue_length
+2.01,ray_auto,1,1,10,1,0
+47.01,ray_auto,1,10,1,10,0
+57.01,ray_auto,1,1,10,1,0
+87.01,ray_auto,1,10,2,2,0
+96.5,ray_auto,1,2,10,2,0
+134.0,ray_auto,1,10,1,10,0
+136.5,ray_auto,1,1,10,1,0
+191.5,ray_auto,1,10,6,6,0
+193.5,ray_auto,1,6,9,6,0
+194.0,ray_auto,1,9,10,6,0
+232.5,ray_auto,1,10,8,8,0
+246.51,ray_auto,1,8,10,8,0
+279.51,ray_auto,1,10,8,10,0
+283.01,ray_auto,1,8,9,8,0
+283.51,ray_auto,1,9,10,8,0

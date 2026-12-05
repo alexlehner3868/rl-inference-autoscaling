@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 12460
+
+Validation Summary
+On-time: 25.1 %
+On-time frames: 3128 / 12460
+Completed late: 6816
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.25
+Total reward: -18023.93
+Average ready workers: 7.53
+Dropped (full/deadline): 1866 / 650
+Scaling changes: 54
+Results saved in: results/rayserve_live/ddpg_seed1_20261201_123407/ramp_with_spikes_04

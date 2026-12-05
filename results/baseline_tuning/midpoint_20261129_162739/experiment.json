@@ -1,0 +1,172 @@
+{
+  "calibration_folder": "/home/jasba/ECERL/rl-inference-autoscaling/results/calibration",
+  "calibration": {
+    "service_seconds": 0.09491,
+    "service_std_seconds": 0.0104635,
+    "startup_seconds": 3.0,
+    "startup_std_seconds": 0.7
+  },
+  "train_workloads": 30,
+  "validation_workloads": 20,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "min_on_time": 99.0,
+  "settings": [
+    {
+      "controller": "predictive",
+      "window": 3,
+      "down_steps": 3
+    },
+    {
+      "controller": "predictive",
+      "window": 3,
+      "down_steps": 5
+    },
+    {
+      "controller": "predictive",
+      "window": 3,
+      "down_steps": 10
+    },
+    {
+      "controller": "predictive",
+      "window": 5,
+      "down_steps": 3
+    },
+    {
+      "controller": "predictive",
+      "window": 5,
+      "down_steps": 5
+    },
+    {
+      "controller": "predictive",
+      "window": 5,
+      "down_steps": 10
+    },
+    {
+      "controller": "predictive",
+      "window": 10,
+      "down_steps": 3
+    },
+    {
+      "controller": "predictive",
+      "window": 10,
+      "down_steps": 5
+    },
+    {
+      "controller": "predictive",
+      "window": 10,
+      "down_steps": 10
+    },
+    {
+      "controller": "queue",
+      "add": 3,
+      "remove": 0,
+      "patience": 5
+    },
+    {
+      "controller": "queue",
+      "add": 3,
+      "remove": 0,
+      "patience": 10
+    },
+    {
+      "controller": "queue",
+      "add": 3,
+      "remove": 0,
+      "patience": 20
+    },
+    {
+      "controller": "queue",
+      "add": 3,
+      "remove": 1,
+      "patience": 5
+    },
+    {
+      "controller": "queue",
+      "add": 3,
+      "remove": 1,
+      "patience": 10
+    },
+    {
+      "controller": "queue",
+      "add": 3,
+      "remove": 1,
+      "patience": 20
+    },
+    {
+      "controller": "queue",
+      "add": 5,
+      "remove": 0,
+      "patience": 5
+    },
+    {
+      "controller": "queue",
+      "add": 5,
+      "remove": 0,
+      "patience": 10
+    },
+    {
+      "controller": "queue",
+      "add": 5,
+      "remove": 0,
+      "patience": 20
+    },
+    {
+      "controller": "queue",
+      "add": 5,
+      "remove": 1,
+      "patience": 5
+    },
+    {
+      "controller": "queue",
+      "add": 5,
+      "remove": 1,
+      "patience": 10
+    },
+    {
+      "controller": "queue",
+      "add": 5,
+      "remove": 1,
+      "patience": 20
+    },
+    {
+      "controller": "queue",
+      "add": 10,
+      "remove": 0,
+      "patience": 5
+    },
+    {
+      "controller": "queue",
+      "add": 10,
+      "remove": 0,
+      "patience": 10
+    },
+    {
+      "controller": "queue",
+      "add": 10,
+      "remove": 0,
+      "patience": 20
+    },
+    {
+      "controller": "queue",
+      "add": 10,
+      "remove": 1,
+      "patience": 5
+    },
+    {
+      "controller": "queue",
+      "add": 10,
+      "remove": 1,
+      "patience": 10
+    },
+    {
+      "controller": "queue",
+      "add": 10,
+      "remove": 1,
+      "patience": 20
+    }
+  ]
+}

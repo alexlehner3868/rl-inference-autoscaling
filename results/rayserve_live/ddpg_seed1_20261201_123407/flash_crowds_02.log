@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 7860
+
+Validation Summary
+On-time: 68.98 %
+On-time frames: 5422 / 7860
+Completed late: 2001
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.42
+Total reward: -1708.43
+Average ready workers: 5.97
+Dropped (full/deadline): 0 / 437
+Scaling changes: 118
+Results saved in: results/rayserve_live/ddpg_seed1_20261201_123407/flash_crowds_02

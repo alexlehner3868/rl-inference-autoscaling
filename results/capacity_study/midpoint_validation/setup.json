@@ -1,0 +1,15 @@
+{
+  "calibration": {
+    "service_seconds": 0.09491,
+    "service_std_seconds": 0.0104635,
+    "startup_seconds": 3.0,
+    "startup_std_seconds": 0.7
+  },
+  "seeds": {
+    "0": 3653403231,
+    "1": 2032329983,
+    "2": 3597359297
+  },
+  "workloads": 20,
+  "startup": "all fixed workers ready at time zero"
+}

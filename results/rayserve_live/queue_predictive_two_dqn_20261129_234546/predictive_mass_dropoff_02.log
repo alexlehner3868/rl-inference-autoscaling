@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 9490
+
+Validation Summary
+On-time: 37.39 %
+On-time frames: 3548 / 9490
+Completed late: 4927
+Failed requests: 0
+Unfinished at cutoff: 3
+Average workers: 6.4
+Total reward: -10251.97
+Average ready workers: 6.25
+Dropped (full/deadline): 0 / 1012
+Scaling changes: 12
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/predictive_mass_dropoff_02

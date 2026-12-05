@@ -1,0 +1,11 @@
+{
+  "lookahead_seconds": 6.0,
+  "margin_workers": 1,
+  "initial_workers": 1,
+  "on_time_percentage": 99.25173166334567,
+  "worst_workload": "mixed_churn_04",
+  "worst_workload_percentage": 93.05991154000804,
+  "workloads_at_least_99": 14,
+  "worker_seconds_per_seed": 27868.581333313923,
+  "average_workers": 4.644763555552321
+}

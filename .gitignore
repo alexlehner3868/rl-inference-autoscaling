@@ -7,3 +7,4 @@ data/
 .DS_Store
 
 benchmark_results/
+agent/run_ppo_grid.sh

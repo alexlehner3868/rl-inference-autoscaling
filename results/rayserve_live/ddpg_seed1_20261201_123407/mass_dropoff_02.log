@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 9490
+
+Validation Summary
+On-time: 21.93 %
+On-time frames: 2081 / 9490
+Completed late: 6495
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.91
+Total reward: -15126.21
+Average ready workers: 6.99
+Dropped (full/deadline): 0 / 914
+Scaling changes: 59
+Results saved in: results/rayserve_live/ddpg_seed1_20261201_123407/mass_dropoff_02

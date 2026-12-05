@@ -1,0 +1,3 @@
+controller,add,remove,patience,name,runs,complete,meets_target,on_time_percentage,worst_workload_percentage,worker_seconds_per_seed,late_per_seed,dropped_per_seed,scaling_changes_per_seed,window,down_steps
+queue,10,1,20,queue_a10_r1_p20,30,True,False,94.40236074351252,89.73968674167219,21851.66666671904,1294.6666666666667,4781.666666666667,255.33333333333334,,
+predictive,,,,predictive_w3_d10,30,True,False,93.83803352499163,82.97374806971101,22214.333333395014,1347.0,5348.666666666667,354.6666666666667,3,10

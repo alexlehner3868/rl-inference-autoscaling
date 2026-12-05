@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 9700
+
+Validation Summary
+On-time: 92.78 %
+On-time frames: 9000 / 9700
+Completed late: 351
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.32
+Total reward: 4799.3
+Average ready workers: 9.14
+Dropped (full/deadline): 0 / 349
+Scaling changes: 13
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/queue_mass_dropoff_03

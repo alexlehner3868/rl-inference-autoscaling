@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 7590
+
+Validation Summary
+On-time: 96.19 %
+On-time frames: 7301 / 7590
+Completed late: 160
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.76
+Total reward: 3792.8
+Average ready workers: 9.49
+Dropped (full/deadline): 0 / 129
+Scaling changes: 11
+Results saved in: results/rayserve_live/tuned_midpoint_20261129_233023/queue_flash_crowds_01

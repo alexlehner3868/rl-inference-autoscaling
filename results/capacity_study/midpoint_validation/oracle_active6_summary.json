@@ -1,0 +1,11 @@
+{
+  "lookahead_seconds": 6,
+  "policy": "target 10 if demand occurs within six seconds or queue is nonempty, else target 1",
+  "initial_workers": 1,
+  "on_time_percentage": 99.40146123920675,
+  "worst_workload": "mixed_churn_04",
+  "worst_workload_percentage": 94.60394049055087,
+  "workloads_at_least_99": 17,
+  "worker_seconds_per_seed": 53340.54766691423,
+  "average_workers": 8.890091277819039
+}

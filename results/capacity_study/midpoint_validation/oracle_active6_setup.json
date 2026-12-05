@@ -1,0 +1,15 @@
+{
+  "policy": "target 10 if demand occurs within six seconds or queue is nonempty, else target 1",
+  "calibration": {
+    "service_seconds": 0.09491,
+    "service_std_seconds": 0.0104635,
+    "startup_seconds": 3.0,
+    "startup_std_seconds": 0.7
+  },
+  "evaluation_seeds": {
+    "0": 3653403231,
+    "1": 2032329983,
+    "2": 3597359297
+  },
+  "ppo_model_used_for_noise_seeds": "ppo_params_midpoint_01_cost1_steps30720_lr0p0003_rollout1024_seed2"
+}

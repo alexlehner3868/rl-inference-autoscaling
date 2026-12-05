@@ -1,0 +1,33 @@
+{
+  "minimum_on_time_percentage": 99.0,
+  "configuration": {
+    "worker_cost": 1.0,
+    "timesteps": 30720,
+    "learning_rate": 0.0003,
+    "n_steps": 1024,
+    "train_seeds": 3,
+    "workloads": 20,
+    "on_time_percentage": 99.18733592687478,
+    "worst_workload_percentage": 91.8335343787696,
+    "worker_seconds_per_run": 56119.055444625876,
+    "late_per_run": 222.11111111111111,
+    "dropped_per_run": 1137.6666666666667,
+    "meets_target": false
+  },
+  "model": {
+    "worker_cost": 1.0,
+    "timesteps": 30720,
+    "learning_rate": 0.0003,
+    "n_steps": 1024,
+    "actual_timesteps": 30720,
+    "train_seed": 2,
+    "model": "results/ppo_grid/ppo_params_midpoint_01/models/ppo_params_midpoint_01_cost1_steps30720_lr0p0003_rollout1024_seed2",
+    "workloads": 20,
+    "on_time_percentage": 99.40146123920675,
+    "worst_workload_percentage": 94.60394049055087,
+    "worker_seconds_per_run": 59997.14866704784,
+    "late_per_run": 212.66666666666666,
+    "dropped_per_run": 779.3333333333334,
+    "meets_target": false
+  }
+}

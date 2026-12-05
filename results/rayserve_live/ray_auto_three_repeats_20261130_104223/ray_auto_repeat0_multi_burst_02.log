@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 5800
+
+Validation Summary
+On-time: 82.53 %
+On-time frames: 4787 / 5800
+Completed late: 769
+Failed requests: 134
+Unfinished at cutoff: 0
+Average workers: 8.82
+Total reward: 87.2
+Average ready workers: 7.43
+Dropped (full/deadline): 110 / 0
+Scaling changes: 115
+Results saved in: results/rayserve_live/ray_auto_three_repeats_20261130_104223/ray_auto_repeat0_multi_burst_02

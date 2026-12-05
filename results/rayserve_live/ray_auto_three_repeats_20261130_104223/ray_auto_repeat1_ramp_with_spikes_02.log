@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 7920
+
+Validation Summary
+On-time: 81.2 %
+On-time frames: 6431 / 7920
+Completed late: 1130
+Failed requests: 126
+Unfinished at cutoff: 2
+Average workers: 8.56
+Total reward: 863.39
+Average ready workers: 7.3
+Dropped (full/deadline): 231 / 0
+Scaling changes: 105
+Results saved in: results/rayserve_live/ray_auto_three_repeats_20261130_104223/ray_auto_repeat1_ramp_with_spikes_02

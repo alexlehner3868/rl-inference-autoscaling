@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 5010
+
+Validation Summary
+On-time: 85.07 %
+On-time frames: 4262 / 5010
+Completed late: 412
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.49
+Total reward: 512.52
+Average ready workers: 7.21
+Dropped (full/deadline): 0 / 336
+Scaling changes: 26
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/predictive_mixed_churn_02

@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 12460
+
+Validation Summary
+On-time: 67.79 %
+On-time frames: 8447 / 12460
+Completed late: 2762
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.34
+Total reward: -2384.21
+Average ready workers: 9.18
+Dropped (full/deadline): 1167 / 84
+Scaling changes: 11
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/queue_ramp_with_spikes_04

@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 7590
+
+Validation Summary
+On-time: 91.13 %
+On-time frames: 6917 / 7590
+Completed late: 476
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.44
+Total reward: 3336.78
+Average ready workers: 7.35
+Dropped (full/deadline): 0 / 197
+Scaling changes: 7
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/predictive_flash_crowds_01

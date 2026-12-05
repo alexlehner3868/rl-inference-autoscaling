@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 7910
+
+Validation Summary
+On-time: 92.53 %
+On-time frames: 7319 / 7910
+Completed late: 501
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.34
+Total reward: 3631.54
+Average ready workers: 8.22
+Dropped (full/deadline): 0 / 90
+Scaling changes: 10
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/predictive_ramp_with_spikes_03

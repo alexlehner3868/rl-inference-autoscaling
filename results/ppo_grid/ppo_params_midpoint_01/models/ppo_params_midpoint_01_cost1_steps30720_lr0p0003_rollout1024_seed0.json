@@ -1,0 +1,16 @@
+{
+  "worker_cost": 1.0,
+  "timesteps": 30720,
+  "seed": 0,
+  "max_workers": 10,
+  "learning_rate": 0.0003,
+  "n_steps": 1024,
+  "actual_timesteps": 30720,
+  "normalized_observation": true,
+  "action_mode": "target_1_to_10",
+  "service_noise_std_ms": 10.4635,
+  "startup_noise_std_seconds": 0.7,
+  "calibration_dir": "/home/jasba/ECERL/rl-inference-autoscaling/results/calibration",
+  "service_mean_seconds": 0.09491,
+  "startup_mean_seconds": 3.0
+}

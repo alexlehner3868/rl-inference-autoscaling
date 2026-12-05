@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 7460
+
+Validation Summary
+On-time: 80.91 %
+On-time frames: 6036 / 7460
+Completed late: 869
+Failed requests: 218
+Unfinished at cutoff: 0
+Average workers: 9.27
+Total reward: 378.15
+Average ready workers: 7.9
+Dropped (full/deadline): 337 / 0
+Scaling changes: 117
+Results saved in: results/rayserve_live/ray_auto_three_repeats_20261130_104223/ray_auto_repeat1_flash_crowds_03

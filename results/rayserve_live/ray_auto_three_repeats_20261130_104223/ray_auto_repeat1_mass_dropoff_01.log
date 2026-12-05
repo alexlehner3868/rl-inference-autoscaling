@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 8520
+
+Validation Summary
+On-time: 75.66 %
+On-time frames: 6446 / 8520
+Completed late: 1254
+Failed requests: 285
+Unfinished at cutoff: 0
+Average workers: 9.76
+Total reward: -657.18
+Average ready workers: 8.45
+Dropped (full/deadline): 535 / 0
+Scaling changes: 107
+Results saved in: results/rayserve_live/ray_auto_three_repeats_20261130_104223/ray_auto_repeat1_mass_dropoff_01

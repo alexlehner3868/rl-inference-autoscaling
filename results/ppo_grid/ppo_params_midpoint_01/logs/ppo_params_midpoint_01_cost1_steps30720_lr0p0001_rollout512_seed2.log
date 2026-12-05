@@ -1,0 +1,69 @@
+flash_crowds_01 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_01 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_01 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+flash_crowds_02 seed 0 - on time: 99.99 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_02 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_02 seed 2 - on time: 99.99 % - avg workers: 9.0 - scaling changes: 8
+flash_crowds_03 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_03 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_03 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+flash_crowds_04 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_04 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+flash_crowds_04 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+mass_dropoff_01 seed 0 - on time: 98.63 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_01 seed 1 - on time: 98.92 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_01 seed 2 - on time: 98.97 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_02 seed 0 - on time: 98.76 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_02 seed 1 - on time: 99.02 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_02 seed 2 - on time: 99.08 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_03 seed 0 - on time: 98.78 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_03 seed 1 - on time: 99.05 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_03 seed 2 - on time: 99.11 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_04 seed 0 - on time: 96.37 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_04 seed 1 - on time: 96.53 % - avg workers: 9.01 - scaling changes: 10
+mass_dropoff_04 seed 2 - on time: 96.57 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_01 seed 0 - on time: 99.4 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_01 seed 1 - on time: 99.49 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_01 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 10
+mixed_churn_02 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_02 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_02 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+mixed_churn_03 seed 0 - on time: 98.91 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_03 seed 1 - on time: 99.13 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_03 seed 2 - on time: 99.17 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_04 seed 0 - on time: 87.95 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_04 seed 1 - on time: 88.09 % - avg workers: 9.01 - scaling changes: 10
+mixed_churn_04 seed 2 - on time: 88.06 % - avg workers: 9.0 - scaling changes: 8
+multi_burst_01 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_01 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_01 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+multi_burst_02 seed 0 - on time: 99.98 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_02 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_02 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+multi_burst_03 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_03 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_03 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+multi_burst_04 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_04 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+multi_burst_04 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+ramp_with_spikes_01 seed 0 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_01 seed 1 - on time: 99.99 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_01 seed 2 - on time: 100.0 % - avg workers: 9.0 - scaling changes: 8
+ramp_with_spikes_02 seed 0 - on time: 99.99 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_02 seed 1 - on time: 99.99 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_02 seed 2 - on time: 99.99 % - avg workers: 9.0 - scaling changes: 8
+ramp_with_spikes_03 seed 0 - on time: 99.96 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_03 seed 1 - on time: 100.0 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_03 seed 2 - on time: 99.97 % - avg workers: 9.0 - scaling changes: 8
+ramp_with_spikes_04 seed 0 - on time: 99.99 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_04 seed 1 - on time: 99.99 % - avg workers: 9.01 - scaling changes: 10
+ramp_with_spikes_04 seed 2 - on time: 99.98 % - avg workers: 9.0 - scaling changes: 8
+
+Validation Summary
+Overall on-time: 98.83 %
+Average workers: 9.01
+Average scaling changes: 9.53
+Total frames: 526950
+Total reward: 346677.94299977424
+On-time frames: 520785
+Results saved in: /home/jasba/ECERL/rl-inference-autoscaling/results/ppo_validation/ppo_params_midpoint_01_cost1_steps30720_lr0p0001_rollout512_seed2/comparison.csv

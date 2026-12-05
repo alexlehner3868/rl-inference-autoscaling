@@ -1,0 +1,13 @@
+[
+  {
+    "controller": "queue",
+    "add": 10,
+    "remove": 1,
+    "patience": 20
+  },
+  {
+    "controller": "predictive",
+    "window": 3,
+    "down_steps": 10
+  }
+]

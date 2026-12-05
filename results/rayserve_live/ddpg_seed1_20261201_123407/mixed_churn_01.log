@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 6850
+
+Validation Summary
+On-time: 28.61 %
+On-time frames: 1960 / 6850
+Completed late: 3508
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.63
+Total reward: -10153.71
+Average ready workers: 5.93
+Dropped (full/deadline): 0 / 1382
+Scaling changes: 183
+Results saved in: results/rayserve_live/ddpg_seed1_20261201_123407/mixed_churn_01

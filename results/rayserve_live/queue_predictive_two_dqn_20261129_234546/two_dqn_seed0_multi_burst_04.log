@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 7680
+
+Validation Summary
+On-time: 64.82 %
+On-time frames: 4978 / 7680
+Completed late: 1645
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.6
+Total reward: -3021.04
+Average ready workers: 8.14
+Dropped (full/deadline): 687 / 370
+Scaling changes: 58
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/two_dqn_seed0_multi_burst_04

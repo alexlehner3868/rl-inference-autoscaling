@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 4690
+
+Validation Summary
+On-time: 94.43 %
+On-time frames: 4429 / 4690
+Completed late: 109
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.04
+Total reward: 1192.29
+Average ready workers: 8.92
+Dropped (full/deadline): 0 / 152
+Scaling changes: 9
+Results saved in: results/rayserve_live/queue_predictive_two_dqn_20261129_234546/queue_multi_burst_01

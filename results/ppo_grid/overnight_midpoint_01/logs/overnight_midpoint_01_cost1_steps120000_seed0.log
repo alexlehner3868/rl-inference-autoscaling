@@ -1,0 +1,176 @@
+/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+----------------------------------
+| rollout/           |           |
+|    ep_len_mean     | 300       |
+|    ep_rew_mean     | -8.81e+03 |
+| time/              |           |
+|    fps             | 234       |
+|    iterations      | 1         |
+|    time_elapsed    | 4         |
+|    total_timesteps | 1024      |
+----------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 300          |
+|    ep_rew_mean          | -1.09e+04    |
+| time/                   |              |
+|    fps                  | 210          |
+|    iterations           | 2            |
+|    time_elapsed         | 9            |
+|    total_timesteps      | 2048         |
+| train/                  |              |
+|    approx_kl            | 0.0005000874 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -2.3         |
+|    explained_variance   | 0.001        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 1.51e+05     |
+|    n_updates            | 10           |
+|    policy_gradient_loss | -0.00246     |
+|    value_loss           | 3.5e+05      |
+------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 300           |
+|    ep_rew_mean          | -1.37e+04     |
+| time/                   |               |
+|    fps                  | 209           |
+|    iterations           | 3             |
+|    time_elapsed         | 14            |
+|    total_timesteps      | 3072          |
+| train/                  |               |
+|    approx_kl            | 5.3592317e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -2.3          |
+|    explained_variance   | 0.00262       |
+|    learning_rate        | 0.0003        |
+|    loss                 | 5.79e+05      |
+|    n_updates            | 20            |
+|    policy_gradient_loss | -0.000546     |
+|    value_loss           | 1.06e+06      |
+-------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 300           |
+|    ep_rew_mean          | -1.38e+04     |
+| time/                   |               |
+|    fps                  | 207           |
+|    iterations           | 4             |
+|    time_elapsed         | 19            |
+|    total_timesteps      | 4096          |
+| train/                  |               |
+|    approx_kl            | 3.7451508e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -2.3          |
+|    explained_variance   | 0.00234       |
+|    learning_rate        | 0.0003        |
+|    loss                 | 7.84e+05      |
+|    n_updates            | 30            |
+|    policy_gradient_loss | -0.000474     |
+|    value_loss           | 1.86e+06      |
+-------------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 300          |
+|    ep_rew_mean          | -1.33e+04    |
+| time/                   |              |
+|    fps                  | 206          |
+|    iterations           | 5            |
+|    time_elapsed         | 24           |
+|    total_timesteps      | 5120         |
+| train/                  |              |
+|    approx_kl            | 6.222684e-05 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -2.3         |
+|    explained_variance   | 0.00183      |
+|    learning_rate        | 0.0003       |
+|    loss                 | 6.26e+05     |
+|    n_updates            | 40           |
+|    policy_gradient_loss | -0.00075     |
+|    value_loss           | 1.65e+06     |
+------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 300           |
+|    ep_rew_mean          | -1.22e+04     |
+| time/                   |               |
+|    fps                  | 204           |
+|    iterations           | 6             |
+|    time_elapsed         | 30            |
+|    total_timesteps      | 6144          |
+| train/                  |               |
+|    approx_kl            | 0.00029585126 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -2.3          |
+|    explained_variance   | 0.000909      |
+|    learning_rate        | 0.0003        |
+|    loss                 | 1.46e+05      |
+|    n_updates            | 50            |
+|    policy_gradient_loss | -0.00192      |
+|    value_loss           | 2.9e+05       |
+-------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 300           |
+|    ep_rew_mean          | -1.14e+04     |
+| time/                   |               |
+|    fps                  | 204           |
+|    iterations           | 7             |
+|    time_elapsed         | 35            |
+|    total_timesteps      | 7168          |
+| train/                  |               |
+|    approx_kl            | 0.00051392976 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -2.3          |
+|    explained_variance   | 0.000746      |
+|    learning_rate        | 0.0003        |
+|    loss                 | 7.6e+04       |
+|    n_updates            | 60            |
+|    policy_gradient_loss | -0.00254      |
+|    value_loss           | 1.55e+05      |
+-------------------------------------------
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/jasba/ECERL/rl-inference-autoscaling/agent/train_ppo.py", line 190, in <module>
+    model = train_ppo(args.timesteps, args.seed, args.output, args.worker_cost, args.normalize_observation,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/rl-inference-autoscaling/agent/train_ppo.py", line 60, in train_ppo
+    model.learn(total_timesteps=timesteps)
+  File "/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+           ^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 218, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(clipped_actions)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 222, in step
+    return self.step_wait()
+           ^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 59, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(  # type: ignore[assignment]
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/monitor.py", line 96, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/rl-inference-autoscaling/agent/dqn_env.py", line 144, in step
+    result = self.simulator.step(self.ACTIONS[action], camera_ids)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/rl-inference-autoscaling/Simulator/Simulator_queue.py", line 267, in step
+    self._advance_tick(camera_ids)
+  File "/home/jasba/ECERL/rl-inference-autoscaling/Simulator/Simulator_queue.py", line 244, in _advance_tick
+    self.max_queue_length = max(self.max_queue_length, len(self.queue))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

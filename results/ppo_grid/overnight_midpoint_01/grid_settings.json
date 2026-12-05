@@ -1,0 +1,20 @@
+{
+  "calibration": "/home/jasba/ECERL/rl-inference-autoscaling/results/calibration",
+  "worker_costs": [
+    "1",
+    "2",
+    "4"
+  ],
+  "timesteps": [
+    "30000",
+    "120000",
+    "300000"
+  ],
+  "train_seeds": [
+    "0",
+    "1",
+    "2"
+  ],
+  "validation_seeds": "0,1,2",
+  "minimum_on_time_percentage": 99.0
+}
