@@ -1,0 +1,27 @@
+{
+  "model": "vanilla_seed0.zip",
+  "action_mode": "target_1_to_10",
+  "normalized_observation": true,
+  "service_noise_std_ms": 10.4635,
+  "max_workers": 10,
+  "reward_settings": {
+    "on_time_reward": 1.0,
+    "failed_frame_penalty": 2.0,
+    "worker_cost": 1.0,
+    "scaling_penalty": 0.25
+  },
+  "total_reward": 110552.92900000137,
+  "workloads": 20,
+  "arrived": 175650,
+  "on_time": 169978,
+  "on_time_percentage": 96.77085112439511,
+  "late": 534,
+  "dropped_deadline": 412,
+  "dropped_full": 4612,
+  "unfinished_frames": 114,
+  "worker_seconds": 47296.57099999863,
+  "average_workers": 7.882761833333105,
+  "p95_latency_seconds": 0.66,
+  "scaling_changes": 4050,
+  "blocked_actions": 213
+}
