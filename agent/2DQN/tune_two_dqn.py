@@ -115,7 +115,7 @@ def run_configuration(task):
         row.pop("latencies")
         row.update(settings)
         row["training_weight_reward"] = calculate_reward(
-            row["on_time"], row["late"] + row["dropped_deadline"] + row["dropped_full"],
+            row["on_time"], row["arrived"] - row["on_time"],
             row["worker_seconds"], row["scaling_changes"], worker_cost=cost)
         rows.append(row)
     result = summarize(settings, rows)

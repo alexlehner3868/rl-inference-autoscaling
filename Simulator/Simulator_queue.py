@@ -99,7 +99,8 @@ class Simulator:
 
     # define a New worker with ready_at, finish_at, frame, and retiring attributes
     def _new_worker(self, ready_at):
-        return {"ready_at": ready_at,"finish_at": None,"frame": None,"retiring": False}
+        return {"ready_at": ready_at, "launched_at": self.tick,
+                "finish_at": None, "frame": None, "retiring": False}
 
     def _sample_service_ticks(self):
         if self.config.service_time_std_seconds == 0:
@@ -334,8 +335,9 @@ class Simulator:
         summary = {
             "controller": controller, "workload": workload,
             "total_reward": sum(row["reward"] for row in self.history) if "reward" in final else calculate_reward(
-                self.on_time, self.late + self.dropped_deadline + self.dropped_full,
+                self.on_time, self.arrived - self.on_time,
                 self.worker_seconds, scaling_changes),
+            "reward_cutoff_policy": "unfinished_are_failed_at_cutoff_v1",
             "configuration": asdict(self.config), "service_noise_seed": self.seed,
             "duration_seconds": final["time_seconds"],
             "effective_service_seconds": self.service_ticks * self.config.tick_seconds,
@@ -354,6 +356,7 @@ class Simulator:
             "capacity_timeline": [{"time_seconds": t, "capacity_fps": rate}
                                   for t, rate in self.capacity_timeline],
             "notes": ["On-time percentage uses all arrived frames, including drops and unfinished work.",
+                      "Reward penalizes unfinished frames once at the cutoff, at the failed-frame rate.",
                       "Latency statistics include completed frames only. No drain period is added.",
                       "Service times use the configured Gaussian spread at arrival and are rounded to at least one tick.",
                       "New workers use the configured Gaussian startup spread and are ready after at least one tick.",

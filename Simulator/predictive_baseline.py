@@ -131,7 +131,7 @@ def run_workload(file, output, calibration, *, window=WINDOW, scale_down_steps=S
             row["demand_fps"] > sim.max_workers / (sim.service_ticks * config.tick_seconds)
             for row in sim.history) * decision,
         "total_reward": calculate_reward(
-            sim.on_time, sim.late + sim.dropped_deadline + sim.dropped_full,
+            sim.on_time, sim.arrived - sim.on_time,
             sim.worker_seconds, sim.action_counts["add"] + sim.action_counts["remove"]),
     }
     if output is not None:

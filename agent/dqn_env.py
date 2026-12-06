@@ -8,6 +8,7 @@ from gymnasium import spaces
 
 from Simulator.Simulator_queue import Simulator, SimulatorConfig, calculate_reward
 from agent.observation import normalize_observation
+from agent.startup_observation import startup_time_slots
 
 
 class InferenceScalingEnv(gym.Env):
@@ -39,6 +40,7 @@ class InferenceScalingEnv(gym.Env):
         target_actions: bool = False,
         service_time_std_seconds: float | None = None,
         startup_time_std_seconds: float | None = None,
+        startup_progress: bool = False,
     ):
         super().__init__()
 
@@ -58,6 +60,9 @@ class InferenceScalingEnv(gym.Env):
         self.scaling_penalty = scaling_penalty
         self.normalized_observation = normalized_observation
         self.target_actions = target_actions
+        self.startup_progress = startup_progress
+        if startup_progress and max_workers is None:
+            raise ValueError("Startup slots require a maximum worker count")
         self.service_time_std_seconds = (SimulatorConfig.service_time_std_seconds if service_time_std_seconds is None
                                          else service_time_std_seconds)
         self.startup_time_std_seconds = (SimulatorConfig.startup_time_std_seconds if startup_time_std_seconds is None
@@ -70,9 +75,10 @@ class InferenceScalingEnv(gym.Env):
         if target_actions:
             self.ACTIONS = {i: ("target", i + 1) for i in range(max_workers)}
 
+        observation_size = 5 + (max_workers if startup_progress else 0)
         self.observation_space = spaces.Box(
-            low=np.zeros(5, dtype=np.float32),
-            high=np.full(5, np.inf, dtype=np.float32),
+            low=np.zeros(observation_size, dtype=np.float32),
+            high=np.full(observation_size, np.inf, dtype=np.float32),
             dtype=np.float32,
         )
 
@@ -132,6 +138,8 @@ class InferenceScalingEnv(gym.Env):
     def step(self, action: int):
         if self.simulator is None or self.workload is None:
             raise RuntimeError("Call reset() before step()")
+        if self.simulator.tick * self.simulator.config.tick_seconds >= self.workload["duration_seconds"] - 1e-9:
+            raise RuntimeError("Episode has ended; call reset() before step()")
 
         action = int(action)
 
@@ -168,19 +176,24 @@ class InferenceScalingEnv(gym.Env):
         applied_scaling_changes = result["applied_scaling_changes"]
         scaled = applied_scaling_changes > 0
 
+        terminated = (
+            result["time_seconds"]
+            >= self.workload["duration_seconds"] - 1e-9
+        )
+
+        terminal_unfinished = result["waiting"] + result["processing"] if terminated else 0
         reward = calculate_reward(
-            on_time_frames, late_frames + dropped_frames, interval_worker_seconds, float(applied_scaling_changes),
+            on_time_frames, late_frames + dropped_frames + terminal_unfinished,
+            interval_worker_seconds, float(applied_scaling_changes),
             on_time_reward=self.on_time_reward, failed_frame_penalty=self.failed_frame_penalty,
             worker_cost=self.worker_cost, scaling_penalty=self.scaling_penalty,
         )
 
         self.total_reward += float(reward)
-        self.simulator.history[-1].update(reward=float(reward), total_reward=self.total_reward)
-
-        terminated = (
-            result["time_seconds"]
-            >= self.workload["duration_seconds"] - 1e-9
-        )
+        self.simulator.history[-1].update(
+            reward=float(reward), total_reward=self.total_reward,
+            terminal_unfinished_frames=terminal_unfinished,
+            terminal_unfinished_penalty=self.failed_frame_penalty * terminal_unfinished)
 
         info = dict(result)
 
@@ -193,6 +206,8 @@ class InferenceScalingEnv(gym.Env):
             scaled=scaled,
             reward=float(reward),
             total_reward=self.total_reward,
+            terminal_unfinished_frames=terminal_unfinished,
+            terminal_unfinished_penalty=self.failed_frame_penalty * terminal_unfinished,
         )
 
         return (
@@ -230,7 +245,7 @@ class InferenceScalingEnv(gym.Env):
 
     def _get_observation(self) -> np.ndarray:
         if self.simulator is None:
-            return np.zeros(5, dtype=np.float32)
+            return np.zeros(self.observation_space.shape, dtype=np.float32)
 
         camera_ids = self._current_camera_ids()
 
@@ -270,7 +285,19 @@ class InferenceScalingEnv(gym.Env):
             ],
             dtype=np.float32,
         )
-        return normalize_observation(observation) if self.normalized_observation else observation
+        if self.normalized_observation:
+            observation = normalize_observation(observation)
+        if self.startup_progress:
+            seconds_per_tick = self.simulator.config.tick_seconds
+            launches = [w["launched_at"] * seconds_per_tick
+                        for w in self.simulator.workers
+                        if w["ready_at"] > self.simulator.tick and not w["retiring"]]
+            slots = startup_time_slots(launches, self.simulator.tick * seconds_per_tick,
+                                       self.simulator.config.startup_seconds, self.max_workers)
+            if self.normalized_observation:
+                slots /= self.simulator.config.startup_seconds
+            observation = np.concatenate((observation, slots))
+        return observation
 
     def _counters(self):
         return {
