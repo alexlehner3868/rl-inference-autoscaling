@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 7590
+
+Validation Summary
+On-time: 72.86 %
+On-time frames: 5530 / 7590
+Completed late: 29
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.34
+Total reward: -1395.71
+Average ready workers: 8.89
+Dropped (full/deadline): 0 / 2031
+Scaling changes: 19
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison/ray_auto_flash_crowds_01

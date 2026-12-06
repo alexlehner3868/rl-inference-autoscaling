@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 5010
+
+Validation Summary
+On-time: 59.48 %
+On-time frames: 2980 / 5010
+Completed late: 39
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 4.85
+Total reward: -2552.21
+Average ready workers: 4.19
+Dropped (full/deadline): 0 / 1991
+Scaling changes: 63
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/predictive_mixed_churn_02

@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 36.9,
+  "available_memory_bytes": 2261155840,
+  "busiest_processes": [
+    {
+      "pid": 38743,
+      "name": "Discord Helper (Renderer)",
+      "cpu_percent": 23.9
+    },
+    {
+      "pid": 38492,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 19.6
+    },
+    {
+      "pid": 59912,
+      "name": "replayd",
+      "cpu_percent": 19.4
+    },
+    {
+      "pid": 19815,
+      "name": "Google Chrome Helper (Aperitif)",
+      "cpu_percent": 9.1
+    },
+    {
+      "pid": 59512,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 5.4
+    }
+  ]
+}

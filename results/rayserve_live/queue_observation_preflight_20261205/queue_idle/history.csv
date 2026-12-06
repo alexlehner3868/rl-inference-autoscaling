@@ -1,0 +1,6 @@
+seconds,demand_fps,queue_length,inflight,target_replicas,ready_replicas,starting_replicas,allocated_replicas,arrived,on_time,late,failed,dropped_full,dropped_deadline
+0.0,10,0,1,1,1,0,1,1,0,0,0,0,0
+1.01,10,0,1,1,1,0,1,11,10,0,0,0,0
+2.01,10,0,1,1,1,0,1,21,20,0,0,0,0
+3.0,10,0,1,1,1,0,1,31,30,0,0,0,0
+4.01,10,0,1,1,1,0,1,41,40,0,0,0,0

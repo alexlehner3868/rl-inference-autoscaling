@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 69.7,
+  "available_memory_bytes": 2055241728,
+  "busiest_processes": [
+    {
+      "pid": 38492,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 18.4
+    },
+    {
+      "pid": 38954,
+      "name": "com.apple.siri.embeddedspeech",
+      "cpu_percent": 15.8
+    },
+    {
+      "pid": 38743,
+      "name": "Discord Helper (Renderer)",
+      "cpu_percent": 14.1
+    },
+    {
+      "pid": 11788,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 10.7
+    },
+    {
+      "pid": 19803,
+      "name": "Google Chrome",
+      "cpu_percent": 7.9
+    }
+  ]
+}

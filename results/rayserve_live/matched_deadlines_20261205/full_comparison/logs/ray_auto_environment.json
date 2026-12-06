@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 90.9,
+  "available_memory_bytes": 2019278848,
+  "busiest_processes": [
+    {
+      "pid": 74250,
+      "name": "NewsToday2",
+      "cpu_percent": 44.0
+    },
+    {
+      "pid": 38492,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 21.9
+    },
+    {
+      "pid": 74248,
+      "name": "CalendarWidgetExtension",
+      "cpu_percent": 16.4
+    },
+    {
+      "pid": 74251,
+      "name": "ScreenTimeWidgetExtension",
+      "cpu_percent": 15.2
+    },
+    {
+      "pid": 38743,
+      "name": "Discord Helper (Renderer)",
+      "cpu_percent": 14.9
+    }
+  ]
+}

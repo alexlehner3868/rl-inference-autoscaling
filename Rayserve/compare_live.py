@@ -16,11 +16,12 @@ COLUMNS = (
     'on_time_percentage', 'http_concurrency_limit',
     'worker_seconds', 'ready_worker_seconds',
     'average_workers', 'average_ready_workers', 'p95_latency_seconds',
-    'scaling_changes',
+    'scaling_changes', 'total_reward',
 )
 MATCHING_SETTINGS = (
     'duration_seconds', 'scheduled_frames', 'frame_deadline_seconds',
     'request_timeout_seconds', 'queue_capacity_frames', 'max_workers', 'video',
+    'deadline_policy',
 )
 
 

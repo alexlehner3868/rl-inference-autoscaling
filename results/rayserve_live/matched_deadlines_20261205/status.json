@@ -1,0 +1,10 @@
+{
+  "stage": "complete",
+  "completed_tuning_runs": 18,
+  "total_tuning_runs": 18,
+  "active_comparison": "full_comparison_v2",
+  "comparison_status_file": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/status.json",
+  "note": "All 220 comparison runs complete. See full_comparison_v2/verification.json for resource-accounting and evaluation limitations.",
+  "completed_comparison_runs": 220,
+  "total_comparison_runs": 220
+}

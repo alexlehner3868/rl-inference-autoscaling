@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 39.9,
+  "available_memory_bytes": 4098686976,
+  "busiest_processes": [
+    {
+      "pid": 2978,
+      "name": "healthappd",
+      "cpu_percent": 35.7
+    },
+    {
+      "pid": 3350,
+      "name": "contactsd",
+      "cpu_percent": 17.1
+    },
+    {
+      "pid": 16132,
+      "name": "Python",
+      "cpu_percent": 10.9
+    },
+    {
+      "pid": 1317,
+      "name": "dataaccessd",
+      "cpu_percent": 10.7
+    },
+    {
+      "pid": 981,
+      "name": "accountsd",
+      "cpu_percent": 9.8
+    }
+  ]
+}

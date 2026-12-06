@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 10770
+
+Validation Summary
+On-time: 86.47 %
+On-time frames: 9313 / 10770
+Completed late: 11
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.42
+Total reward: 3857.09
+Average ready workers: 7.55
+Dropped (full/deadline): 0 / 1446
+Scaling changes: 64
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/dqn_dueling_mixed_churn_03

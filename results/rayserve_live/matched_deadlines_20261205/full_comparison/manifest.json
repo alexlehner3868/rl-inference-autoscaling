@@ -1,0 +1,293 @@
+{
+  "plan": {
+    "methods": {
+      "ray_auto": [
+        "ray_auto",
+        null
+      ],
+      "fixed": [
+        "fixed",
+        null
+      ],
+      "queue": [
+        "queue",
+        null
+      ],
+      "predictive": [
+        "predictive",
+        null
+      ],
+      "dqn_vanilla": [
+        "dqn",
+        "results/models/updated_dqn/vanilla_seed1.zip"
+      ],
+      "dqn_dueling": [
+        "dqn",
+        "results/models/updated_dqn/dueling_seed2.zip"
+      ],
+      "dqn_nstep": [
+        "dqn",
+        "results/models/updated_dqn/nstep_seed1.zip"
+      ],
+      "dqn_dueling_nstep": [
+        "dqn",
+        "results/models/updated_dqn/dueling_nstep_seed1.zip"
+      ],
+      "two_dqn": [
+        "dqn",
+        "results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed1.zip"
+      ],
+      "ppo": [
+        "ppo",
+        "results/models/ppo_target10_cost2_seed1.zip"
+      ],
+      "ddpg": [
+        "ddpg",
+        "results/models/ddpg_cost1_seed1.zip"
+      ]
+    },
+    "models": {
+      "dqn_vanilla": {
+        "path": "results/models/updated_dqn/vanilla_seed1.zip",
+        "sha256": "079932a67dad7efb6e9a0ffea0443265eb71044b1f2a42d3f303b970d8731af5",
+        "metadata": {
+          "model": "vanilla_seed1.zip",
+          "variant": "vanilla",
+          "timesteps": 61440,
+          "seed": 1,
+          "n_steps": 1,
+          "on_time_reward": 1.0,
+          "failed_frame_penalty": 2.0,
+          "worker_cost": 1.0,
+          "scaling_penalty": 0.25,
+          "batch_size": 64,
+          "buffer_size": 50000,
+          "learning_starts": 1000,
+          "action_mode": "target_1_to_10",
+          "normalized_observation": true,
+          "service_noise_std_ms": 10.4635,
+          "startup_noise_std_seconds": 0.7,
+          "max_workers": 10
+        }
+      },
+      "dqn_dueling": {
+        "path": "results/models/updated_dqn/dueling_seed2.zip",
+        "sha256": "7ef34e71afac07cfc609537e378d52fab94fe4bb46acad6e7a4e98f88b0d3cac",
+        "metadata": {
+          "model": "dueling_seed2.zip",
+          "variant": "dueling",
+          "timesteps": 61440,
+          "seed": 2,
+          "n_steps": 1,
+          "on_time_reward": 1.0,
+          "failed_frame_penalty": 2.0,
+          "worker_cost": 1.0,
+          "scaling_penalty": 0.25,
+          "batch_size": 64,
+          "buffer_size": 50000,
+          "learning_starts": 1000,
+          "action_mode": "target_1_to_10",
+          "normalized_observation": true,
+          "service_noise_std_ms": 10.4635,
+          "startup_noise_std_seconds": 0.7,
+          "max_workers": 10
+        }
+      },
+      "dqn_nstep": {
+        "path": "results/models/updated_dqn/nstep_seed1.zip",
+        "sha256": "0cb120fa8849bb8edfeda29f434ecee0070bda18a1f94dd0c2892dbbcf748f55",
+        "metadata": {
+          "model": "nstep_seed1.zip",
+          "variant": "nstep",
+          "timesteps": 61440,
+          "seed": 1,
+          "n_steps": 3,
+          "on_time_reward": 1.0,
+          "failed_frame_penalty": 2.0,
+          "worker_cost": 1.0,
+          "scaling_penalty": 0.25,
+          "batch_size": 64,
+          "buffer_size": 50000,
+          "learning_starts": 1000,
+          "action_mode": "target_1_to_10",
+          "normalized_observation": true,
+          "service_noise_std_ms": 10.4635,
+          "startup_noise_std_seconds": 0.7,
+          "max_workers": 10
+        }
+      },
+      "dqn_dueling_nstep": {
+        "path": "results/models/updated_dqn/dueling_nstep_seed1.zip",
+        "sha256": "425c2919e5c27e6785330a0e6ab277eb54227f94bda0dee24dcb4c2eaf3ec72a",
+        "metadata": {
+          "model": "dueling_nstep_seed1.zip",
+          "variant": "dueling_nstep",
+          "timesteps": 61440,
+          "seed": 1,
+          "n_steps": 3,
+          "on_time_reward": 1.0,
+          "failed_frame_penalty": 2.0,
+          "worker_cost": 1.0,
+          "scaling_penalty": 0.25,
+          "batch_size": 64,
+          "buffer_size": 50000,
+          "learning_starts": 1000,
+          "action_mode": "target_1_to_10",
+          "normalized_observation": true,
+          "service_noise_std_ms": 10.4635,
+          "startup_noise_std_seconds": 0.7,
+          "max_workers": 10
+        }
+      },
+      "two_dqn": {
+        "path": "results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed1.zip",
+        "sha256": "8aae47bcea893b942a98e16ad7a5c32f06c56ff2285ce568eca3514402f1fcdb",
+        "metadata": {
+          "total_timesteps": 61440,
+          "steps_per_network": 30720,
+          "seed": 1,
+          "worker_cost": 1.0,
+          "on_time_reward": 1.0,
+          "failed_frame_penalty": 2.0,
+          "scaling_penalty": 0.25,
+          "max_workers": 10,
+          "action_mode": "target_1_to_10",
+          "normalized_observation": true,
+          "service_noise_std_ms": 10.4635,
+          "startup_noise_std_seconds": 0.7,
+          "method": "two_dqn",
+          "reward": {
+            "on_time_reward": 1.0,
+            "failed_frame_penalty": 2.0,
+            "worker_cost": 1.0,
+            "scaling_penalty": 0.25
+          },
+          "simulator_configuration": {
+            "camera_fps": 10.0,
+            "service_seconds": 0.09491,
+            "service_time_std_seconds": 0.0104635,
+            "startup_seconds": 3.0,
+            "startup_time_std_seconds": 0.7,
+            "deadline_seconds": 1.0,
+            "decision_seconds": 1.0,
+            "tick_seconds": 0.001,
+            "initial_workers": 1,
+            "min_serving_workers": 1,
+            "max_workers": 10,
+            "queue_capacity_frames": 50
+          }
+        }
+      },
+      "ppo": {
+        "path": "results/models/ppo_target10_cost2_seed1.zip",
+        "sha256": "9d7f09402eac60e1c2fa4d7d0946e81ebace0338e3e4c8efc2f1ad14892b2685",
+        "metadata": {
+          "worker_cost": 2.0,
+          "timesteps": 30000,
+          "seed": 1,
+          "max_workers": 10,
+          "normalized_observation": true,
+          "action_mode": "target_1_to_10"
+        }
+      },
+      "ddpg": {
+        "path": "results/models/ddpg_cost1_seed1.zip",
+        "sha256": "cc2402deef6a0e0889d69c26d05120579f49c9f983b3f6251d772133061d88fc",
+        "metadata": {
+          "algorithm": "DDPG",
+          "action_mode": "continuous_target_1_to_max",
+          "action_mapping": "target = min(max_workers, 1 + floor((clip(action, -1, 1) + 1) * max_workers / 2 + 1e-6))",
+          "normalized_observation": true,
+          "max_workers": 10,
+          "worker_cost": 1.0,
+          "seed": 1,
+          "timesteps": 30720,
+          "actual_timesteps": 30720,
+          "learning_rate": 0.001,
+          "buffer_size": 50000,
+          "learning_starts": 1000,
+          "batch_size": 256,
+          "action_noise_std": 0.2,
+          "calibration_dir": "/home/jasba/ECERL/rl-inference-autoscaling/results/calibration",
+          "service_mean_seconds": 0.09491,
+          "startup_mean_seconds": 3.0,
+          "service_noise_std_ms": 10.4635,
+          "startup_noise_std_seconds": 0.7
+        }
+      }
+    },
+    "settings": [
+      "--duration",
+      "0",
+      "--workers",
+      "7",
+      "--max-workers",
+      "10",
+      "--queue-size",
+      "50",
+      "--deadline",
+      "1",
+      "--request-timeout",
+      "4",
+      "--add-threshold",
+      "3",
+      "--remove-threshold",
+      "1",
+      "--patience",
+      "10",
+      "--forecast-window",
+      "5",
+      "--predictive-down-steps",
+      "5"
+    ],
+    "workloads": {
+      "flash_crowds_01.json": "f5d7a292bf5ed630ed61c9f979be70e9e24a8f8fadd305bec3c22bfb231e8e79",
+      "flash_crowds_02.json": "a4432cfb6cdf29ef4edb23301df67659a8e690f5307775bdbd863733b1afa54f",
+      "flash_crowds_03.json": "6c5e8395e58bd3d7596f43e7070db8527e75fd2eacded2b774344753e15a9e54",
+      "flash_crowds_04.json": "f0a0a9d5dc352df95ef47f89314fc1e4d568a6b9442e827793fc426722b71585",
+      "mass_dropoff_01.json": "3ea743b5444164f0364aa511fa6f09a566573342f6f78ee70c25801334dd9c20",
+      "mass_dropoff_02.json": "7e044d1ae232c5c04ddec8052523706c1d10bcc5e504d0338a5ff83701c3650b",
+      "mass_dropoff_03.json": "1a8ec4bd3ed15a8eff70ee64ecc7f039f5476f66e7c69cccbbf89c3272b60e3a",
+      "mass_dropoff_04.json": "0a41a35a758d22ae5383c5fce0443bc72172944587738021c3b25c00cd84201c",
+      "mixed_churn_01.json": "d88295b64d476439fb2727b91efe459c02756dc252b84cd5122533825f20b0e1",
+      "mixed_churn_02.json": "f007e66f86da4954028887ad73348cb2b14b474ee296ef90714df1633babc997",
+      "mixed_churn_03.json": "5c333c278c57d3b65914c2850ff61cc9f7fd083823aac8dd9d5c04f2da7f0bc6",
+      "mixed_churn_04.json": "6ebed9ad275d4125ca5200ec325c330aecf98ec9e25e93d2527e1f8f3c0aa359",
+      "multi_burst_01.json": "5546f12365d8905ce95cea4f9b13a56371d783b22463fc21a0f70c760c0b43f7",
+      "multi_burst_02.json": "abb3556cae7e1461bf215be94ad1c8eabbf9edffb6dc425b1bc46666fb4faa04",
+      "multi_burst_03.json": "5a6ebc0e0978e45135282484909838dd25603111c05aecf4eada585a019649a7",
+      "multi_burst_04.json": "2628259bbca0896cc5cd8031da008b022375a3424d2dd85425e902939ded1dde",
+      "ramp_with_spikes_01.json": "45b20a34ace2c795a594fb3c5bb46794a6fbe43f0df8f629bb162be411568571",
+      "ramp_with_spikes_02.json": "c34d921e134c74f7c8756d66379c4397def5651a78f7dbbabd0f9c5600340ece",
+      "ramp_with_spikes_03.json": "d0149e534f61c12d39e730b595ab4e021b49475f03fb76a6c562e577a966531a",
+      "ramp_with_spikes_04.json": "17d07dfa78724dbb9fb8f0e514fc547055a15961385a725c91eac1d9e1be98df"
+    },
+    "video_sha256": "391d9a32dad1d047cbb5538f180415386d81eee508db2d4cf64d538bc40874b8",
+    "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "live_runner_sha256": "b124841002d9d57ad35927c84e076940fe6e43c39634c29453d013057c1bc257",
+    "service_sha256": "0e64bc1c281372771b84f19a1332072f1b1ca275b5978a6892d9471406651f36",
+    "batch_runner_sha256": "e4f48a385892c81ebc65c200dd07ca60f395dc2c108fc020bdffd3a40e4627e4",
+    "service_config_sha256": "86d8140aa0237ef78d309430af394a173d0459b85e7f63e479a1b0f9af4fd825",
+    "autoscaler_config_sha256": "1912970d4c96755731933e44c163dc8c0f2acc83d5dc6fbca1d43080bb52b89f",
+    "reward": "on_time - 2*failed_frames - worker_seconds - 0.25*scaling_changes"
+  },
+  "started": "2026-12-05T15:03:14.051096",
+  "machine": "macOS-26.6.2-arm64-arm-64bit",
+  "logical_cpus": 8,
+  "versions": {
+    "ray": "2.61.0",
+    "torch": "2.14.1",
+    "ultralytics": "8.4.174",
+    "stable-baselines3": "2.9.2"
+  },
+  "ppo_note": "Selected existing 10-worker PPO trained with cost 2; live evaluation uses cost 1.",
+  "initialization": {
+    "ray_auto": 7,
+    "fixed": 7,
+    "queue": 1,
+    "predictive": 1,
+    "all_rl_controllers": 1,
+    "accounting": "Each method starts with its specified replicas ready. Initial deployment preparation is outside the measurement window; all allocated replicas and scale-up startup during each workload are charged."
+  },
+  "evaluation_split": "All 20 validation workloads, including the four used for Ray tuning. This is a validation comparison, not held-out test performance."
+}

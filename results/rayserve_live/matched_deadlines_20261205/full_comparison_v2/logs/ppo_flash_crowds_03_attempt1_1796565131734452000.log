@@ -1,0 +1,14 @@
+Controller: ppo Duration: 300 Frames: 7460
+
+Validation Summary
+On-time: 99.2 %
+On-time frames: 7400 / 7460
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.09
+Total reward: 5148.54
+Average ready workers: 6.81
+Dropped (full/deadline): 0 / 60
+Scaling changes: 12
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/ppo_flash_crowds_03

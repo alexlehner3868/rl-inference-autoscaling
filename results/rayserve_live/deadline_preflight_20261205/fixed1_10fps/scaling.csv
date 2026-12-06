@@ -1,0 +1,6 @@
+seconds,action,applied,target_before,target_after,ready_replicas,queue_length
+0.0,hold,0,1,1,1,1
+1.01,hold,0,1,1,1,1
+2.0,hold,0,1,1,1,1
+3.0,hold,0,1,1,1,1
+4.0,hold,0,1,1,1,1

@@ -1,0 +1,122 @@
+[
+  {
+    "cpu_percent": 100.0,
+    "available_memory_gb": 1.7715911865234375,
+    "swap_in_bytes": 8542079401984,
+    "swap_out_bytes": 109581926400
+  },
+  {
+    "cpu_percent": 99.3,
+    "available_memory_gb": 1.6790008544921875,
+    "swap_in_bytes": 8542080614400,
+    "swap_out_bytes": 109581959168
+  },
+  {
+    "cpu_percent": 90.4,
+    "available_memory_gb": 1.8231353759765625,
+    "swap_in_bytes": 8542082629632,
+    "swap_out_bytes": 109582729216
+  },
+  {
+    "cpu_percent": 26.9,
+    "available_memory_gb": 1.8197784423828125,
+    "swap_in_bytes": 8542083760128,
+    "swap_out_bytes": 109582991360
+  },
+  {
+    "cpu_percent": 22.6,
+    "available_memory_gb": 1.8566131591796875,
+    "swap_in_bytes": 8542085808128,
+    "swap_out_bytes": 109583220736
+  },
+  {
+    "cpu_percent": 21.0,
+    "available_memory_gb": 1.9252471923828125,
+    "swap_in_bytes": 8542087446528,
+    "swap_out_bytes": 109583220736
+  },
+  {
+    "cpu_percent": 29.3,
+    "available_memory_gb": 1.9376068115234375,
+    "swap_in_bytes": 8542098554880,
+    "swap_out_bytes": 109583745024
+  },
+  {
+    "cpu_percent": 32.4,
+    "available_memory_gb": 1.8936309814453125,
+    "swap_in_bytes": 8542110334976,
+    "swap_out_bytes": 109583761408
+  },
+  {
+    "cpu_percent": 33.3,
+    "available_memory_gb": 1.8954925537109375,
+    "swap_in_bytes": 8542130012160,
+    "swap_out_bytes": 109583810560
+  },
+  {
+    "cpu_percent": 38.8,
+    "available_memory_gb": 1.8761444091796875,
+    "swap_in_bytes": 8542141661184,
+    "swap_out_bytes": 109583859712
+  },
+  {
+    "cpu_percent": 92.4,
+    "available_memory_gb": 1.8599700927734375,
+    "swap_in_bytes": 8542145347584,
+    "swap_out_bytes": 109584007168
+  },
+  {
+    "cpu_percent": 67.9,
+    "available_memory_gb": 1.848388671875,
+    "swap_in_bytes": 8542149623808,
+    "swap_out_bytes": 109584023552
+  },
+  {
+    "cpu_percent": 69.2,
+    "available_memory_gb": 1.8536529541015625,
+    "swap_in_bytes": 8542156783616,
+    "swap_out_bytes": 109584515072
+  },
+  {
+    "cpu_percent": 69.7,
+    "available_memory_gb": 1.8336639404296875,
+    "swap_in_bytes": 8542164762624,
+    "swap_out_bytes": 109584662528
+  },
+  {
+    "cpu_percent": 68.5,
+    "available_memory_gb": 1.8374786376953125,
+    "swap_in_bytes": 8542166761472,
+    "swap_out_bytes": 109584891904
+  },
+  {
+    "cpu_percent": 72.9,
+    "available_memory_gb": 1.834747314453125,
+    "swap_in_bytes": 8542168924160,
+    "swap_out_bytes": 109585367040
+  },
+  {
+    "cpu_percent": 73.2,
+    "available_memory_gb": 1.8384857177734375,
+    "swap_in_bytes": 8542172151808,
+    "swap_out_bytes": 109585383424
+  },
+  {
+    "cpu_percent": 72.5,
+    "available_memory_gb": 1.83807373046875,
+    "swap_in_bytes": 8542172643328,
+    "swap_out_bytes": 109585465344
+  },
+  {
+    "cpu_percent": 82.9,
+    "available_memory_gb": 1.844451904296875,
+    "swap_in_bytes": 8542173659136,
+    "swap_out_bytes": 109585612800
+  },
+  {
+    "cpu_percent": 78.6,
+    "available_memory_gb": 1.803253173828125,
+    "swap_in_bytes": 8542216110080,
+    "swap_out_bytes": 109585776640
+  }
+]

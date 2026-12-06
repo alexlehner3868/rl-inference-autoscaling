@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 12460
+
+Validation Summary
+On-time: 59.04 %
+On-time frames: 7357 / 12460
+Completed late: 104
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.2
+Total reward: -5017.75
+Average ready workers: 6.74
+Dropped (full/deadline): 1403 / 3596
+Scaling changes: 39
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/predictive_ramp_with_spikes_04

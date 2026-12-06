@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 8290
+
+Validation Summary
+On-time: 34.32 %
+On-time frames: 2845 / 8290
+Completed late: 51
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.28
+Total reward: -10242.16
+Average ready workers: 6.69
+Dropped (full/deadline): 3242 / 2152
+Scaling changes: 47
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/queue_mixed_churn_04

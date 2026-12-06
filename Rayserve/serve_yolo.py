@@ -46,28 +46,41 @@ class YOLOWorker:
     async def __call__(self, request: Request):
         # Clients send raw JPEG bytes in the POST request body
         image_bytes = await request.body()
+        deadline_header = request.headers.get('x-frame-deadline-unix')
+        try:
+            deadline = float(deadline_header) if deadline_header is not None else None
+        except ValueError:
+            return JSONResponse({'error': 'Invalid frame deadline'}, status_code=400)
         cancelled = threading.Event()
         try:
-            return await asyncio.to_thread(self._predict_bytes, image_bytes, cancelled)
+            return await asyncio.to_thread(self._predict_bytes, image_bytes, cancelled, deadline)
         except asyncio.CancelledError:
             cancelled.set()
             raise
 
-    def _predict_bytes(self, image_bytes, cancelled):
+    def _predict_bytes(self, image_bytes, cancelled, deadline=None):
         if cancelled.is_set():
             return None
+        if deadline is not None and time.time() >= deadline:
+            return JSONResponse({'error': 'Frame deadline expired'}, status_code=408)
         image = cv2.imdecode(np.frombuffer(image_bytes, dtype=np.uint8), cv2.IMREAD_COLOR)
         if image is None:
             return JSONResponse({'error': 'Send a valid JPEG frame'}, status_code=400)
         with self.model_lock:
             if cancelled.is_set():
                 return None
+            if deadline is not None and time.time() >= deadline:
+                return JSONResponse({'error': 'Frame deadline expired'}, status_code=408)
             # Prediction runs in asyncio.to_thread, not the constructor thread.
             if torch.get_num_threads() != 1:
                 torch.set_num_threads(1)
             start = time.perf_counter()
             result = self.model.predict(image, device='cpu', imgsz=640, batch=1, rect=False, conf=0.25, iou=0.7, max_det=300, save=False, verbose=False)[0]
             model_ms = (time.perf_counter() - start) * 1000
+        if cancelled.is_set():
+            return None
+        if deadline is not None and time.time() >= deadline:
+            return JSONResponse({'error': 'Frame deadline expired'}, status_code=408)
         if model_ms > 500:
             logger.warning('YOLO inference took %.1f ms in replica %s', model_ms, os.getpid())
         detections = []

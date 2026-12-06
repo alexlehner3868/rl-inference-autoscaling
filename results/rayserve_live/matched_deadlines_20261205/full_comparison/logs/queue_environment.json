@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 27.0,
+  "available_memory_bytes": 3662938112,
+  "busiest_processes": [
+    {
+      "pid": 11719,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 8.1
+    },
+    {
+      "pid": 12789,
+      "name": "IntelligencePlatformComputeService",
+      "cpu_percent": 7.2
+    },
+    {
+      "pid": 16132,
+      "name": "Python",
+      "cpu_percent": 6.3
+    },
+    {
+      "pid": 13602,
+      "name": "biomesyncd",
+      "cpu_percent": 6.1
+    },
+    {
+      "pid": 952,
+      "name": "BiomeAgent",
+      "cpu_percent": 5.8
+    }
+  ]
+}

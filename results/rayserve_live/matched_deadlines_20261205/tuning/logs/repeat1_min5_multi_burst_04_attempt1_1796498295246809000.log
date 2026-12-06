@@ -1,0 +1,12 @@
+Controller: ray_auto Duration: 300 Frames: 7680
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 701, in <module>
+    main()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 677, in main
+    summary, records, history, scaling = run_experiment(args, workload, images, model)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 484, in run_experiment
+    time.sleep(0.01)
+KeyboardInterrupt

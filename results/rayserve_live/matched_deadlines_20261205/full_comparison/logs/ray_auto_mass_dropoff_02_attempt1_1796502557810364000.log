@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 9490
+
+Validation Summary
+On-time: 48.81 %
+On-time frames: 4632 / 9490
+Completed late: 69
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.63
+Total reward: -7981.25
+Average ready workers: 8.78
+Dropped (full/deadline): 0 / 4789
+Scaling changes: 33
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison/ray_auto_mass_dropoff_02

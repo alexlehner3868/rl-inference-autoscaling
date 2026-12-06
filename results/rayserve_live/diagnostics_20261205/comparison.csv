@@ -1,0 +1,12 @@
+experiment,workload,duration_seconds,arrived,background_helper_running,controller,minimum_workers,max_ongoing_requests,request_timeout_seconds,on_time_percentage,worker_seconds,late,dropped_frames,failed_requests,unfinished_frames,scaling_changes,reward_with_all_deadline_failures
+fixed1_10fps,ray_diagnostic_constant10,30.0,300,True,fixed,1,1,4,100.0,30.0,0,0,0,0,0,270.0
+fixed7_bursts_clean_cpu,flash_crowds_01,60.0,1710,False,fixed,7,1,4.0,100.0,420.0,0,0,0,0,0,1290.0
+native_10fps,ray_diagnostic_constant10,30.0,300,True,ray_auto,1,1,4,100.0,36.99488358409144,0,0,0,0,1,262.75511641590856
+native_bursts_clean_cpu,flash_crowds_01,60.0,1710,False,ray_auto,1,1,4,68.71345029239767,483.9618153756019,323,146,66,0,9,-381.2118153756019
+native_bursts_original,flash_crowds_01,60.0,1710,True,ray_auto,1,1,4,17.77777777777778,482.40401396132074,811,464,107,24,9,-2992.6540139613207
+native_full_clean_cpu,flash_crowds_01,300,7590,False,ray_auto,1,1,4,75.29644268774703,2727.416651167907,1132,538,205,0,63,-778.1666511679068
+native_min3_bursts,flash_crowds_01,60.0,1710,False,ray_auto,3,1,4,57.01754385964912,484.963405582821,590,113,25,7,7,-981.713405582821
+native_min7_bursts,flash_crowds_01,60.0,1710,False,ray_auto,7,1,4,100.0,468.99270475120284,0,0,0,0,4,1240.0072952487972
+native_ongoing2_bursts,flash_crowds_01,60.0,1710,False,ray_auto,1,2,4.0,55.380116959064324,481.44864995521493,519,206,38,0,9,-1062.698649955215
+native_timeout1_bursts,flash_crowds_01,60.0,1710,False,ray_auto,1,1,1.0,63.1578947368421,481.9625712921843,8,3,619,0,9,-664.2125712921843
+native_full_busy_cpu,flash_crowds_01,300,7590,True,ray_auto,1,1,4.0,49.38076416337286,2890.936864416115,2945,755,142,0,45,-6838.186864416115

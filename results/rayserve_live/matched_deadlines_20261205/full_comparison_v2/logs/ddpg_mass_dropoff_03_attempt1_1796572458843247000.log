@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 9700
+
+Validation Summary
+On-time: 47.9 %
+On-time frames: 4646 / 9700
+Completed late: 70
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.78
+Total reward: -7813.38
+Average ready workers: 6.73
+Dropped (full/deadline): 0 / 4984
+Scaling changes: 64
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/ddpg_mass_dropoff_03

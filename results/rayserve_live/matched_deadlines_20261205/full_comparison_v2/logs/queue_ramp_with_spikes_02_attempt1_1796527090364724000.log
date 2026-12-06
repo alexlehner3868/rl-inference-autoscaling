@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 7920
+
+Validation Summary
+On-time: 90.39 %
+On-time frames: 7159 / 7920
+Completed late: 20
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.22
+Total reward: 3162.28
+Average ready workers: 7.67
+Dropped (full/deadline): 0 / 741
+Scaling changes: 39
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/queue_ramp_with_spikes_02

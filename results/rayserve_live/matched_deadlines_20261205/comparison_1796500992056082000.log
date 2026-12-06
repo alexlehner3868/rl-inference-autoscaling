@@ -1,0 +1,149 @@
+Starting ray_auto_flash_crowds_01 (attempt 1)
+Completed ray_auto_flash_crowds_01: 72.86% on time, reward -1395.71
+Starting ray_auto_flash_crowds_02 (attempt 1)
+Completed ray_auto_flash_crowds_02: 63.10% on time, reward -3629.24
+Starting ray_auto_flash_crowds_03 (attempt 1)
+Completed ray_auto_flash_crowds_03: 82.43% on time, reward 883.99
+Starting ray_auto_flash_crowds_04 (attempt 1)
+Completed ray_auto_flash_crowds_04: 15.34% on time, reward -29452.73
+Starting ray_auto_mass_dropoff_01 (attempt 1)
+Completed ray_auto_mass_dropoff_01: 53.29% on time, reward -6328.50
+Starting ray_auto_mass_dropoff_02 (attempt 1)
+Completed ray_auto_mass_dropoff_02: 48.81% on time, reward -7981.25
+Starting ray_auto_mass_dropoff_03 (attempt 1)
+Completed ray_auto_mass_dropoff_03: 46.51% on time, reward -8781.74
+Starting ray_auto_mass_dropoff_04 (attempt 1)
+Completed ray_auto_mass_dropoff_04: 20.10% on time, reward -28266.22
+Starting ray_auto_mixed_churn_01 (attempt 1)
+Completed ray_auto_mixed_churn_01: 66.44% on time, reward -2774.69
+Starting ray_auto_mixed_churn_02 (attempt 1)
+Completed ray_auto_mixed_churn_02: 69.94% on time, reward -2203.47
+Starting ray_auto_mixed_churn_03 (attempt 1)
+Completed ray_auto_mixed_churn_03: 60.61% on time, reward -4939.74
+Starting ray_auto_mixed_churn_04 (attempt 1)
+Completed ray_auto_mixed_churn_04: 34.62% on time, reward -10630.30
+Starting ray_auto_multi_burst_01 (attempt 1)
+Completed ray_auto_multi_burst_01: 98.89% on time, reward 2017.03
+Starting ray_auto_multi_burst_02 (attempt 1)
+Completed ray_auto_multi_burst_02: 100.00% on time, reward 3700.00
+Starting ray_auto_multi_burst_03 (attempt 1)
+Completed ray_auto_multi_burst_03: 100.00% on time, reward 2334.01
+Starting ray_auto_multi_burst_04 (attempt 1)
+Completed ray_auto_multi_burst_04: 77.27% on time, reward -371.26
+Starting ray_auto_ramp_with_spikes_01 (attempt 1)
+Completed ray_auto_ramp_with_spikes_01: 96.04% on time, reward 4589.02
+Starting ray_auto_ramp_with_spikes_02 (attempt 1)
+Completed ray_auto_ramp_with_spikes_02: 98.16% on time, reward 5253.50
+Starting ray_auto_ramp_with_spikes_03 (attempt 1)
+Completed ray_auto_ramp_with_spikes_03: 98.28% on time, reward 5113.99
+Starting ray_auto_ramp_with_spikes_04 (attempt 1)
+Completed ray_auto_ramp_with_spikes_04: 61.57% on time, reward -4718.77
+METHOD COMPLETE: {"controller": "ray_auto", "completed_workloads": 20, "complete": true, "on_time_percentage": 60.160546541417595, "total_reward": -87582.07242380595, "worker_seconds": 53216.82242380595, "dropped_frames": 68356, "failed_requests": 755, "late_frames": 867, "scaling_changes": 325}
+Starting fixed_flash_crowds_01 (attempt 1)
+Completed fixed_flash_crowds_01: 100.00% on time, reward 5490.00
+Starting fixed_flash_crowds_02 (attempt 1)
+Completed fixed_flash_crowds_02: 99.99% on time, reward 5757.00
+Starting fixed_flash_crowds_03 (attempt 1)
+Completed fixed_flash_crowds_03: 100.00% on time, reward 5360.00
+Starting fixed_flash_crowds_04 (attempt 1)
+Completed fixed_flash_crowds_04: 53.55% on time, reward -8872.00
+Starting fixed_mass_dropoff_01 (attempt 1)
+Completed fixed_mass_dropoff_01: 100.00% on time, reward 6420.00
+Starting fixed_mass_dropoff_02 (attempt 1)
+Completed fixed_mass_dropoff_02: 89.29% on time, reward 4342.00
+Starting fixed_mass_dropoff_03 (attempt 1)
+Completed fixed_mass_dropoff_03: 100.00% on time, reward 7600.00
+Starting fixed_mass_dropoff_04 (attempt 1)
+Completed fixed_mass_dropoff_04: 43.55% on time, reward -14651.00
+Starting fixed_mixed_churn_01 (attempt 1)
+Completed fixed_mixed_churn_01: 100.00% on time, reward 4750.00
+Starting fixed_mixed_churn_02 (attempt 1)
+Completed fixed_mixed_churn_02: 100.00% on time, reward 2910.00
+Starting fixed_mixed_churn_03 (attempt 1)
+Completed fixed_mixed_churn_03: 100.00% on time, reward 8670.00
+Starting fixed_mixed_churn_04 (attempt 1)
+Completed fixed_mixed_churn_04: 50.39% on time, reward -6149.00
+Starting fixed_multi_burst_01 (attempt 1)
+Completed fixed_multi_burst_01: 100.00% on time, reward 2590.00
+Starting fixed_multi_burst_02 (attempt 1)
+Completed fixed_multi_burst_02: 99.60% on time, reward 3631.00
+Starting fixed_multi_burst_03 (attempt 1)
+Completed fixed_multi_burst_03: 98.57% on time, reward 2168.00
+Starting fixed_multi_burst_04 (attempt 1)
+Completed fixed_multi_burst_04: 88.02% on time, reward 2820.00
+Starting fixed_ramp_with_spikes_01 (attempt 1)
+Completed fixed_ramp_with_spikes_01: 100.00% on time, reward 5780.00
+Starting fixed_ramp_with_spikes_02 (attempt 1)
+Completed fixed_ramp_with_spikes_02: 100.00% on time, reward 5820.00
+Starting fixed_ramp_with_spikes_03 (attempt 1)
+Completed fixed_ramp_with_spikes_03: 92.64% on time, reward 4064.00
+Starting fixed_ramp_with_spikes_04 (attempt 1)
+Completed fixed_ramp_with_spikes_04: 52.70% on time, reward -7322.00
+METHOD COMPLETE: {"controller": "fixed", "completed_workloads": 20, "complete": true, "on_time_percentage": 82.4514659834899, "total_reward": 41178.0, "worker_seconds": 42000.0, "dropped_frames": 30387, "failed_requests": 0, "late_frames": 437, "scaling_changes": 0}
+Starting queue_flash_crowds_01 (attempt 1)
+Completed queue_flash_crowds_01: 90.65% on time, reward 2610.82
+Starting queue_flash_crowds_02 (attempt 1)
+Completed queue_flash_crowds_02: 92.76% on time, reward 3355.55
+Starting queue_flash_crowds_03 (attempt 1)
+Completed queue_flash_crowds_03: 96.57% on time, reward 3885.31
+Starting queue_flash_crowds_04 (attempt 1)
+Completed queue_flash_crowds_04: 42.50% on time, reward -15299.67
+Starting queue_mass_dropoff_01 (attempt 1)
+Completed queue_mass_dropoff_01: 93.52% on time, reward 3961.83
+Starting queue_mass_dropoff_02 (attempt 1)
+Completed queue_mass_dropoff_02: 92.51% on time, reward 4463.81
+Starting queue_mass_dropoff_03 (attempt 1)
+Completed queue_mass_dropoff_03: 92.29% on time, reward 4550.82
+Starting queue_mass_dropoff_04 (attempt 1)
+Completed queue_mass_dropoff_04: 46.93% on time, reward -13653.67
+Starting queue_mixed_churn_01 (attempt 1)
+Completed queue_mixed_churn_01: 96.45% on time, reward 3266.82
+Starting queue_mixed_churn_02 (attempt 1)
+Completed queue_mixed_churn_02: 88.62% on time, reward 530.26
+Starting queue_mixed_churn_03 (attempt 1)
+Completed queue_mixed_churn_03: 93.09% on time, reward 5619.78
+Starting queue_mixed_churn_04 (attempt 1)
+Completed queue_mixed_churn_04: 45.80% on time, reward -7837.20
+Starting queue_multi_burst_01 (attempt 1)
+Completed queue_multi_burst_01: 97.59% on time, reward 1517.32
+Starting queue_multi_burst_02 (attempt 1)
+Completed queue_multi_burst_02: 97.93% on time, reward 2574.58
+Starting queue_multi_burst_03 (attempt 1)
+Completed queue_multi_burst_03: 95.18% on time, reward 979.03
+Starting queue_multi_burst_04 (attempt 1)
+Completed queue_multi_burst_04: 79.69% on time, reward 133.52
+Starting queue_ramp_with_spikes_01 (attempt 1)
+Completed queue_ramp_with_spikes_01: 98.93% on time, reward 4936.30
+Starting queue_ramp_with_spikes_02 (attempt 1)
+Completed queue_ramp_with_spikes_02: 99.44% on time, reward 5046.32
+Starting queue_ramp_with_spikes_03 (attempt 1)
+Completed queue_ramp_with_spikes_03: 99.41% on time, reward 5011.81
+Starting queue_ramp_with_spikes_04 (attempt 1)
+Completed queue_ramp_with_spikes_04: 78.71% on time, reward 1730.56
+METHOD COMPLETE: {"controller": "queue", "completed_workloads": 20, "complete": true, "on_time_percentage": 80.68146883005977, "total_reward": 17383.883033714024, "worker_seconds": 56351.866966285976, "dropped_frames": 33192, "failed_requests": 0, "late_frames": 741, "scaling_changes": 461}
+Starting predictive_flash_crowds_01 (attempt 1)
+Completed predictive_flash_crowds_01: 98.46% on time, reward 5241.53
+Starting predictive_flash_crowds_02 (attempt 1)
+Completed predictive_flash_crowds_02: 96.90% on time, reward 5174.54
+Starting predictive_flash_crowds_03 (attempt 1)
+Completed predictive_flash_crowds_03: 98.51% on time, reward 5137.55
+Starting predictive_flash_crowds_04 (attempt 1)
+Completed predictive_flash_crowds_04: 35.67% on time, reward -18781.47
+Starting predictive_mass_dropoff_01 (attempt 1)
+Completed predictive_mass_dropoff_01: 91.73% on time, reward 4828.74
+Starting predictive_mass_dropoff_02 (attempt 1)
+Completed predictive_mass_dropoff_02: 65.69% on time, reward -1864.74
+Starting predictive_mass_dropoff_03 (attempt 1)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/run_local_comparison.py", line 291, in <module>
+    main()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/run_local_comparison.py", line 238, in main
+    process.wait(timeout=15)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.2_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 1262, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.2_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 1991, in _wait
+    time.sleep(delay)
+KeyboardInterrupt

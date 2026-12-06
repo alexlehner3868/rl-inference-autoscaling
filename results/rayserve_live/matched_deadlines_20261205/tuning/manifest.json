@@ -1,0 +1,76 @@
+{
+  "base_config": {
+    "applications": [
+      {
+        "name": "camera-app",
+        "import_path": "Rayserve.serve_yolo:app",
+        "route_prefix": "/",
+        "external_scaler_enabled": false,
+        "deployments": [
+          {
+            "name": "YOLOWorker",
+            "num_replicas": "auto",
+            "max_ongoing_requests": 1,
+            "max_queued_requests": 50,
+            "autoscaling_config": {
+              "min_replicas": 1,
+              "initial_replicas": 1,
+              "max_replicas": 10,
+              "target_ongoing_requests": 1,
+              "upscale_delay_s": 0,
+              "downscale_delay_s": 20,
+              "metrics_interval_s": 1,
+              "look_back_period_s": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "minimums": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "repeats": 1,
+  "workloads": {
+    "flash_crowds_01": "f5d7a292bf5ed630ed61c9f979be70e9e24a8f8fadd305bec3c22bfb231e8e79",
+    "mass_dropoff_01": "3ea743b5444164f0364aa511fa6f09a566573342f6f78ee70c25801334dd9c20",
+    "multi_burst_04": "2628259bbca0896cc5cd8031da008b022375a3424d2dd85425e902939ded1dde",
+    "mixed_churn_04": "6ebed9ad275d4125ca5200ec325c330aecf98ec9e25e93d2527e1f8f3c0aa359"
+  },
+  "live_runner_sha256": "b124841002d9d57ad35927c84e076940fe6e43c39634c29453d013057c1bc257",
+  "service_sha256": "0e64bc1c281372771b84f19a1332072f1b1ca275b5978a6892d9471406651f36",
+  "tuner_sha256": "7aa1866be037790573577debe22f4b4449d8197c541157e49c17e09f675897fe",
+  "deployment_runner_sha256": "e4f48a385892c81ebc65c200dd07ca60f395dc2c108fc020bdffd3a40e4627e4",
+  "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "video_sha256": "391d9a32dad1d047cbb5538f180415386d81eee508db2d4cf64d538bc40874b8",
+  "settings": [
+    "--duration",
+    "0",
+    "--workers",
+    "7",
+    "--max-workers",
+    "10",
+    "--queue-size",
+    "50",
+    "--deadline",
+    "1",
+    "--request-timeout",
+    "4",
+    "--add-threshold",
+    "3",
+    "--remove-threshold",
+    "1",
+    "--patience",
+    "10",
+    "--forecast-window",
+    "5",
+    "--predictive-down-steps",
+    "5"
+  ],
+  "confirmation_runs": 2,
+  "selection": "Screen all four minima on four full workloads. Repeat the top two by reward on their hardest workload. Average repeats within each workload, then choose the finalist with highest split reward; ties prefer on-time rate, fewer worker-seconds, then lower minimum.",
+  "measurement": "Initial replicas are ready before the run, as for the fixed baseline. All allocated replicas during the workload are charged; scaling startup during the run is included."
+}

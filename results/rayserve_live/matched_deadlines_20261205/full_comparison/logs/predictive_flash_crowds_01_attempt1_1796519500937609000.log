@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 7590
+
+Validation Summary
+On-time: 98.46 %
+On-time frames: 7473 / 7590
+Completed late: 5
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 6.65
+Total reward: 5241.53
+Average ready workers: 6.58
+Dropped (full/deadline): 0 / 112
+Scaling changes: 6
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison/predictive_flash_crowds_01

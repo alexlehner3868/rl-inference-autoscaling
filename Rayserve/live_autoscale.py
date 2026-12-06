@@ -6,6 +6,7 @@ from email import parser
 from html import parser
 import json
 import math
+import os
 import sys
 import time
 from collections import deque
@@ -85,8 +86,18 @@ def get_demand(workload, seconds):
 
 
 # Ask Ray Serve how many replicas are running or starting.
+def dashboard_headers():
+    if os.environ.get('RAY_AUTH_MODE') == 'disabled':
+        return {}
+    token = os.environ.get('RAY_AUTH_TOKEN')
+    token_file = os.environ.get('RAY_AUTH_TOKEN_PATH')
+    if not token and token_file:
+        token = Path(token_file).read_text().strip()
+    return {'Authorization': f'Bearer {token}'} if token else {}
+
+
 def get_workers(address=dashboard, require_external_scaler=True):
-    response = requests.get(address + '/api/serve/applications/', timeout=5)
+    response = requests.get(address + '/api/serve/applications/', timeout=5, headers=dashboard_headers())
     response.raise_for_status()
     applications = response.json()['applications']
     app = applications.get('camera-app')
@@ -112,7 +123,7 @@ def get_workers(address=dashboard, require_external_scaler=True):
 # Request a new number of YOLO replicas.
 def set_workers(workers, address=dashboard):
     url = address + '/api/v1/applications/camera-app/deployments/YOLOWorker/scale'
-    response = requests.post(url, json={'target_num_replicas': workers}, timeout=10)
+    response = requests.post(url, json={'target_num_replicas': workers}, timeout=10, headers=dashboard_headers())
     response.raise_for_status()
 
 
@@ -127,9 +138,22 @@ def wait_for_workers(workers, address=dashboard, timeout=120, require_external_s
 
 
 # Each request runs in a thread, so several YOLO replicas can work simultaneously.
-def send_frame(jpeg, url=inference_url, timeout=4):
+def send_frame(jpeg, url=inference_url, timeout=4, deadline_at=None):
+    """Spend only the frame's remaining arrival-to-completion budget."""
     try:
-        response = requests.post(url, data=jpeg, headers={'Content-Type': 'image/jpeg'}, timeout=timeout)
+        headers = {'Content-Type': 'image/jpeg'}
+        if deadline_at is not None:
+            remaining = deadline_at - time.monotonic()
+            if remaining <= 0:
+                raise TimeoutError('Frame deadline expired before dispatch')
+            timeout = min(timeout, remaining)
+            # Ray cancels expired requests at its proxy, including queued work.
+            headers['x-request-timeout-seconds'] = str(remaining)
+            # All replicas run on this computer and share its wall clock.
+            headers['x-frame-deadline-unix'] = str(time.time() + remaining)
+        response = requests.post(url, data=jpeg, headers=headers, timeout=timeout)
+        if response.status_code == 408:
+            raise TimeoutError('Frame deadline expired at the server')
         response.raise_for_status()
         result = response.json()
         if 'model_ms' not in result:
@@ -139,7 +163,9 @@ def send_frame(jpeg, url=inference_url, timeout=4):
                 'replica_pid': result.get('replica_pid'), 'error': ''}
     except Exception as error:
         return {'success': False, 'finish': time.monotonic(), 'model_ms': None,
-                'replica_pid': None, 'error': str(error)}
+                'replica_pid': None, 'error': str(error),
+                'deadline_expired': deadline_at is not None and
+                    (isinstance(error, TimeoutError) or time.monotonic() >= deadline_at)}
 
 
 # Save the experiment in the same format as the earlier script.
@@ -201,9 +227,11 @@ def run_experiment(args, workload, images, model=None):
         status = get_workers(args.dashboard, require_external_scaler=False)
         configured_min = status['autoscaling_config'].get('min_replicas')
         configured_max = status['autoscaling_config'].get('max_replicas')
-        if configured_min != 1 or configured_max != args.max_workers:
+        if (not isinstance(configured_min, int) or not 1 <= configured_min <= args.max_workers
+                or configured_max != args.max_workers):
             raise RuntimeError(f'Ray Serve autoscaling range is {configured_min}–{configured_max}; 'f'expected 1–{args.max_workers}')
-        status = wait_for_workers(1, args.dashboard, timeout=args.ready_timeout, require_external_scaler=False)
+        initial_workers = configured_min
+        status = wait_for_workers(initial_workers, args.dashboard, timeout=args.ready_timeout, require_external_scaler=False)
     else:
         get_workers(args.dashboard)
         set_workers(initial_workers, args.dashboard)
@@ -222,6 +250,42 @@ def run_experiment(args, workload, images, model=None):
     scaling = []
     service_times = []
     counts = {'arrived': 0, 'on_time': 0, 'late': 0, 'dropped_full': 0, 'dropped_deadline': 0, 'failed': 0}
+
+    def record_completion(task, frame):
+        result = task.result()
+        latency = result['finish'] - frame['arrival']
+        if result.get('deadline_expired'):
+            outcome = 'dropped_deadline'
+        elif not result['success']:
+            outcome = 'failed'
+        elif latency <= args.deadline:
+            outcome = 'on_time'
+        else:
+            outcome = 'late'
+        counts[outcome] += 1
+        records.append({'frame_id': frame['id'], 'camera_id': frame['camera_id'],
+            'status': outcome, 'latency_ms': round(latency * 1000, 2),
+            'model_ms': result['model_ms'], 'replica_pid': result['replica_pid'],
+            'error': result['error']})
+        if result['model_ms'] is not None:
+            service_times.append(result['model_ms'] / 1000)
+
+    def dispatch_waiting():
+        # External controllers send at most one request per ready replica.
+        # Native Ray also needs to see requests waiting at its own proxy.
+        limit = args.queue_size + status['ready'] if args.controller == 'ray_auto' else status['ready']
+        while queue and len(pending) < limit:
+            frame = queue.popleft()
+            if time.monotonic() - frame['arrival'] >= args.deadline:
+                counts['dropped_deadline'] += 1
+                records.append({'frame_id': frame['id'], 'camera_id': frame['camera_id'],
+                    'status': 'dropped_deadline', 'latency_ms': None,
+                    'model_ms': None, 'replica_pid': None, 'error': ''})
+            else:
+                task = pool.submit(send_frame, frame['jpeg'], args.inference_url,
+                                   args.request_timeout, frame['arrival'] + args.deadline)
+                pending[task] = frame
+
     next_event = 0
     frame_id = 0
     next_decision = 0
@@ -272,22 +336,7 @@ def run_experiment(args, workload, images, model=None):
                 if not task.done():
                     continue
 
-                result = task.result()
-                latency = result['finish'] - frame['arrival']
-                if not result['success']:
-                    outcome = 'failed'
-                elif latency <= args.deadline:
-                    outcome = 'on_time'
-                else:
-                    outcome = 'late'
-
-                counts[outcome] += 1
-                records.append({'frame_id': frame['id'], 'camera_id': frame['camera_id'],
-                    'status': outcome, 'latency_ms': round(latency * 1000, 2),
-                    'model_ms': result['model_ms'], 'replica_pid': result['replica_pid'],
-                    'error': result['error']})
-                if result['model_ms'] is not None:
-                    service_times.append(result['model_ms'] / 1000)
+                record_completion(task, frame)
                 del pending[task]
 
             # Drop waiting frames once they miss the deadline.
@@ -322,6 +371,11 @@ def run_experiment(args, workload, images, model=None):
                     queue.append(frame)
 
             max_queue_length = max(max_queue_length, len(queue))
+            if args.controller not in ('fixed', 'ray_auto'):
+                # Match the simulator: an idle worker takes an arriving frame
+                # immediately. Only unassigned frames count as waiting when
+                # the controller observes queue length and oldest wait time.
+                dispatch_waiting()
             desired_target = None
             # Every decision interval, decide whether to add, remove, or hold.
             if args.controller != 'ray_auto' and elapsed < duration and elapsed >= next_decision:
@@ -420,19 +474,7 @@ def run_experiment(args, workload, images, model=None):
                     'target_after': target, 'ready_replicas': status['ready'], 'queue_length': waiting})
                 next_decision += workload['decision_seconds']
 
-            # External controllers send one request per ready replica. The
-            # built-in autoscaler also receives requests waiting at Serve.
-            dispatch_limit = args.queue_size + status['ready'] if args.controller == 'ray_auto' else status['ready']
-            while queue and len(pending) < dispatch_limit:
-                frame = queue.popleft()
-                if time.monotonic() - frame['arrival'] >= args.deadline:
-                    counts['dropped_deadline'] += 1
-                    records.append({'frame_id': frame['id'], 'camera_id': frame['camera_id'],
-                        'status': 'dropped_deadline', 'latency_ms': None,
-                        'model_ms': None, 'replica_pid': None, 'error': ''})
-                else:
-                    task = pool.submit(send_frame, frame['jpeg'], args.inference_url, args.request_timeout)
-                    pending[task] = frame
+            dispatch_waiting()
 
             if elapsed <= duration and elapsed >= next_history:
                 history.append({'seconds': round(elapsed, 2), 'demand_fps': get_demand(workload, elapsed),
@@ -451,6 +493,24 @@ def run_experiment(args, workload, images, model=None):
     finally:
         # Wait for outstanding HTTP calls to terminate before closing the thread pool.
         pool.shutdown(wait=True)
+
+    # Read final responses using their actual finish times, rather than marking
+    # a completed response unfinished because the last polling loop missed it.
+    for task, frame in pending.items():
+        record_completion(task, frame)
+    pending.clear()
+    # Include any scheduled arrivals missed while a control request blocked.
+    # Every remaining frame's budget has expired at duration + deadline.
+    for scheduled, camera_id in events[next_event:]:
+        queue.append({'id': frame_id, 'camera_id': camera_id})
+        frame_id += 1
+        counts['arrived'] += 1
+    for frame in queue:
+        counts['dropped_deadline'] += 1
+        records.append({'frame_id': frame['id'], 'camera_id': frame['camera_id'],
+            'status': 'dropped_deadline', 'latency_ms': None, 'model_ms': None,
+            'replica_pid': None, 'error': ''})
+    queue.clear()
 
     remaining_seconds = max(0, duration - last_sample)
     worker_seconds += last_allocated * remaining_seconds
@@ -475,6 +535,9 @@ def run_experiment(args, workload, images, model=None):
         'add_actions': sum(max(0, row['target_after'] - row['target_before']) for row in scaling),
         'remove_actions': sum(max(0, row['target_before'] - row['target_after']) for row in scaling),
         'frame_deadline_seconds': args.deadline, 'request_timeout_seconds': args.request_timeout,
+        'deadline_policy': 'arrival_budget_v1',
+        'queue_observation': ('not_used' if args.controller in ('fixed', 'ray_auto')
+                              else 'unassigned_after_dispatch_v2'),
         'ray_autoscaling_config': ray_autoscaling_config,
         'http_concurrency_limit': pool_workers,
         'queue_capacity_frames': args.queue_size,
@@ -488,7 +551,8 @@ def run_experiment(args, workload, images, model=None):
         'model_training_startup_noise_std_seconds': args.model_training_startup_noise_std_seconds,
         'video': str(args.video), 'cached_video_frames': len(images)}
     summary['total_reward'] = calculate_reward(
-        counts['on_time'], counts['late'] + counts['dropped_full'] + counts['dropped_deadline'] + counts['failed'],
+        # Unfinished frames also missed their deadlines and must be penalized.
+        counts['on_time'], counts['arrived'] - counts['on_time'],
         worker_seconds, summary['scaling_changes'])
     return summary, records, history, scaling
 

@@ -1,0 +1,18 @@
+{
+  "reason": "User requested a faster tuning plan. Measurement code, workloads, and shared settings are unchanged.",
+  "old_total_runs": 32,
+  "new_total_runs": 18,
+  "retained_completed_runs": [
+    "repeat1_min5_mass_dropoff_01",
+    "repeat1_min5_flash_crowds_01",
+    "repeat1_min3_flash_crowds_01",
+    "repeat1_min3_mass_dropoff_01",
+    "repeat1_min1_multi_burst_04",
+    "repeat1_min1_mass_dropoff_01",
+    "repeat1_min1_flash_crowds_01",
+    "repeat1_min7_flash_crowds_01",
+    "repeat1_min7_mass_dropoff_01",
+    "repeat1_min3_multi_burst_04"
+  ],
+  "original_manifest_sha256": "79d891b27cba98fad2a8d9e972d9994705fd1d6a3a92113c766dd06a7bb91aea"
+}

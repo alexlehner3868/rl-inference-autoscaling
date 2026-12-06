@@ -1,0 +1,21 @@
+{
+  "applications": [
+    {
+      "name": "camera-app",
+      "import_path": "Rayserve.serve_yolo:app",
+      "route_prefix": "/",
+      "external_scaler_enabled": true,
+      "deployments": [
+        {
+          "name": "YOLOWorker",
+          "num_replicas": 1,
+          "max_ongoing_requests": 1
+        }
+      ]
+    }
+  ],
+  "http_options": {
+    "host": "127.0.0.1",
+    "port": 8000
+  }
+}

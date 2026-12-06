@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 65.0,
+  "available_memory_bytes": 2077540352,
+  "busiest_processes": [
+    {
+      "pid": 1150,
+      "name": "avconferenced",
+      "cpu_percent": 11.4
+    },
+    {
+      "pid": 49209,
+      "name": "cloudd",
+      "cpu_percent": 6.9
+    },
+    {
+      "pid": 11719,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 6.7
+    },
+    {
+      "pid": 94716,
+      "name": "syncdefaultsd",
+      "cpu_percent": 6.2
+    },
+    {
+      "pid": 76406,
+      "name": "duetexpertd",
+      "cpu_percent": 6.0
+    }
+  ]
+}

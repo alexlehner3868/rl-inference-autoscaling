@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 59.8,
+  "available_memory_bytes": 3074293760,
+  "busiest_processes": [
+    {
+      "pid": 37080,
+      "name": "calaccessd",
+      "cpu_percent": 43.1
+    },
+    {
+      "pid": 36023,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 33.6
+    },
+    {
+      "pid": 36547,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 31.8
+    },
+    {
+      "pid": 57482,
+      "name": "com.apple.MapKit.SnapshotService",
+      "cpu_percent": 16.1
+    },
+    {
+      "pid": 36457,
+      "name": "siriactionsd",
+      "cpu_percent": 14.0
+    }
+  ]
+}

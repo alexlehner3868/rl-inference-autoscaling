@@ -1,0 +1,14 @@
+Controller: ppo Duration: 300 Frames: 18100
+
+Validation Summary
+On-time: 26.28 %
+On-time frames: 4757 / 18100
+Completed late: 117
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.69
+Total reward: -24545.63
+Average ready workers: 7.99
+Dropped (full/deadline): 5980 / 7246
+Scaling changes: 33
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/ppo_mass_dropoff_04

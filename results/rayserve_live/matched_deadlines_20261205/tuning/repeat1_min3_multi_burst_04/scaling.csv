@@ -1,0 +1,11 @@
+seconds,action,applied,target_before,target_after,ready_replicas,queue_length
+6.51,ray_auto,1,3,7,3,0
+7.0,ray_auto,1,7,10,3,0
+52.5,ray_auto,1,10,3,3,0
+62.5,ray_auto,1,3,6,3,0
+63.01,ray_auto,1,6,8,3,0
+63.51,ray_auto,1,8,10,3,0
+249.52,ray_auto,1,10,3,10,0
+251.01,ray_auto,1,3,4,3,0
+251.5,ray_auto,1,4,9,3,0
+252.0,ray_auto,1,9,10,3,0

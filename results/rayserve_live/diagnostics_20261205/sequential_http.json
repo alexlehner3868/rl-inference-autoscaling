@@ -1,0 +1,252 @@
+[
+  {
+    "http_ms": 89.32487503625453,
+    "model_ms": 76.57,
+    "success": true
+  },
+  {
+    "http_ms": 87.28166692890227,
+    "model_ms": 76.2,
+    "success": true
+  },
+  {
+    "http_ms": 90.08133388124406,
+    "model_ms": 76.64,
+    "success": true
+  },
+  {
+    "http_ms": 86.22425002977252,
+    "model_ms": 76.15,
+    "success": true
+  },
+  {
+    "http_ms": 87.07399992272258,
+    "model_ms": 77.83,
+    "success": true
+  },
+  {
+    "http_ms": 82.53491693176329,
+    "model_ms": 72.62,
+    "success": true
+  },
+  {
+    "http_ms": 82.836999790743,
+    "model_ms": 72.95,
+    "success": true
+  },
+  {
+    "http_ms": 81.49308408610523,
+    "model_ms": 72.06,
+    "success": true
+  },
+  {
+    "http_ms": 83.73470813967288,
+    "model_ms": 73.87,
+    "success": true
+  },
+  {
+    "http_ms": 81.68729208409786,
+    "model_ms": 71.95,
+    "success": true
+  },
+  {
+    "http_ms": 81.055625109002,
+    "model_ms": 72.01,
+    "success": true
+  },
+  {
+    "http_ms": 82.95158413238823,
+    "model_ms": 73.51,
+    "success": true
+  },
+  {
+    "http_ms": 81.51941699907184,
+    "model_ms": 72.21,
+    "success": true
+  },
+  {
+    "http_ms": 80.84825007244945,
+    "model_ms": 71.3,
+    "success": true
+  },
+  {
+    "http_ms": 81.41541690565646,
+    "model_ms": 72.1,
+    "success": true
+  },
+  {
+    "http_ms": 80.677832942456,
+    "model_ms": 71.41,
+    "success": true
+  },
+  {
+    "http_ms": 81.94858394563198,
+    "model_ms": 72.05,
+    "success": true
+  },
+  {
+    "http_ms": 83.81708292290568,
+    "model_ms": 73.42,
+    "success": true
+  },
+  {
+    "http_ms": 83.60195788554847,
+    "model_ms": 73.44,
+    "success": true
+  },
+  {
+    "http_ms": 88.46541587263346,
+    "model_ms": 78.49,
+    "success": true
+  },
+  {
+    "http_ms": 84.95241682976484,
+    "model_ms": 74.34,
+    "success": true
+  },
+  {
+    "http_ms": 83.23587500490248,
+    "model_ms": 73.74,
+    "success": true
+  },
+  {
+    "http_ms": 82.69708300940692,
+    "model_ms": 73.26,
+    "success": true
+  },
+  {
+    "http_ms": 83.05962500162423,
+    "model_ms": 73.38,
+    "success": true
+  },
+  {
+    "http_ms": 83.86462484486401,
+    "model_ms": 74.15,
+    "success": true
+  },
+  {
+    "http_ms": 83.59320904128253,
+    "model_ms": 73.86,
+    "success": true
+  },
+  {
+    "http_ms": 82.99970789812505,
+    "model_ms": 73.45,
+    "success": true
+  },
+  {
+    "http_ms": 82.3521250858903,
+    "model_ms": 72.81,
+    "success": true
+  },
+  {
+    "http_ms": 83.69679213501513,
+    "model_ms": 73.95,
+    "success": true
+  },
+  {
+    "http_ms": 84.13100009784102,
+    "model_ms": 73.99,
+    "success": true
+  },
+  {
+    "http_ms": 83.52033304981887,
+    "model_ms": 73.65,
+    "success": true
+  },
+  {
+    "http_ms": 84.20541696250439,
+    "model_ms": 74.47,
+    "success": true
+  },
+  {
+    "http_ms": 85.6069999281317,
+    "model_ms": 75.38,
+    "success": true
+  },
+  {
+    "http_ms": 83.27395911328495,
+    "model_ms": 74.26,
+    "success": true
+  },
+  {
+    "http_ms": 81.76600001752377,
+    "model_ms": 72.69,
+    "success": true
+  },
+  {
+    "http_ms": 85.44433303177357,
+    "model_ms": 76.04,
+    "success": true
+  },
+  {
+    "http_ms": 82.89399999193847,
+    "model_ms": 73.24,
+    "success": true
+  },
+  {
+    "http_ms": 84.78533290326595,
+    "model_ms": 74.6,
+    "success": true
+  },
+  {
+    "http_ms": 83.65566586144269,
+    "model_ms": 73.97,
+    "success": true
+  },
+  {
+    "http_ms": 82.48841692693532,
+    "model_ms": 73.17,
+    "success": true
+  },
+  {
+    "http_ms": 81.28912490792572,
+    "model_ms": 72.1,
+    "success": true
+  },
+  {
+    "http_ms": 81.129000056535,
+    "model_ms": 71.79,
+    "success": true
+  },
+  {
+    "http_ms": 81.89941686578095,
+    "model_ms": 72.47,
+    "success": true
+  },
+  {
+    "http_ms": 81.04566694237292,
+    "model_ms": 71.87,
+    "success": true
+  },
+  {
+    "http_ms": 81.63454197347164,
+    "model_ms": 71.98,
+    "success": true
+  },
+  {
+    "http_ms": 83.93516694195569,
+    "model_ms": 74.15,
+    "success": true
+  },
+  {
+    "http_ms": 85.3710831142962,
+    "model_ms": 74.84,
+    "success": true
+  },
+  {
+    "http_ms": 83.44316692091525,
+    "model_ms": 74.28,
+    "success": true
+  },
+  {
+    "http_ms": 83.28116615302861,
+    "model_ms": 72.83,
+    "success": true
+  },
+  {
+    "http_ms": 85.73441696353257,
+    "model_ms": 75.33,
+    "success": true
+  }
+]

@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 7680
+
+Validation Summary
+On-time: 62.98 %
+On-time frames: 4837 / 7680
+Completed late: 23
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.18
+Total reward: -3319.21
+Average ready workers: 7.35
+Dropped (full/deadline): 734 / 2086
+Scaling changes: 59
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/predictive_multi_burst_04

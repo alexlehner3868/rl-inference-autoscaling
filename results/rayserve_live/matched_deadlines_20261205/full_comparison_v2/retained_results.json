@@ -1,0 +1,28 @@
+{
+  "source": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison",
+  "retained_controllers": [
+    "ray_auto",
+    "fixed"
+  ],
+  "retained_runs": 40,
+  "superseded_controllers": [
+    "queue",
+    "predictive"
+  ],
+  "old_live_runner_sha256": "b124841002d9d57ad35927c84e076940fe6e43c39634c29453d013057c1bc257",
+  "new_live_runner_sha256": "eb4194552073253b76ee012684711ffd0cd2a40e486f363d0622992c8a63e592",
+  "reason": "Only external adaptive controllers now observe the queue after available workers take frames, matching simulator semantics.",
+  "verified_identical_plan_inputs": [
+    "methods",
+    "models",
+    "settings",
+    "workloads",
+    "video_sha256",
+    "weights_sha256",
+    "service_sha256",
+    "batch_runner_sha256",
+    "service_config_sha256",
+    "autoscaler_config_sha256",
+    "reward"
+  ]
+}

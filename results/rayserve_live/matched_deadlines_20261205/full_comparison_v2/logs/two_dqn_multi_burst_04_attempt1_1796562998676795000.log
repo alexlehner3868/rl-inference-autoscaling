@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 7680
+
+Validation Summary
+On-time: 82.51 %
+On-time frames: 6337 / 7680
+Completed late: 39
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.0
+Total reward: 943.56
+Average ready workers: 8.66
+Dropped (full/deadline): 470 / 834
+Scaling changes: 30
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/two_dqn_multi_burst_04

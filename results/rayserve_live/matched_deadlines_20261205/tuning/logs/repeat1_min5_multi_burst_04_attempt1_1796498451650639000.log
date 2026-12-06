@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 7680
+
+Validation Summary
+On-time: 62.25 %
+On-time frames: 4781 / 7680
+Completed late: 40
+Failed requests: 40
+Unfinished at cutoff: 0
+Average workers: 9.89
+Total reward: -3987.24
+Average ready workers: 9.6
+Dropped (full/deadline): 506 / 2313
+Scaling changes: 15
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/tuning/repeat1_min5_multi_burst_04

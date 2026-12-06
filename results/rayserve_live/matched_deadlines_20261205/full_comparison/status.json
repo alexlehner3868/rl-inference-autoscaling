@@ -1,0 +1,15 @@
+{
+  "pid": 74253,
+  "total_runs": 220,
+  "status": "replaced",
+  "current": "predictive_mass_dropoff_03",
+  "updated": "2026-12-05T20:43:08.098544",
+  "completed_runs": 66,
+  "error": "",
+  "replacement": "../full_comparison_v2",
+  "reason": "Corrected external-controller queue observation to occur after assigning frames to available workers. Only Ray and fixed results are reusable.",
+  "reusable_controllers": [
+    "ray_auto",
+    "fixed"
+  ]
+}

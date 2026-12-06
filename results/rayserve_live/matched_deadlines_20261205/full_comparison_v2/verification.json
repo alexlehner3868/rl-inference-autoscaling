@@ -1,0 +1,146 @@
+{
+  "status": "bookkeeping_checks_passed_with_resource_accounting_limitation",
+  "runs": 220,
+  "controllers": {
+    "ddpg": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 10,
+        "ready_replicas": 10,
+        "starting_replicas": 9,
+        "allocated_replicas": 96
+      }
+    },
+    "dqn_dueling": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 10,
+        "ready_replicas": 9,
+        "starting_replicas": 8,
+        "allocated_replicas": 13
+      }
+    },
+    "dqn_dueling_nstep": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 9,
+        "ready_replicas": 9,
+        "starting_replicas": 8,
+        "allocated_replicas": 12
+      }
+    },
+    "dqn_nstep": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 9,
+        "ready_replicas": 9,
+        "starting_replicas": 8,
+        "allocated_replicas": 12
+      }
+    },
+    "dqn_vanilla": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 9,
+        "ready_replicas": 9,
+        "starting_replicas": 8,
+        "allocated_replicas": 79
+      }
+    },
+    "fixed": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 7,
+        "ready_replicas": 7,
+        "starting_replicas": 0,
+        "allocated_replicas": 7
+      }
+    },
+    "ppo": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 10,
+        "ready_replicas": 10,
+        "starting_replicas": 9,
+        "allocated_replicas": 16
+      }
+    },
+    "predictive": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 10,
+        "ready_replicas": 10,
+        "starting_replicas": 6,
+        "allocated_replicas": 10
+      }
+    },
+    "queue": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 10,
+        "ready_replicas": 10,
+        "starting_replicas": 6,
+        "allocated_replicas": 11
+      }
+    },
+    "ray_auto": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 10,
+        "ready_replicas": 10,
+        "starting_replicas": 3,
+        "allocated_replicas": 13
+      }
+    },
+    "two_dqn": {
+      "workloads": 20,
+      "frames": 175650,
+      "seconds": 6000,
+      "peak_sampled_replica_counts": {
+        "target_replicas": 9,
+        "ready_replicas": 9,
+        "starting_replicas": 8,
+        "allocated_replicas": 11
+      }
+    }
+  },
+  "checks": [
+    "complete workload coverage",
+    "frame accounting and zero unfinished frames",
+    "shared reward recomputation",
+    "arrival deadline policy",
+    "corrected adaptive queue observation",
+    "desired worker target at most 10",
+    "all per-workload graphs exist"
+  ],
+  "scope": "20 validation workloads; not held-out test evaluation; one live run per method and workload",
+  "replica_accounting_note": "Allocated replicas include lifecycle overlap while starting/stopping and may exceed the desired target cap of 10. These replica-seconds are charged.",
+  "controller_count": 11,
+  "limitations": [
+    "The worker cap limits desired targets. Physical simultaneous worker usage was not separately verified. Allocated replica records peaked at 96 for DDPG and 79 for vanilla DQN; those records are included in the reported resource cost and reward.",
+    "One live run per method/workload; no repeated live-run uncertainty estimates.",
+    "All workloads are validation workloads, including four used for native Ray tuning; these are not held-out test results.",
+    "Native Ray starts at its selected minimum of 7 and fixed starts at 7; external adaptive controllers start at 1. Initialization is outside the timed window; capacity during the window is charged.",
+    "The selected compatible PPO checkpoint was trained with worker cost 2; live evaluation uses the common worker cost 1."
+  ]
+}

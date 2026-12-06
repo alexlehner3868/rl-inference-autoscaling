@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 9700
+
+Validation Summary
+On-time: 96.65 %
+On-time frames: 9375 / 9700
+Completed late: 2
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.61
+Total reward: 6135.13
+Average ready workers: 8.26
+Dropped (full/deadline): 0 / 323
+Scaling changes: 24
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison_v2/dqn_dueling_mass_dropoff_03

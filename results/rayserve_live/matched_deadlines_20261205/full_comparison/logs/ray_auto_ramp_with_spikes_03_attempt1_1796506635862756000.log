@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 7910
+
+Validation Summary
+On-time: 98.28 %
+On-time frames: 7774 / 7910
+Completed late: 4
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.94
+Total reward: 5113.99
+Average ready workers: 7.68
+Dropped (full/deadline): 0 / 132
+Scaling changes: 20
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison/ray_auto_ramp_with_spikes_03

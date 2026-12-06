@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 41.3,
+  "available_memory_bytes": 2743713792,
+  "busiest_processes": [
+    {
+      "pid": 33664,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 15.5
+    },
+    {
+      "pid": 34002,
+      "name": "appprotectiond",
+      "cpu_percent": 15.4
+    },
+    {
+      "pid": 33591,
+      "name": "siriactionsd",
+      "cpu_percent": 10.0
+    },
+    {
+      "pid": 11719,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 7.9
+    },
+    {
+      "pid": 16130,
+      "name": "Python",
+      "cpu_percent": 6.0
+    }
+  ]
+}

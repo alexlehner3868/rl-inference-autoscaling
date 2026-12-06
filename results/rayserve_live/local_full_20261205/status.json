@@ -1,0 +1,11 @@
+{
+  "pid": 16986,
+  "total_runs": 220,
+  "status": "interrupted",
+  "current": "ray_auto_mass_dropoff_01",
+  "updated": "2026-12-05T12:44:39.480307",
+  "completed_runs": 4,
+  "error": "",
+  "pause_reason": "Investigating setup: completed runs were collected with an orphaned Cursor crash helper consuming 2\u20133 CPU cores.",
+  "reuse_completed_runs_for_final_comparison": false
+}

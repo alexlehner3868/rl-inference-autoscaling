@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 8520
+
+Validation Summary
+On-time: 91.73 %
+On-time frames: 7815 / 8520
+Completed late: 10
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.24
+Total reward: 4828.74
+Average ready workers: 5.05
+Dropped (full/deadline): 0 / 695
+Scaling changes: 19
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison/predictive_mass_dropoff_01

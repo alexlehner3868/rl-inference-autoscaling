@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 30.4,
+  "available_memory_bytes": 4319592448,
+  "busiest_processes": [
+    {
+      "pid": 56025,
+      "name": "siriactionsd",
+      "cpu_percent": 70.5
+    },
+    {
+      "pid": 16132,
+      "name": "Python",
+      "cpu_percent": 13.7
+    },
+    {
+      "pid": 57790,
+      "name": "replicatord",
+      "cpu_percent": 12.3
+    },
+    {
+      "pid": 16117,
+      "name": "Python",
+      "cpu_percent": 7.8
+    },
+    {
+      "pid": 56588,
+      "name": "ModelCatalogAgent",
+      "cpu_percent": 6.3
+    }
+  ]
+}

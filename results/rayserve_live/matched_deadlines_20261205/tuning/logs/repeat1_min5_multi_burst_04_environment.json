@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 56.0,
+  "available_memory_bytes": 3032301568,
+  "busiest_processes": [
+    {
+      "pid": 11773,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 54.2
+    },
+    {
+      "pid": 38743,
+      "name": "Discord Helper (Renderer)",
+      "cpu_percent": 17.5
+    },
+    {
+      "pid": 86882,
+      "name": "axassetsd",
+      "cpu_percent": 16.4
+    },
+    {
+      "pid": 11719,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 12.5
+    },
+    {
+      "pid": 38492,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 10.0
+    }
+  ]
+}

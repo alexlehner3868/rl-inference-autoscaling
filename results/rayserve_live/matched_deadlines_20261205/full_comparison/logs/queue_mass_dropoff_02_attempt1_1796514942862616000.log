@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 9490
+
+Validation Summary
+On-time: 92.51 %
+On-time frames: 8779 / 9490
+Completed late: 13
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.62
+Total reward: 4463.81
+Average ready workers: 9.33
+Dropped (full/deadline): 0 / 698
+Scaling changes: 23
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/matched_deadlines_20261205/full_comparison/queue_mass_dropoff_02
