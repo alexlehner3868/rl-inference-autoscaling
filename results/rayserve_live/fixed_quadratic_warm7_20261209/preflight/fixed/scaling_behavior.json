@@ -1,0 +1,19 @@
+{
+  "controller": "fixed",
+  "workload": "flash_crowds_01",
+  "initial_workers": 7,
+  "minimum_target": 7,
+  "maximum_target": 7,
+  "distinct_targets": 1,
+  "minimum_ready": 7,
+  "maximum_ready": 7,
+  "up_decisions": 0,
+  "down_decisions": 0,
+  "up_decisions_after_10s": 0,
+  "down_decisions_after_10s": 0,
+  "continued_bidirectional_scaling": false,
+  "ready_increases_after_10s": 0,
+  "ready_decreases_after_10s": 0,
+  "distinct_ready_counts_after_10s": 1,
+  "longest_no_change_seconds": 20.0
+}

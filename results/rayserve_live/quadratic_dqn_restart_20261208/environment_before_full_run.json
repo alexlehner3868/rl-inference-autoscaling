@@ -1,0 +1,7 @@
+{
+  "available_memory_bytes": 4706107392,
+  "cpu_percent": 18.4,
+  "same_worker_limit": 10,
+  "initial_workers": 1,
+  "idle_sleep_prevented_from_ray_startup": true
+}

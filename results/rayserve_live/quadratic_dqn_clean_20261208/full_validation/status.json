@@ -1,0 +1,12 @@
+{
+  "pid": 18301,
+  "total_runs": 20,
+  "status": "stopped_by_user",
+  "current": null,
+  "updated": "2026-12-08T18:13:11.911419",
+  "completed_runs": 4,
+  "stopped_at_unix": 1796771603.0818172,
+  "stop_reason": "User requested termination; partial results retained.",
+  "reuse_completed_runs_for_final_comparison": false,
+  "quality_note": "Partial pass contained a Ray proxy failure and failed HTTP requests. Retained for diagnostics; fresh restart requested."
+}

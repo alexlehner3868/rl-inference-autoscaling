@@ -19,22 +19,28 @@ MODEL_PATH = ROOT / "results" / "models" / "dqn_autoscaler_30k.zip"
 
 def evaluate_workload(model, workload, calibration, output=None, controller="dqn", *,
                       action_selector=None, initial_workers=1, normalize_observation=False,
-                      target_actions=False, service_noise_std_ms=None):
-    env = InferenceScalingEnv(
+                      target_actions=False, service_noise_std_ms=None,
+                      evaluation_seed=0,
+                      scaling_cooldown_seconds=0.0, env_class=InferenceScalingEnv):
+    # Use the checkpoint's environment so inference gets the same features as training.
+    env = env_class(
         workloads=[workload],
         calibration=calibration,
         initial_workers=initial_workers,
         normalized_observation=normalize_observation or target_actions,
         target_actions=target_actions,
+        scaling_cooldown_seconds=scaling_cooldown_seconds,
         service_time_std_seconds=service_noise_std_ms / 1000 if service_noise_std_ms is not None else None,
     )
 
-    observation, _ = env.reset(seed=0)
+    # A fixed seed makes simulator service/startup noise repeatable for this evaluation.
+    observation, _ = env.reset(seed=evaluation_seed)
     terminated = False
     zero_demand_additions = 0
 
     while not terminated:
         if action_selector is None:
+            # Evaluation uses the highest-scoring action without random exploration.
             action, _ = model.predict(observation, deterministic=True)
         else:
             name = action_selector(env.simulator, env._current_camera_ids())
@@ -52,6 +58,7 @@ def evaluate_workload(model, workload, calibration, output=None, controller="dqn
     final = sim.history[-1]
     if output is not None:
         sim.save_results(output / workload["name"], controller=controller, workload=workload["name"])
+    # Report the raw shared reward, even if training used a scaled version of it.
     total_reward = env.total_reward
     env.close()
 
@@ -108,6 +115,11 @@ def main():
     target_actions = metadata.get('action_mode') == 'target_1_to_10'
     normalized_observation = metadata.get('normalized_observation', False)
     service_noise_std_ms = metadata.get('service_noise_std_ms', SimulatorConfig.service_time_std_seconds * 1000)
+    env_class = InferenceScalingEnv
+    if metadata.get('observation') == 'scaling_memory_8_v1':
+        # Quadratic checkpoints require demand memory and cooldown as three extra features.
+        from agent.scaling_memory_env import ScalingMemoryEnv
+        env_class = ScalingMemoryEnv
     expected_actions = SimulatorConfig.max_workers if target_actions else 3
     if model.action_space.n != expected_actions:
         raise ValueError(f'Model has {model.action_space.n} actions but metadata expects {expected_actions}')
@@ -130,6 +142,8 @@ def main():
             normalize_observation=normalized_observation,
             target_actions=target_actions,
             service_noise_std_ms=service_noise_std_ms,
+            scaling_cooldown_seconds=metadata.get('scaling_cooldown_seconds', 0),
+            env_class=env_class,
         )
 
         all_latencies.extend(result.pop("latencies"))

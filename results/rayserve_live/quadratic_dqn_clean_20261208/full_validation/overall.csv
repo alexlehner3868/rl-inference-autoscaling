@@ -1,0 +1,2 @@
+controller,completed_workloads,complete,on_time_percentage,total_reward,worker_seconds,dropped_frames,failed_requests,late_frames,scaling_changes
+quadratic_dqn,4,False,52.44017946161515,-26637.758946664166,9457.508946664166,17974,916,191,229

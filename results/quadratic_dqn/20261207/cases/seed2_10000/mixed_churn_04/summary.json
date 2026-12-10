@@ -1,0 +1,1145 @@
+{
+  "controller": "quadratic_dqn",
+  "workload": "mixed_churn_04",
+  "total_reward": 3330.7499999950705,
+  "reward_cutoff_policy": "unfinished_are_failed_at_cutoff_v1",
+  "configuration": {
+    "camera_fps": 10.0,
+    "service_seconds": 0.09491,
+    "service_time_std_seconds": 0.0104635,
+    "startup_seconds": 3.0,
+    "startup_time_std_seconds": 0.7,
+    "deadline_seconds": 1.0,
+    "decision_seconds": 1.0,
+    "tick_seconds": 0.001,
+    "initial_workers": 9,
+    "min_serving_workers": 1,
+    "max_workers": 10,
+    "queue_capacity_frames": 50
+  },
+  "service_noise_seed": 3985208761,
+  "duration_seconds": 300.0,
+  "effective_service_seconds": 0.095,
+  "effective_startup_seconds": 3.0,
+  "arrived": 8290,
+  "on_time": 7521,
+  "late": 22,
+  "on_time_percentage": 90.72376357056694,
+  "dropped_deadline": 0,
+  "dropped_full": 701,
+  "dropped_percentage": 8.455971049457178,
+  "waiting": 36,
+  "processing": 10,
+  "unfinished_frames": 46,
+  "worker_seconds": 2645.000000005,
+  "max_queue_length": 50,
+  "completed_latency_seconds": {
+    "count": 7543,
+    "mean": 0.3727516903088957,
+    "p50": 0.47300000000000003,
+    "p95": 0.5948999999999997,
+    "p99": 0.8743799999999992,
+    "max": 1.058
+  },
+  "per_camera": {
+    "0": {
+      "arrived": 70,
+      "on_time": 70,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "1": {
+      "arrived": 70,
+      "on_time": 70,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "2": {
+      "arrived": 70,
+      "on_time": 67,
+      "late": 3,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 95.71428571428571,
+      "waiting": 0,
+      "processing": 0
+    },
+    "3": {
+      "arrived": 70,
+      "on_time": 65,
+      "late": 5,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 92.85714285714286,
+      "waiting": 0,
+      "processing": 0
+    },
+    "4": {
+      "arrived": 70,
+      "on_time": 60,
+      "late": 9,
+      "dropped_deadline": 0,
+      "dropped_full": 1,
+      "on_time_percentage": 85.71428571428571,
+      "waiting": 0,
+      "processing": 0
+    },
+    "5": {
+      "arrived": 70,
+      "on_time": 56,
+      "late": 3,
+      "dropped_deadline": 0,
+      "dropped_full": 11,
+      "on_time_percentage": 80.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "6": {
+      "arrived": 70,
+      "on_time": 51,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 19,
+      "on_time_percentage": 72.85714285714286,
+      "waiting": 0,
+      "processing": 0
+    },
+    "7": {
+      "arrived": 70,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 20,
+      "on_time_percentage": 71.42857142857143,
+      "waiting": 0,
+      "processing": 0
+    },
+    "8": {
+      "arrived": 70,
+      "on_time": 45,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 25,
+      "on_time_percentage": 64.28571428571429,
+      "waiting": 0,
+      "processing": 0
+    },
+    "9": {
+      "arrived": 70,
+      "on_time": 39,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 31,
+      "on_time_percentage": 55.714285714285715,
+      "waiting": 0,
+      "processing": 0
+    },
+    "10": {
+      "arrived": 70,
+      "on_time": 20,
+      "late": 1,
+      "dropped_deadline": 0,
+      "dropped_full": 49,
+      "on_time_percentage": 28.571428571428573,
+      "waiting": 0,
+      "processing": 0
+    },
+    "11": {
+      "arrived": 70,
+      "on_time": 12,
+      "late": 1,
+      "dropped_deadline": 0,
+      "dropped_full": 57,
+      "on_time_percentage": 17.142857142857142,
+      "waiting": 0,
+      "processing": 0
+    },
+    "12": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "13": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "14": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "15": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "16": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "17": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "18": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "19": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "20": {
+      "arrived": 50,
+      "on_time": 49,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 1,
+      "on_time_percentage": 98.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "21": {
+      "arrived": 50,
+      "on_time": 46,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 4,
+      "on_time_percentage": 92.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "22": {
+      "arrived": 50,
+      "on_time": 28,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 22,
+      "on_time_percentage": 56.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "23": {
+      "arrived": 50,
+      "on_time": 20,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 30,
+      "on_time_percentage": 40.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "24": {
+      "arrived": 20,
+      "on_time": 20,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "25": {
+      "arrived": 140,
+      "on_time": 140,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "26": {
+      "arrived": 140,
+      "on_time": 140,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "27": {
+      "arrived": 50,
+      "on_time": 50,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "28": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "29": {
+      "arrived": 80,
+      "on_time": 80,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "30": {
+      "arrived": 70,
+      "on_time": 70,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "31": {
+      "arrived": 70,
+      "on_time": 70,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "32": {
+      "arrived": 60,
+      "on_time": 60,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "33": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "34": {
+      "arrived": 80,
+      "on_time": 80,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "35": {
+      "arrived": 30,
+      "on_time": 30,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "36": {
+      "arrived": 80,
+      "on_time": 80,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "37": {
+      "arrived": 80,
+      "on_time": 80,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "38": {
+      "arrived": 70,
+      "on_time": 70,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "39": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "40": {
+      "arrived": 30,
+      "on_time": 30,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "41": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "42": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "43": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "44": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "45": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "46": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "47": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "48": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "49": {
+      "arrived": 40,
+      "on_time": 40,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "50": {
+      "arrived": 40,
+      "on_time": 38,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 2,
+      "on_time_percentage": 95.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "51": {
+      "arrived": 40,
+      "on_time": 34,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 6,
+      "on_time_percentage": 85.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "52": {
+      "arrived": 40,
+      "on_time": 25,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 15,
+      "on_time_percentage": 62.5,
+      "waiting": 0,
+      "processing": 0
+    },
+    "53": {
+      "arrived": 40,
+      "on_time": 18,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 22,
+      "on_time_percentage": 45.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "54": {
+      "arrived": 40,
+      "on_time": 14,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 26,
+      "on_time_percentage": 35.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "55": {
+      "arrived": 360,
+      "on_time": 360,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "56": {
+      "arrived": 360,
+      "on_time": 360,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "57": {
+      "arrived": 240,
+      "on_time": 240,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "58": {
+      "arrived": 130,
+      "on_time": 130,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "59": {
+      "arrived": 130,
+      "on_time": 130,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "60": {
+      "arrived": 300,
+      "on_time": 300,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "61": {
+      "arrived": 220,
+      "on_time": 220,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "62": {
+      "arrived": 220,
+      "on_time": 220,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "63": {
+      "arrived": 160,
+      "on_time": 160,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "64": {
+      "arrived": 60,
+      "on_time": 60,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "65": {
+      "arrived": 60,
+      "on_time": 44,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 16,
+      "on_time_percentage": 73.33333333333333,
+      "waiting": 0,
+      "processing": 0
+    },
+    "66": {
+      "arrived": 230,
+      "on_time": 202,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 28,
+      "on_time_percentage": 87.82608695652173,
+      "waiting": 0,
+      "processing": 0
+    },
+    "67": {
+      "arrived": 50,
+      "on_time": 49,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 1,
+      "on_time_percentage": 98.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "68": {
+      "arrived": 170,
+      "on_time": 164,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 6,
+      "on_time_percentage": 96.47058823529412,
+      "waiting": 0,
+      "processing": 0
+    },
+    "69": {
+      "arrived": 160,
+      "on_time": 133,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 27,
+      "on_time_percentage": 83.125,
+      "waiting": 0,
+      "processing": 0
+    },
+    "70": {
+      "arrived": 160,
+      "on_time": 121,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 39,
+      "on_time_percentage": 75.625,
+      "waiting": 0,
+      "processing": 0
+    },
+    "71": {
+      "arrived": 70,
+      "on_time": 68,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 2,
+      "on_time_percentage": 97.14285714285714,
+      "waiting": 0,
+      "processing": 0
+    },
+    "72": {
+      "arrived": 50,
+      "on_time": 33,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 17,
+      "on_time_percentage": 66.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "73": {
+      "arrived": 50,
+      "on_time": 19,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 31,
+      "on_time_percentage": 38.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "74": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "75": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "76": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "77": {
+      "arrived": 10,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "78": {
+      "arrived": 10,
+      "on_time": 5,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 5,
+      "on_time_percentage": 50.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "79": {
+      "arrived": 10,
+      "on_time": 0,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 10,
+      "on_time_percentage": 0.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "80": {
+      "arrived": 170,
+      "on_time": 170,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "81": {
+      "arrived": 170,
+      "on_time": 170,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "82": {
+      "arrived": 90,
+      "on_time": 90,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "83": {
+      "arrived": 80,
+      "on_time": 80,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "84": {
+      "arrived": 130,
+      "on_time": 126,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 96.92307692307692,
+      "waiting": 3,
+      "processing": 1
+    },
+    "85": {
+      "arrived": 100,
+      "on_time": 100,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "86": {
+      "arrived": 100,
+      "on_time": 100,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "87": {
+      "arrived": 130,
+      "on_time": 126,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 96.92307692307692,
+      "waiting": 3,
+      "processing": 1
+    },
+    "88": {
+      "arrived": 130,
+      "on_time": 126,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 96.92307692307692,
+      "waiting": 3,
+      "processing": 1
+    },
+    "89": {
+      "arrived": 130,
+      "on_time": 126,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 96.92307692307692,
+      "waiting": 3,
+      "processing": 1
+    },
+    "90": {
+      "arrived": 120,
+      "on_time": 120,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 0,
+      "on_time_percentage": 100.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "91": {
+      "arrived": 130,
+      "on_time": 124,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 1,
+      "on_time_percentage": 95.38461538461539,
+      "waiting": 4,
+      "processing": 1
+    },
+    "92": {
+      "arrived": 130,
+      "on_time": 119,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 6,
+      "on_time_percentage": 91.53846153846153,
+      "waiting": 4,
+      "processing": 1
+    },
+    "93": {
+      "arrived": 130,
+      "on_time": 103,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 22,
+      "on_time_percentage": 79.23076923076923,
+      "waiting": 4,
+      "processing": 1
+    },
+    "94": {
+      "arrived": 130,
+      "on_time": 75,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 50,
+      "on_time_percentage": 57.69230769230769,
+      "waiting": 4,
+      "processing": 1
+    },
+    "95": {
+      "arrived": 130,
+      "on_time": 51,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 74,
+      "on_time_percentage": 39.23076923076923,
+      "waiting": 4,
+      "processing": 1
+    },
+    "96": {
+      "arrived": 20,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 10,
+      "on_time_percentage": 50.0,
+      "waiting": 0,
+      "processing": 0
+    },
+    "97": {
+      "arrived": 30,
+      "on_time": 10,
+      "late": 0,
+      "dropped_deadline": 0,
+      "dropped_full": 15,
+      "on_time_percentage": 33.333333333333336,
+      "waiting": 4,
+      "processing": 1
+    }
+  },
+  "action_counts": {
+    "add": 15,
+    "remove": 14,
+    "hold": 281,
+    "blocked": 29
+  },
+  "scaling_changes": 29,
+  "scaling_changes_per_minute": 5.8,
+  "capacity_timeline": [
+    {
+      "time_seconds": 0.0,
+      "capacity_fps": 52.63157894736842
+    },
+    {
+      "time_seconds": 10.491,
+      "capacity_fps": 63.1578947368421
+    },
+    {
+      "time_seconds": 10.587,
+      "capacity_fps": 73.6842105263158
+    },
+    {
+      "time_seconds": 10.701,
+      "capacity_fps": 84.21052631578948
+    },
+    {
+      "time_seconds": 11.416,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 11.655,
+      "capacity_fps": 105.26315789473684
+    },
+    {
+      "time_seconds": 16.0,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 45.374,
+      "capacity_fps": 105.26315789473684
+    },
+    {
+      "time_seconds": 49.0,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 79.114,
+      "capacity_fps": 105.26315789473684
+    },
+    {
+      "time_seconds": 83.0,
+      "capacity_fps": 84.21052631578948
+    },
+    {
+      "time_seconds": 109.209,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 112.0,
+      "capacity_fps": 84.21052631578948
+    },
+    {
+      "time_seconds": 122.105,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 128.0,
+      "capacity_fps": 84.21052631578948
+    },
+    {
+      "time_seconds": 181.361,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 182.208,
+      "capacity_fps": 105.26315789473684
+    },
+    {
+      "time_seconds": 184.0,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 204.383,
+      "capacity_fps": 105.26315789473684
+    },
+    {
+      "time_seconds": 231.0,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 259.0,
+      "capacity_fps": 84.21052631578948
+    },
+    {
+      "time_seconds": 267.762,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 282.0,
+      "capacity_fps": 84.21052631578948
+    },
+    {
+      "time_seconds": 289.351,
+      "capacity_fps": 94.73684210526315
+    },
+    {
+      "time_seconds": 289.81,
+      "capacity_fps": 105.26315789473684
+    }
+  ],
+  "notes": [
+    "On-time percentage uses all arrived frames, including drops and unfinished work.",
+    "Reward penalizes unfinished frames once at the cutoff, at the failed-frame rate.",
+    "Latency statistics include completed frames only. No drain period is added.",
+    "Service times use the configured Gaussian spread at arrival and are rounded to at least one tick.",
+    "New workers use the configured Gaussian startup spread and are ready after at least one tick.",
+    "Capacity uses ready, non-retiring workers and the tick-rounded mean service time.",
+    "Starting workers consume worker-seconds but provide no serving capacity."
+  ]
+}

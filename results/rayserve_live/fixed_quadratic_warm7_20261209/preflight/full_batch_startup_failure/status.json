@@ -1,0 +1,9 @@
+{
+  "pid": 10471,
+  "total_runs": 40,
+  "completed_runs": 0,
+  "status": "failed",
+  "current": null,
+  "updated_unix": 1796841926.6813362,
+  "error": "Ray did not start; see logs/ray_runtime.log"
+}

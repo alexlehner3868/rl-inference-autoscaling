@@ -1,0 +1,80 @@
+Starting fixed_flash_crowds_01
+Completed fixed_flash_crowds_01: 100.00% on time; reward 5490.00
+Starting quadratic_dqn_flash_crowds_01
+Completed quadratic_dqn_flash_crowds_01: 100.00% on time; reward 5367.75
+Starting quadratic_dqn_flash_crowds_02
+Completed quadratic_dqn_flash_crowds_02: 100.00% on time; reward 5659.81
+Starting fixed_flash_crowds_02
+Completed fixed_flash_crowds_02: 100.00% on time; reward 5760.00
+Starting fixed_flash_crowds_03
+Completed fixed_flash_crowds_03: 100.00% on time; reward 5360.00
+Starting quadratic_dqn_flash_crowds_03
+Completed quadratic_dqn_flash_crowds_03: 100.00% on time; reward 5310.24
+Starting quadratic_dqn_flash_crowds_04
+Completed quadratic_dqn_flash_crowds_04: 42.18% on time; reward -15340.70
+Starting fixed_flash_crowds_04
+Completed fixed_flash_crowds_04: 58.33% on time; reward -6403.00
+Starting fixed_mass_dropoff_01
+Completed fixed_mass_dropoff_01: 100.00% on time; reward 6420.00
+Starting quadratic_dqn_mass_dropoff_01
+Completed quadratic_dqn_mass_dropoff_01: 100.00% on time; reward 6296.76
+Starting quadratic_dqn_mass_dropoff_02
+Completed quadratic_dqn_mass_dropoff_02: 100.00% on time; reward 7246.01
+Starting fixed_mass_dropoff_02
+Completed fixed_mass_dropoff_02: 100.00% on time; reward 7390.00
+Starting fixed_mass_dropoff_03
+Completed fixed_mass_dropoff_03: 100.00% on time; reward 7600.00
+Starting quadratic_dqn_mass_dropoff_03
+Completed quadratic_dqn_mass_dropoff_03: 100.00% on time; reward 7434.98
+Starting quadratic_dqn_mass_dropoff_04
+Completed quadratic_dqn_mass_dropoff_04: 58.40% on time; reward -7241.71
+Starting fixed_mass_dropoff_04
+Completed fixed_mass_dropoff_04: 44.76% on time; reward -13994.00
+Starting fixed_mixed_churn_01
+Completed fixed_mixed_churn_01: 100.00% on time; reward 4750.00
+Starting quadratic_dqn_mixed_churn_01
+Completed quadratic_dqn_mixed_churn_01: 92.35% on time; reward 3170.42
+Starting quadratic_dqn_mixed_churn_02
+Completed quadratic_dqn_mixed_churn_02: 88.00% on time; reward 1204.51
+Starting fixed_mixed_churn_02
+Completed fixed_mixed_churn_02: 100.00% on time; reward 2910.00
+Starting fixed_mixed_churn_03
+Completed fixed_mixed_churn_03: 100.00% on time; reward 8670.00
+Starting quadratic_dqn_mixed_churn_03
+Completed quadratic_dqn_mixed_churn_03: 92.19% on time; reward 5869.54
+Starting quadratic_dqn_mixed_churn_04
+Completed quadratic_dqn_mixed_churn_04: 35.08% on time; reward -10287.25
+Starting fixed_mixed_churn_04
+Completed fixed_mixed_churn_04: 46.45% on time; reward -7127.00
+Starting fixed_multi_burst_01
+Completed fixed_multi_burst_01: 75.50% on time; reward -857.00
+Starting quadratic_dqn_multi_burst_01
+Completed quadratic_dqn_multi_burst_01: 55.03% on time; reward -3682.94
+Starting quadratic_dqn_multi_burst_02
+Completed quadratic_dqn_multi_burst_02: 89.33% on time; reward 1816.71
+Starting fixed_multi_burst_02
+Completed fixed_multi_burst_02: 99.38% on time; reward 3592.00
+Starting fixed_multi_burst_03
+Completed fixed_multi_burst_03: 98.72% on time; reward 2189.00
+Starting quadratic_dqn_multi_burst_03
+Completed quadratic_dqn_multi_burst_03: 56.43% on time; reward -3436.22
+Starting quadratic_dqn_multi_burst_04
+Completed quadratic_dqn_multi_burst_04: 74.48% on time; reward -650.50
+Starting fixed_multi_burst_04
+Completed fixed_multi_burst_04: 93.31% on time; reward 4038.00
+Starting fixed_ramp_with_spikes_01
+Completed fixed_ramp_with_spikes_01: 100.00% on time; reward 5780.00
+Starting quadratic_dqn_ramp_with_spikes_01
+Completed quadratic_dqn_ramp_with_spikes_01: 100.00% on time; reward 5730.48
+Starting quadratic_dqn_ramp_with_spikes_02
+Completed quadratic_dqn_ramp_with_spikes_02: 100.00% on time; reward 5737.29
+Starting fixed_ramp_with_spikes_02
+Completed fixed_ramp_with_spikes_02: 100.00% on time; reward 5820.00
+Starting fixed_ramp_with_spikes_03
+Completed fixed_ramp_with_spikes_03: 100.00% on time; reward 5810.00
+Starting quadratic_dqn_ramp_with_spikes_03
+Completed quadratic_dqn_ramp_with_spikes_03: 100.00% on time; reward 5691.80
+Starting quadratic_dqn_ramp_with_spikes_04
+Completed quadratic_dqn_ramp_with_spikes_04: 84.53% on time; reward 4101.76
+Starting fixed_ramp_with_spikes_04
+Completed fixed_ramp_with_spikes_04: 85.60% on time; reward 4978.00

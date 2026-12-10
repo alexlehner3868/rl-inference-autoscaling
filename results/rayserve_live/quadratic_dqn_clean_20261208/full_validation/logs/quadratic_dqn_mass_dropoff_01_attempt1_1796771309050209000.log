@@ -1,0 +1,28 @@
+/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/stable_baselines3/common/off_policy_algorithm.py:182: UserWarning: `n_steps=5` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 5, "gamma": 0.97}`.
+  warnings.warn(
+Controller: dqn Duration: 300 Frames: 8520
+Traceback (most recent call last):
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 719, in main
+    summary, records, history, scaling = run_experiment(args, workload, images, model)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 330, in run_experiment
+    status = get_workers(args.dashboard, require_external_scaler=args.controller != 'ray_auto')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 106, in get_workers
+    raise RuntimeError('camera-app is not running. Check serve status.')
+RuntimeError: camera-app is not running. Check serve status.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 743, in <module>
+    main()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 723, in main
+    set_workers(1, args.dashboard)
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 127, in set_workers
+    response.raise_for_status()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: http://127.0.0.1:8265/api/v1/applications/camera-app/deployments/YOLOWorker/scale

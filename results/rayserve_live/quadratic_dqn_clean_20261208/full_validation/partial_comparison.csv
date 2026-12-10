@@ -1,0 +1,5 @@
+controller,workload,on_time_percentage,total_reward,arrived,on_time,late,dropped_full,dropped_deadline,failed,unfinished_frames,worker_seconds,scaling_changes
+quadratic_dqn,flash_crowds_01,90.88274044795784,3236.932240162976,7590,6898,6,0,686,0,0,2262.817759837024,57
+quadratic_dqn,flash_crowds_02,51.0559796437659,-6047.599795538932,7860,4013,20,0,3827,0,0,2352.349795538932,57
+quadratic_dqn,flash_crowds_03,94.70509383378015,4098.569430127507,7460,7065,4,0,391,0,0,2165.430569872493,44
+quadratic_dqn,flash_crowds_04,17.79779198140616,-27925.660821415717,17210,3063,161,5800,7270,916,0,2676.910821415717,71

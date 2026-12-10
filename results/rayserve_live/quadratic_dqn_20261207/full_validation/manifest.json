@@ -1,0 +1,139 @@
+{
+  "plan": {
+    "methods": {
+      "quadratic_dqn": [
+        "dqn",
+        "results/quadratic_dqn/20261207/best_model.zip"
+      ]
+    },
+    "models": {
+      "quadratic_dqn": {
+        "path": "results/quadratic_dqn/20261207/best_model.zip",
+        "sha256": "fff9eeb8a1741f10cbcf52f662fc5e2388e5313bed09d74986b69d886868ec2b",
+        "metadata": {
+          "candidate": "quadratic_dqn",
+          "algorithm": "double_dqn",
+          "seed": 1,
+          "timesteps": 30000,
+          "observation": "scaling_memory_8_v1",
+          "normalized_observation": true,
+          "action_mode": "target_1_to_10",
+          "max_workers": 10,
+          "scaling_cooldown_seconds": 3,
+          "evaluation_env": "agent.scaling_memory_env.ScalingMemoryEnv",
+          "source_path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/models/seed1_30000.zip",
+          "calibration": {
+            "schema_version": 2,
+            "source_summary": "summary.json",
+            "batch_size": 1,
+            "service_time_mean_seconds": 0.09491,
+            "service_time_p95_seconds": null,
+            "startup_mean_seconds": 3.0,
+            "startup_p95_seconds": null,
+            "worker_memory_peak_bytes": 550731776,
+            "worker_capacity_fps": 10.536297545042673,
+            "includes_video_decode": false,
+            "memory_caveat": "RSS and accelerator memory are separate accounting views. On MPS they share physical RAM.",
+            "service_time_std_seconds": 0.0104635,
+            "startup_time_std_seconds": 0.7,
+            "timing_formulas": {
+              "service_seconds": "((71.97 + 117.85)/2)/1000",
+              "service_time_std_seconds": "((12.5 + 8.427)/2)/1000",
+              "startup_seconds": "(2.31 + 3.69)/2",
+              "startup_time_std_seconds": "(0.5 + 0.9) / 2"
+            },
+            "timing_notes": "Simulation timing settings average the supplied values. These means do not determine p95 percentiles; see source_summary for original profiling statistics."
+          },
+          "reward": {
+            "on_time_reward": 1,
+            "failed_frame_penalty": 2,
+            "worker_cost": 1,
+            "scaling_penalty": 0.25
+          },
+          "required_observation_definitions": [
+            "queue/50",
+            "oldest_wait/1",
+            "current_demand/120",
+            "ready/10",
+            "starting/10",
+            "peak_last_30_observations/120",
+            "peak_observed_this_episode/120",
+            "cooldown_remaining/3"
+          ],
+          "validation_only": true,
+          "selection_reason": "Every training seed meets 99% on time, improves reward, and saves capacity versus paired warm-start control. Choose highest mean reward configuration; demonstration seed has highest deadline compliance."
+        }
+      }
+    },
+    "settings": [
+      "--duration",
+      "0",
+      "--workers",
+      "7",
+      "--max-workers",
+      "10",
+      "--queue-size",
+      "50",
+      "--deadline",
+      "1",
+      "--request-timeout",
+      "4",
+      "--add-threshold",
+      "3",
+      "--remove-threshold",
+      "1",
+      "--patience",
+      "10",
+      "--forecast-window",
+      "5",
+      "--predictive-down-steps",
+      "5"
+    ],
+    "workloads": {
+      "flash_crowds_01.json": "f5d7a292bf5ed630ed61c9f979be70e9e24a8f8fadd305bec3c22bfb231e8e79",
+      "flash_crowds_02.json": "a4432cfb6cdf29ef4edb23301df67659a8e690f5307775bdbd863733b1afa54f",
+      "flash_crowds_03.json": "6c5e8395e58bd3d7596f43e7070db8527e75fd2eacded2b774344753e15a9e54",
+      "flash_crowds_04.json": "f0a0a9d5dc352df95ef47f89314fc1e4d568a6b9442e827793fc426722b71585",
+      "mass_dropoff_01.json": "3ea743b5444164f0364aa511fa6f09a566573342f6f78ee70c25801334dd9c20",
+      "mass_dropoff_02.json": "7e044d1ae232c5c04ddec8052523706c1d10bcc5e504d0338a5ff83701c3650b",
+      "mass_dropoff_03.json": "1a8ec4bd3ed15a8eff70ee64ecc7f039f5476f66e7c69cccbbf89c3272b60e3a",
+      "mass_dropoff_04.json": "0a41a35a758d22ae5383c5fce0443bc72172944587738021c3b25c00cd84201c",
+      "mixed_churn_01.json": "d88295b64d476439fb2727b91efe459c02756dc252b84cd5122533825f20b0e1",
+      "mixed_churn_02.json": "f007e66f86da4954028887ad73348cb2b14b474ee296ef90714df1633babc997",
+      "mixed_churn_03.json": "5c333c278c57d3b65914c2850ff61cc9f7fd083823aac8dd9d5c04f2da7f0bc6",
+      "mixed_churn_04.json": "6ebed9ad275d4125ca5200ec325c330aecf98ec9e25e93d2527e1f8f3c0aa359",
+      "multi_burst_01.json": "5546f12365d8905ce95cea4f9b13a56371d783b22463fc21a0f70c760c0b43f7",
+      "multi_burst_02.json": "abb3556cae7e1461bf215be94ad1c8eabbf9edffb6dc425b1bc46666fb4faa04",
+      "multi_burst_03.json": "5a6ebc0e0978e45135282484909838dd25603111c05aecf4eada585a019649a7",
+      "multi_burst_04.json": "2628259bbca0896cc5cd8031da008b022375a3424d2dd85425e902939ded1dde",
+      "ramp_with_spikes_01.json": "45b20a34ace2c795a594fb3c5bb46794a6fbe43f0df8f629bb162be411568571",
+      "ramp_with_spikes_02.json": "c34d921e134c74f7c8756d66379c4397def5651a78f7dbbabd0f9c5600340ece",
+      "ramp_with_spikes_03.json": "d0149e534f61c12d39e730b595ab4e021b49475f03fb76a6c562e577a966531a",
+      "ramp_with_spikes_04.json": "17d07dfa78724dbb9fb8f0e514fc547055a15961385a725c91eac1d9e1be98df"
+    },
+    "video_sha256": "391d9a32dad1d047cbb5538f180415386d81eee508db2d4cf64d538bc40874b8",
+    "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "live_runner_sha256": "c3f9567b59af7a5fd2c90440ba21a2650ba84226f9920e320d6371e81302f3a7",
+    "service_sha256": "0e64bc1c281372771b84f19a1332072f1b1ca275b5978a6892d9471406651f36",
+    "batch_runner_sha256": "0628b284cdfb1c222307af407b385e135fcac2fd2db9a37829798d09402cad45",
+    "service_config_sha256": "86d8140aa0237ef78d309430af394a173d0459b85e7f63e479a1b0f9af4fd825",
+    "autoscaler_config_sha256": "1912970d4c96755731933e44c163dc8c0f2acc83d5dc6fbca1d43080bb52b89f",
+    "reward": "on_time - 2*failed_frames - worker_seconds - 0.25*scaling_changes"
+  },
+  "started": "2026-12-07T23:47:40.603323",
+  "machine": "macOS-26.6.2-arm64-arm-64bit",
+  "logical_cpus": 8,
+  "versions": {
+    "ray": "2.61.0",
+    "torch": "2.14.1",
+    "ultralytics": "8.4.174",
+    "stable-baselines3": "2.9.2"
+  },
+  "ppo_note": "Selected existing 10-worker PPO trained with cost 2; live evaluation uses cost 1.",
+  "quadratic_state_adapter": {
+    "agent/scaling_memory_env.py": "4190cd7bc68b196cd0341d20bc80b9821388a9a2229abda9d644cccf0464c450",
+    "agent/observation.py": "101fbc36a2c1c3bd739c02dc5794ebbec81d256779277a74c2f6e79e78a97b8d",
+    "agent/quadratic_dqn.py": "b9f556f3fee3817a462041343669f9ac8f2e82c836ceac0317441a399c696a57"
+  },
+  "initialization_note": "One ready replica, matching earlier live adaptive-controller runs; simulator headline comparison used nine initially ready workers."
+}

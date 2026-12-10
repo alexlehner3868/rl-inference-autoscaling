@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 8290
+
+Validation Summary
+On-time: 46.45 %
+On-time frames: 3851 / 8290
+Completed late: 51
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.0
+Total reward: -7127.0
+Average ready workers: 7.0
+Dropped (full/deadline): 3096 / 1292
+Scaling changes: 0
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/fixed_quadratic_warm7_20261209/full_validation/fixed_mixed_churn_04

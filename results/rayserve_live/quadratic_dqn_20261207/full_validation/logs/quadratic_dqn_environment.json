@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 51.6,
+  "available_memory_bytes": 2977824768,
+  "busiest_processes": [
+    {
+      "pid": 12519,
+      "name": "StorageManagementService",
+      "cpu_percent": 90.9
+    },
+    {
+      "pid": 12551,
+      "name": "TrashStorageExtension",
+      "cpu_percent": 67.6
+    },
+    {
+      "pid": 97935,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 17.2
+    },
+    {
+      "pid": 9714,
+      "name": "suggestd",
+      "cpu_percent": 12.5
+    },
+    {
+      "pid": 97992,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 11.8
+    }
+  ]
+}

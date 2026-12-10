@@ -1,0 +1,3 @@
+unix_seconds,phase,cpu_percent,available_memory_bytes,swap_used_bytes
+1796841862.295868,starting_runtime,29.6,6491930624,3787587584
+1796841926.6817899,failed,8.7,6270566400,3787587584

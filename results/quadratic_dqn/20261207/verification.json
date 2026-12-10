@@ -1,0 +1,118 @@
+{
+  "checks": [
+    {
+      "candidate": "quadratic_dqn",
+      "checked_evaluations": 300,
+      "reward": true,
+      "frame_accounting": true,
+      "paired_noise": true,
+      "worker_cap": true
+    }
+  ],
+  "test_workloads_used": false,
+  "learning_curve_workloads_matched": true,
+  "selected_checkpoint_checks": [
+    {
+      "seed": 0,
+      "steps": 0,
+      "sha256": "f7759cee75a9d7f1ea60bf13a4b2eacbfd5edc813efe46b6852b39db770ec50a"
+    },
+    {
+      "seed": 0,
+      "steps": 10000,
+      "sha256": "1e0b2fcff70c74706a5ea10965d82106a4653d20be1dfa2e1a45988f52f89ba2"
+    },
+    {
+      "seed": 0,
+      "steps": 30000,
+      "sha256": "1736e325ca7d37828365704f4a9eb0d4c4f79df2176b1c1e96e7ac891b9f3ef1"
+    },
+    {
+      "seed": 0,
+      "steps": 60000,
+      "sha256": "65f5226f9a76e94acad8f71265fdfef78e885e133d8a3d45ead2a9b01879ef39"
+    },
+    {
+      "seed": 1,
+      "steps": 0,
+      "sha256": "e9499079e991235b347bb00fedbe97628caa39af8e68659af43c8b7498375cae"
+    },
+    {
+      "seed": 1,
+      "steps": 10000,
+      "sha256": "024d5269b8ff4dbf3e0f67dbc7f497b3784e1dff19894690ce70c7daa606f951"
+    },
+    {
+      "seed": 1,
+      "steps": 30000,
+      "sha256": "fff9eeb8a1741f10cbcf52f662fc5e2388e5313bed09d74986b69d886868ec2b"
+    },
+    {
+      "seed": 1,
+      "steps": 60000,
+      "sha256": "197fa212c52fa85d6769ade198bc43ab5f398bb54d4a20a613943b2f630bacea"
+    },
+    {
+      "seed": 2,
+      "steps": 0,
+      "sha256": "44b89721427e0c1315d1262df739f251c21cda66ec061d7ad4feef1c01b093bf"
+    },
+    {
+      "seed": 2,
+      "steps": 10000,
+      "sha256": "e64e8376f013c780ff1018d33f56ccfdf448bfb645f59cb771fd0a23e1036703"
+    },
+    {
+      "seed": 2,
+      "steps": 30000,
+      "sha256": "3d525ad24f7de29a176e593c2b66c8fdb9a499b94e96caa82b013590998e9cc8"
+    },
+    {
+      "seed": 2,
+      "steps": 60000,
+      "sha256": "583f1c86ee213e845dd582a78a90230d2d2cbbe5ffc4c45ec805a60f47dc978d"
+    }
+  ],
+  "selected_architecture_concavity": true,
+  "parameter_learning": true,
+  "learned_state_dependent_targets": true,
+  "both_scaling_directions": true,
+  "common_workload_learning_evidence": {
+    "0": {
+      "on_time_percentage": 87.7609885497465,
+      "worker_seconds": 18000.000000074575,
+      "total_reward": 44813.499999925414
+    },
+    "10000": {
+      "on_time_percentage": 98.90131291763204,
+      "worker_seconds": 23191.98933339662,
+      "total_reward": 72651.67733327004
+    },
+    "30000": {
+      "on_time_percentage": 98.59205533729558,
+      "worker_seconds": 22179.58100006357,
+      "total_reward": 72699.33566660309
+    },
+    "60000": {
+      "on_time_percentage": 98.46747926530338,
+      "worker_seconds": 21607.677333388147,
+      "total_reward": 72887.90599994519
+    }
+  },
+  "ordinary_evaluator_control_regression_passed": true,
+  "saved_model_cli_integration_passed": true,
+  "selected_model_copy_matches_source": true,
+  "git_diff_check_passed": true,
+  "cleanup_model_regression": true,
+  "live_memory_matches_simulator": true,
+  "live_preflight_inputs_and_cooldown_passed": true,
+  "live_evaluation": {
+    "results": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/quadratic_dqn_20261207/full_validation",
+    "complete": true,
+    "workloads": 20,
+    "on_time_percentage": 78.01878736122971,
+    "worker_seconds": 45293.8021165391,
+    "total_reward": 14182.697883460904,
+    "live_state_action_audit_passed": true
+  }
+}

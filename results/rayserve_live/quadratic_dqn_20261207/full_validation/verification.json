@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "workloads": 20,
+  "scheduled_frames": 175650,
+  "unique_frame_accounting": true,
+  "raw_reward_formula": true,
+  "verified_policy_decisions": 6000,
+  "saved_inputs_match_model_outputs": true,
+  "causal_memory_features": true,
+  "scaling_cooldown": true,
+  "unchanged_workload_model_adapter_hashes": true,
+  "maximum_replica_counts": {
+    "target": 10,
+    "ready": 10,
+    "allocated": 10
+  },
+  "test_workloads_used": false,
+  "initialization": "One ready worker per live workload",
+  "overall": {
+    "group": "all",
+    "workloads": 20,
+    "on_time_percentage": 78.01878736122971,
+    "on_time": 137040,
+    "arrived": 175650,
+    "worker_seconds": 45293.8021165391,
+    "total_reward": 14182.697883460904,
+    "scaling_changes": 1374,
+    "dropped_full": 15915,
+    "dropped_deadline": 22000,
+    "late": 695,
+    "failed": 0,
+    "unfinished_frames": 0
+  },
+  "local_ray_runtime_stopped_after_completion": true
+}

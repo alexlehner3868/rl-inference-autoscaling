@@ -1,0 +1,3 @@
+controller,completed_workloads,complete,on_time_percentage,worker_seconds,ready_worker_seconds,total_reward,scaling_changes,failed_requests,workloads_with_continued_up_and_down_scaling,workloads_with_ready_workers_increasing_and_decreasing_after_10s
+fixed,20,True,85.67719897523484,42000.0,42000.0,58176.0,0,0,0,0
+quadratic_dqn,20,True,80.99231426131512,45165.99880724354,41343.30672792625,29998.751192756463,1297,0,20,20

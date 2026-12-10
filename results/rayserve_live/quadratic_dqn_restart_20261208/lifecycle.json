@@ -1,0 +1,6 @@
+{
+  "benchmark_status": "complete",
+  "cleanup_started_unix": 1796794566.214248,
+  "ray_stop_exit_code": 0,
+  "ray_runtime_stopped": true
+}

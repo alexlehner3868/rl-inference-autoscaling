@@ -1,0 +1,149 @@
+{
+  "configuration": "quadratic_dqn_30000",
+  "demo_path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/best_model.zip",
+  "all_training_seed_paths": [
+    "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/models/seed0_30000.zip",
+    "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/models/seed1_30000.zip",
+    "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/models/seed2_30000.zip"
+  ],
+  "model_selection": "Every training seed meets 99% on time, improves reward, and saves capacity versus paired warm-start control. Choose highest mean reward configuration; demonstration seed has highest deadline compliance.",
+  "new": {
+    "training_steps": 30000.0,
+    "initial_workers": 9.0,
+    "load_level": "all",
+    "seeds": 3.0,
+    "workloads_per_seed": 20.0,
+    "on_time_percentage_mean": 99.1985956921909,
+    "worker_seconds_mean": 42825.915333464254,
+    "total_reward_mean": 128209.75133320241,
+    "scaling_changes_mean": 1565.3333333333333,
+    "on_time_percentage_std": 0.07809430151730813,
+    "worker_seconds_std": 1020.0620862424058,
+    "total_reward_std": 703.5843240228015,
+    "scaling_changes_std": 385.3444346728435
+  },
+  "previous_duelling_cooldown": {
+    "condition": "adaptive_warm9",
+    "load_level": "all",
+    "on_time_percentage_mean": 98.94961571306574,
+    "on_time_mean": 173805.0,
+    "worker_seconds_mean": 50560.10300007475,
+    "total_reward_mean": 119393.39699992526,
+    "scaling_changes_mean": 646.0,
+    "on_time_percentage_std": 0.06560463616970343,
+    "on_time_std": 115.2345434320803,
+    "worker_seconds_std": 696.7528208258349,
+    "total_reward_std": 325.2100664482073,
+    "scaling_changes_std": 109.23369443537099
+  },
+  "fixed9": {
+    "condition": "fixed_warm9",
+    "load_level": "all",
+    "on_time_percentage_mean": 99.22003985197836,
+    "on_time_mean": 174280.0,
+    "worker_seconds_mean": 54000.00000007518,
+    "total_reward_mean": 117539.99999992487,
+    "scaling_changes_mean": 0.0,
+    "on_time_percentage_std": 0.0005693139766620448,
+    "on_time_std": 1.0,
+    "worker_seconds_std": 8.911191772433732e-12,
+    "total_reward_std": 3.0,
+    "scaling_changes_std": 0.0
+  },
+  "reward_gain": 8816.354333277151,
+  "worker_seconds_reduction_percentage": 15.297017228384725,
+  "on_time_improvement_percentage_points": 0.248979979125167,
+  "learning_evidence_matched_10_workloads": {
+    "0": {
+      "on_time_percentage": 87.7609885497465,
+      "worker_seconds": 18000.000000074575,
+      "total_reward": 44813.499999925414
+    },
+    "10000": {
+      "on_time_percentage": 98.90131291763204,
+      "worker_seconds": 23191.98933339662,
+      "total_reward": 72651.67733327004
+    },
+    "30000": {
+      "on_time_percentage": 98.59205533729558,
+      "worker_seconds": 22179.58100006357,
+      "total_reward": 72699.33566660309
+    },
+    "60000": {
+      "on_time_percentage": 98.46747926530338,
+      "worker_seconds": 21607.677333388147,
+      "total_reward": 72887.90599994519
+    }
+  },
+  "actual_scaling": [
+    {
+      "seed": 0,
+      "workload": "mass_dropoff_01",
+      "minimum_allocated_workers": 4.0,
+      "maximum_allocated_workers": 9.0,
+      "intervals_with_increases": 23,
+      "intervals_with_decreases": 12
+    },
+    {
+      "seed": 0,
+      "workload": "mixed_churn_04",
+      "minimum_allocated_workers": 4.0,
+      "maximum_allocated_workers": 10.0,
+      "intervals_with_increases": 12,
+      "intervals_with_decreases": 15
+    },
+    {
+      "seed": 1,
+      "workload": "mass_dropoff_01",
+      "minimum_allocated_workers": 5.0,
+      "maximum_allocated_workers": 9.0,
+      "intervals_with_increases": 16,
+      "intervals_with_decreases": 7
+    },
+    {
+      "seed": 1,
+      "workload": "mixed_churn_04",
+      "minimum_allocated_workers": 4.0,
+      "maximum_allocated_workers": 10.0,
+      "intervals_with_increases": 11,
+      "intervals_with_decreases": 14
+    },
+    {
+      "seed": 2,
+      "workload": "mass_dropoff_01",
+      "minimum_allocated_workers": 4.0,
+      "maximum_allocated_workers": 9.0,
+      "intervals_with_increases": 28,
+      "intervals_with_decreases": 10
+    },
+    {
+      "seed": 2,
+      "workload": "mixed_churn_04",
+      "minimum_allocated_workers": 4.0,
+      "maximum_allocated_workers": 10.0,
+      "intervals_with_increases": 16,
+      "intervals_with_decreases": 20
+    }
+  ],
+  "limitations": [
+    "Simulator validation only; no live Ray Serve or held-out test evaluation.",
+    "Exploratory model selection used the validation set repeatedly.",
+    "Requires the new eight-feature state, including observed peak demand and cooldown.",
+    "New policy makes more scaling changes than the previous control.",
+    "Several training and architecture changes were combined; individual contributions need ablation."
+  ],
+  "selected_comparison": {
+    "candidate": "quadratic_dqn",
+    "initial_workers": 9,
+    "training_steps": 30000,
+    "seeds": 3,
+    "on_time_percentage_mean": 99.1985956921909,
+    "worker_seconds_mean": 42825.915333464254,
+    "total_reward_mean": 128209.75133320241,
+    "scaling_changes_mean": 1565.3333333333333,
+    "on_time_percentage_std": 0.07809430151730813,
+    "worker_seconds_std": 1020.0620862424058,
+    "total_reward_std": 703.5843240228015,
+    "scaling_changes_std": 385.3444346728435
+  }
+}

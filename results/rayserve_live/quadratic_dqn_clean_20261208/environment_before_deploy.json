@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 15.3,
+  "available_memory_bytes": 5173559296,
+  "busiest_processes": [
+    {
+      "pid": 97935,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 18.9
+    },
+    {
+      "pid": 97992,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 13.6
+    },
+    {
+      "pid": 15142,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 6.8
+    },
+    {
+      "pid": 19815,
+      "name": "Google Chrome Helper (Aperitif)",
+      "cpu_percent": 3.5
+    },
+    {
+      "pid": 16245,
+      "name": "Python",
+      "cpu_percent": 1.5
+    }
+  ]
+}

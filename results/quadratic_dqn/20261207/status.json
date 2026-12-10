@@ -1,0 +1,7 @@
+{
+  "stage": "qualified_model_found",
+  "configuration": "quadratic_dqn_30000",
+  "three_training_seeds_passed": true,
+  "test_workloads_used": false,
+  "selected_model": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/best_model.zip"
+}

@@ -1,0 +1,7 @@
+seed,workload,minimum_allocated_workers,maximum_allocated_workers,intervals_with_increases,intervals_with_decreases
+0,mass_dropoff_01,4.0,9.0,23,12
+0,mixed_churn_04,4.0,10.0,12,15
+1,mass_dropoff_01,5.0,9.0,16,7
+1,mixed_churn_04,4.0,10.0,11,14
+2,mass_dropoff_01,4.0,9.0,28,10
+2,mixed_churn_04,4.0,10.0,16,20

@@ -1,0 +1,69 @@
+2026-12-09 13:44:23,104	WARNING node.py:121 -- Token authentication is disabled for this Ray cluster (RAY_AUTH_MODE=disabled), so anyone who can reach the cluster's ports can run arbitrary code on it. See https://docs.ray.io/en/latest/ray-security/token-auth.html
+2026-12-09 13:45:23,366	ERROR services.py:1450 -- Failed to start the dashboard 
+2026-12-09 13:45:23,367	ERROR services.py:1475 -- Error should be written to 'dashboard.log' or 'dashboard.err'. We are printing the last 20 lines for you. See 'https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#logging-directory-structure' to find where the log file is.
+2026-12-09 13:44:23,102	INFO usage_lib.py:512 -- Usage stats collection is disabled.
+2026-12-09 13:44:23,103	INFO scripts.py:1042 -- [37mLocal node IP[39m: [1m127.0.0.1[22m
+Traceback (most recent call last):
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/bin/ray", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/scripts/scripts.py", line 3033, in main
+    return cli()
+           ^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/click/core.py", line 1653, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/click/core.py", line 1560, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/click/core.py", line 2054, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/click/core.py", line 1414, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/click/core.py", line 911, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/autoscaler/_private/cli_logger.py", line 812, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/scripts/scripts.py", line 1088, in start
+    node = ray._private.node.Node(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/_private/node.py", line 437, in __init__
+    self.start_head_processes()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/_private/node.py", line 1733, in start_head_processes
+    self.start_api_server(
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/_private/node.py", line 1357, in start_api_server
+    self._webui_url, process_info = ray._private.services.start_api_server(
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/_private/services.py", line 1517, in start_api_server
+    raise e from e
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/_private/services.py", line 1505, in start_api_server
+    raise Exception(last_log_str)
+Exception: 
+The last 20 lines of /private/tmp/rl-paired-full_validation/session_2026-12-09_13-44-23_104461_10476/logs/dashboard.log (it contains the error message from the dashboard): 
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.2_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/connection.py", line 382, in _recv
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/dashboard/dashboard.py", line 339, in <module>
+    loop.run_until_complete(dashboard.run())
+  File "/opt/homebrew/Cellar/python@3.11/3.11.2_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/dashboard/dashboard.py", line 115, in run
+    await self.dashboard_head.run()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/dashboard/head.py", line 612, in run
+    handle.wait_for_module_ready()
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/dashboard/subprocesses/handle.py", line 173, in wait_for_module_ready
+    raise RuntimeError(
+RuntimeError: Module MetricsHead failed to start. Received EOF from pipe.
+2026-12-09 13:45:26,422	VINFO scripts.py:1435 -- Send termination request to `[1m/opt/homebrew/Cellar/python@3.11/3.11.2_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python /Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/ray/dashboard/dashboard.py --host=127.0.0.1 --port=8265 --port-retries=0 --temp-dir=/private/tmp/rl-paired-full_validation --log-dir=/private/tmp/rl-paired-full_validation/session_2026-12-09_13-44-23_104461_10476/logs --session-dir=/private/tmp/rl-paired-full_validation/session_2026-12-09_13-44-23_104461_10476 --logging-rotate-bytes=536870912 --logging-rotate-backup-count=5 --gcs-address=127.0.0.1:6379 --cluster-id-hex=b99903a2821251101b3f627a29fdc16ca4083d810cda5135f74ad15b --node-ip-address=127.0.0.1 --proxy-server-url= --tracing-startup-hook= --stdout-filepath=/private/tmp/rl-paired-full_validation/session_2026-12-09_13-44-23_104461_10476/logs/dashboard.out --stderr-filepath=/private/tmp/rl-paired-full_validation/session_2026-12-09_13-44-23_104461_10476/logs/dashboard.err[22m[26m` [2m(via SIGTERM)[22m[26m
+2026-12-09 13:45:26,467	INFO scripts.py:1465 -- 1/1 stopped.2026-12-09 13:45:26,548	SUCC scripts.py:1510 -- [32mStopped all 1 Ray processes.[39m

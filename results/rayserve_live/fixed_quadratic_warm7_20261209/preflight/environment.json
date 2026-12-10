@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 14.8,
+  "available_memory_bytes": 5659787264,
+  "busiest_processes": [
+    {
+      "pid": 35194,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 19.0
+    },
+    {
+      "pid": 35225,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 11.6
+    },
+    {
+      "pid": 10050,
+      "name": "Python",
+      "cpu_percent": 1.9
+    },
+    {
+      "pid": 35227,
+      "name": "codex",
+      "cpu_percent": 1.2
+    },
+    {
+      "pid": 56328,
+      "name": "SpringBoard",
+      "cpu_percent": 1.0
+    }
+  ]
+}

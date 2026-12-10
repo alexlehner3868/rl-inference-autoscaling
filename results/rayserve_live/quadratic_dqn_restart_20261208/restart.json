@@ -1,0 +1,7 @@
+{
+  "previous_partial_results": "results/rayserve_live/quadratic_dqn_clean_20261208/full_validation",
+  "reason": "Fresh Ray runtime after proxy failure; do not mix partial cases.",
+  "same_model": "results/quadratic_dqn/20261207/best_model.zip",
+  "workloads": "all 20 validation workloads",
+  "started_unix": 1796779229.15779
+}

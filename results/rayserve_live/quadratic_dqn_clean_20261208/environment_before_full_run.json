@@ -1,0 +1,32 @@
+{
+  "cpu_percent": 5.5,
+  "available_memory_bytes": 5217632256,
+  "busiest_processes": [
+    {
+      "pid": 16245,
+      "name": "Python",
+      "cpu_percent": 3.2
+    },
+    {
+      "pid": 16312,
+      "name": "Python",
+      "cpu_percent": 2.9
+    },
+    {
+      "pid": 16213,
+      "name": "gcs_server",
+      "cpu_percent": 2.4
+    },
+    {
+      "pid": 18261,
+      "name": "Python",
+      "cpu_percent": 1.8
+    },
+    {
+      "pid": 97992,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 1.1
+    }
+  ],
+  "llama_server_running": false
+}

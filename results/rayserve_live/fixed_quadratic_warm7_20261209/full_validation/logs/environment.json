@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 7.2,
+  "available_memory_bytes": 5825904640,
+  "busiest_processes": [
+    {
+      "pid": 10665,
+      "name": "Python",
+      "cpu_percent": 2.2
+    },
+    {
+      "pid": 10712,
+      "name": "Python",
+      "cpu_percent": 2.1
+    },
+    {
+      "pid": 10681,
+      "name": "gcs_server",
+      "cpu_percent": 1.0
+    },
+    {
+      "pid": 636,
+      "name": "loginwindow",
+      "cpu_percent": 0.9
+    },
+    {
+      "pid": 10714,
+      "name": "Python",
+      "cpu_percent": 0.8
+    }
+  ]
+}

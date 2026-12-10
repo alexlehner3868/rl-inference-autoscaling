@@ -1,0 +1,14 @@
+{
+  "stopped_process": "llama-server",
+  "pid": 89515,
+  "rss_bytes_before": 4677992448,
+  "available_memory_before_bytes": 2585067520,
+  "available_memory_after_bytes": 5461934080,
+  "swap_used_before_bytes": 3757768704,
+  "swap_used_after_bytes": 3665494016,
+  "cpu_percent_after": 18.1,
+  "same_model": "results/quadratic_dqn/20261207/best_model.zip",
+  "same_worker_limit": 10,
+  "initial_workers": 1,
+  "validation_workloads": 20
+}

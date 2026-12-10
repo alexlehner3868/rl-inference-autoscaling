@@ -1,0 +1,19 @@
+{
+  "controller": "quadratic_dqn",
+  "workload": "flash_crowds_01",
+  "initial_workers": 7,
+  "minimum_target": 5,
+  "maximum_target": 9,
+  "distinct_targets": 5,
+  "minimum_ready": 5,
+  "maximum_ready": 8,
+  "up_decisions": 6,
+  "down_decisions": 5,
+  "up_decisions_after_10s": 5,
+  "down_decisions_after_10s": 3,
+  "continued_bidirectional_scaling": true,
+  "ready_increases_after_10s": 4,
+  "ready_decreases_after_10s": 1,
+  "distinct_ready_counts_after_10s": 4,
+  "longest_no_change_seconds": 26.0
+}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/compare_quadratic_fixed.py", line 256, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/compare_quadratic_fixed.py", line 208, in main
+    progress('starting_runtime',None);runtime=start_runtime(output)
+                                              ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alex/Documents/Programming/rl-inference-autoscaling/Rayserve/compare_quadratic_fixed.py", line 50, in start_runtime
+    raise RuntimeError('Ray did not start; see logs/ray_runtime.log')
+RuntimeError: Ray did not start; see logs/ray_runtime.log

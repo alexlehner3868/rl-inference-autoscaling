@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 29.1,
+  "available_memory_bytes": 4756045824,
+  "busiest_processes": [
+    {
+      "pid": 1374,
+      "name": "WallpaperAerialsExtension",
+      "cpu_percent": 17.4
+    },
+    {
+      "pid": 35194,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 16.4
+    },
+    {
+      "pid": 636,
+      "name": "loginwindow",
+      "cpu_percent": 10.1
+    },
+    {
+      "pid": 35225,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 8.5
+    },
+    {
+      "pid": 57315,
+      "name": "VTDecoderXPCService",
+      "cpu_percent": 6.7
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "algorithm": "double_dqn",
+    "gamma": 0.97,
+    "learning_rate": 0.0003,
+    "n_steps": 5,
+    "batch_size": 128,
+    "target_update_interval": 250,
+    "exploration_fraction": 0.5,
+    "exploration_final_eps": 0.1,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    },
+    "quadratic": true
+  },
+  "protocol": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/protocol.json",
+  "original_training_source_hashes": {
+    "agent/learning_loop.py": "e759c8016278e914fe9e0f39e643858204b4180f913b665bae6936f9c5f0cfad",
+    "agent/scaling_memory_env.py": "b16433278c1531165fd8a8bd3aefc0af7396944b8938ec7d461cfa8fce91ae17",
+    "agent/quadratic_dqn.py": "b9f556f3fee3817a462041343669f9ac8f2e82c836ceac0317441a399c696a57",
+    "agent/double_dqn.py": "4c67a7b01ef7530f881edc3ce43c5f950e4e1204f90ad4ba2c1557ffc5daef13",
+    "agent/dqn_env.py": "4c8bd45ac063b49e5d7e8cce159e6430acbfc1d1b790f983e78f047d681191d5",
+    "agent/evaluate_dqn.py": "5be904f5a1feb130f4c7939f1b0cdc0c30e4d39c463addb333e005f03f94e516",
+    "Simulator/Simulator_queue.py": "73f008064782f849a545ad4ce1f1ab76a0c7d2cb197d53f4f7fe9f30f52e3891"
+  },
+  "training_entry_point": "python -m agent.train_quadratic_dqn",
+  "report_entry_point": "python -m agent.report_quadratic_dqn",
+  "cleanup_note": "Selected weights and quadratic checkpoints retained unchanged; unrelated experimental code and outputs removed. Comparison-only statistics retained in reference_runs.csv."
+}

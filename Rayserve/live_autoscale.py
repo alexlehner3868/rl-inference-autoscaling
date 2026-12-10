@@ -203,6 +203,8 @@ def save_results(folder, summary, records, history, scaling):
 
 # Run the live workload with the selected controller.
 def run_experiment(args, workload, images, model=None):
+    args.model_observation = getattr(args, 'model_observation', None)
+    args.scaling_cooldown_seconds = getattr(args, 'scaling_cooldown_seconds', 0.0)
     normalize_observation = None
     if args.controller in ('dqn', 'ppo', 'ddpg') and args.normalize_observation:
         from agent.observation import normalize_observation as normalize_inputs
@@ -215,6 +217,12 @@ def run_experiment(args, workload, images, model=None):
     if args.controller == 'ppo' and args.demand_history_steps:
         from agent.ppo_observation import add_demand_history as append_history
         add_demand_history = append_history
+    scaling_memory = None
+    if args.model_observation == 'scaling_memory_8_v1':
+        # Reuse the simulator's feature calculation so the live model sees the same state.
+        from agent.scaling_memory_env import ScalingMemory
+        scaling_memory = ScalingMemory()
+    last_scaling_seconds = -float('inf')
 
     duration = workload['duration_seconds'] if args.duration == 0 else min(args.duration, workload['duration_seconds'])
     events = make_events(workload, duration)
@@ -222,7 +230,8 @@ def run_experiment(args, workload, images, model=None):
         raise ValueError('No frames in this time range. Try a longer duration.')
 
     # Start each experiment from a known number of replicas.
-    initial_workers = args.workers if args.controller == 'fixed' else 1
+    initial_workers = (args.workers if args.controller == 'fixed'
+                       else getattr(args, 'initial_workers', None) or 1)
     if args.controller == 'ray_auto':
         status = get_workers(args.dashboard, require_external_scaler=False)
         configured_min = status['autoscaling_config'].get('min_replicas')
@@ -235,6 +244,7 @@ def run_experiment(args, workload, images, model=None):
     else:
         get_workers(args.dashboard)
         set_workers(initial_workers, args.dashboard)
+        # Finish worker startup before measuring workload latency and resource use.
         status = wait_for_workers(initial_workers, args.dashboard, timeout=args.ready_timeout)
     ray_autoscaling_config = status['autoscaling_config'] if args.controller == 'ray_auto' else None
     target = initial_workers
@@ -383,6 +393,7 @@ def run_experiment(args, workload, images, model=None):
                 oldest = now - queue[0]['arrival'] if queue else 0
                 demand_fps = get_demand(workload, elapsed)
                 action = 'hold'
+                observation = None
 
                 if args.controller == 'queue':
                     if waiting >= args.add_threshold and target < args.max_workers:
@@ -434,6 +445,11 @@ def run_experiment(args, workload, images, model=None):
                     observation = np.array([waiting, oldest, demand_fps, status['ready'], status['starting']], dtype=np.float32)
                     if normalize_observation is not None:
                         observation = normalize_observation(observation)
+                    if scaling_memory is not None:
+                        # Append observed demand peaks and the remaining cooldown to the state.
+                        remaining = max(0.0, args.scaling_cooldown_seconds - (elapsed - last_scaling_seconds))
+                        observation = scaling_memory.observe(observation, next_decision, remaining,
+                                                             args.scaling_cooldown_seconds)
                     if add_demand_history is not None:
                         observation = add_demand_history(observation, ppo_past_demand, args.demand_history_steps)
                     selected, _ = model.predict(observation, deterministic=True)
@@ -445,12 +461,21 @@ def run_experiment(args, workload, images, model=None):
                         desired_target = continuous_to_target(selected, args.max_workers)
                         action = 'set_target'
                     elif args.target_actions:
+                        # Convert the selected action index into the desired total worker count.
                         desired_target = int(selected) + 1
                         action = 'set_target'
                     else:
                         action = ['remove', 'hold', 'add'][int(selected)]
 
                 previous = target
+                # Keep the requested target for analysis even when cooldown blocks it.
+                policy_target = desired_target
+                cooldown_blocked = (desired_target is not None and desired_target != target
+                    and elapsed - last_scaling_seconds < args.scaling_cooldown_seconds - 1e-9)
+                if cooldown_blocked:
+                    # Hold the current target until the time since the last change is sufficient.
+                    desired_target = target
+                    blocked += 1
                 if desired_target is not None:
                     if desired_target != target:
                         target = desired_target
@@ -469,9 +494,13 @@ def run_experiment(args, workload, images, model=None):
                     else:
                         blocked += 1
 
+                if target != previous:
+                    last_scaling_seconds = elapsed
                 scaling.append({'seconds': round(elapsed, 2), 'action': action,
                     'applied': int(target != previous), 'target_before': previous,
-                    'target_after': target, 'ready_replicas': status['ready'], 'queue_length': waiting})
+                    'target_after': target, 'ready_replicas': status['ready'], 'queue_length': waiting,
+                    'cooldown_blocked': int(cooldown_blocked), 'policy_target': policy_target,
+                    'observation': observation.tolist() if observation is not None else None})
                 next_decision += workload['decision_seconds']
 
             dispatch_waiting()
@@ -547,6 +576,8 @@ def run_experiment(args, workload, images, model=None):
                         if args.controller in ('dqn', 'ppo') else None),
         'normalized_observation': args.normalize_observation if args.controller in ('dqn', 'ppo', 'ddpg') else None,
         'demand_history_steps': args.demand_history_steps if args.controller == 'ppo' else None,
+        'model_observation': args.model_observation,
+        'scaling_cooldown_seconds': args.scaling_cooldown_seconds,
         'model_training_service_noise_std_ms': args.model_training_service_noise_std_ms,
         'model_training_startup_noise_std_seconds': args.model_training_startup_noise_std_seconds,
         'video': str(args.video), 'cached_video_frames': len(images)}
@@ -563,6 +594,8 @@ def main():
     parser.add_argument('--video', type=Path, default=video_file)
     parser.add_argument('--duration', type=float, default=30)
     parser.add_argument('--workers', type=int, default=7)
+    parser.add_argument('--initial-workers', type=int, default=None,
+                        help='Initially ready workers for an adaptive controller (default: 1)')
     parser.add_argument('--max-workers', type=int, default=max_workers)
     parser.add_argument('--add-threshold', type=int, default=add_threshold)
     parser.add_argument('--remove-threshold', type=int, default=remove_threshold)
@@ -596,6 +629,13 @@ def main():
 
     if args.max_workers < 1 or not 1 <= args.workers <= args.max_workers:
         parser.error('Invalid worker limits')
+    if args.initial_workers is not None:
+        if not 1 <= args.initial_workers <= args.max_workers:
+            parser.error('Initial workers must be between 1 and --max-workers')
+        if args.controller == 'fixed' and args.initial_workers != args.workers:
+            parser.error('Fixed initial workers must equal --workers')
+        if args.controller == 'ray_auto':
+            parser.error('Native Ray uses its configured minimum replicas for initialization')
     if args.queue_size < 1 or args.deadline <= 0 or args.duration < 0 or args.patience < 1 or args.request_timeout <= 0:
         parser.error('Invalid queue, deadline, duration, patience, or request timeout')
     if args.request_timeout < args.deadline:
@@ -613,6 +653,8 @@ def main():
     args.model_training_service_noise_std_ms = None
     args.model_training_startup_noise_std_seconds = None
     args.demand_history_steps = 0
+    args.model_observation = None
+    args.scaling_cooldown_seconds = 0.0
     if args.model is not None and args.controller in ('dqn', 'ppo', 'ddpg'):
         metadata_file = args.model.with_suffix('.json')
         if args.controller == 'ddpg' and not metadata_file.exists():
@@ -620,6 +662,13 @@ def main():
         if metadata_file.exists():
             metadata = json.loads(metadata_file.read_text())
             action_mode = metadata.get('action_mode')
+            # Restore the checkpoint's feature layout and cooldown instead of guessing them.
+            args.model_observation = metadata.get('observation')
+            args.scaling_cooldown_seconds = metadata.get('scaling_cooldown_seconds', 0.0)
+            if not math.isfinite(args.scaling_cooldown_seconds) or args.scaling_cooldown_seconds < 0:
+                parser.error('Invalid scaling cooldown in model metadata')
+            if args.model_observation == 'scaling_memory_8_v1' and args.controller != 'dqn':
+                parser.error('The eight-feature quadratic model requires --controller dqn')
             if args.controller == 'ddpg':
                 if metadata.get('algorithm') != 'DDPG' or action_mode != 'continuous_target_1_to_max':
                     parser.error('DDPG model metadata has the wrong algorithm or action mode')
@@ -678,8 +727,8 @@ def main():
             expected_actions = 10 if args.target_actions else 3
             if model.action_space.n != expected_actions:
                 parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
-        if args.controller == 'ppo':
-            expected_inputs = 5 + args.demand_history_steps
+        if args.controller in ('dqn', 'ppo'):
+            expected_inputs = 8 if args.model_observation == 'scaling_memory_8_v1' else 5 + args.demand_history_steps
             if model.observation_space.shape != (expected_inputs,):
                 parser.error(f'Model has observation shape {model.observation_space.shape}; expected ({expected_inputs},)')
 

@@ -1,0 +1,12 @@
+{
+  "candidate": "quadratic_dqn",
+  "algorithm": "double_dqn",
+  "seed": 0,
+  "timesteps": 10000,
+  "observation": "scaling_memory_8_v1",
+  "normalized_observation": true,
+  "action_mode": "target_1_to_10",
+  "max_workers": 10,
+  "scaling_cooldown_seconds": 3,
+  "evaluation_env": "agent.scaling_memory_env.ScalingMemoryEnv"
+}

@@ -1,0 +1,3001 @@
+frame_id,camera_id,status,latency_ms,model_ms,replica_pid,error
+1,1,on_time,177.83,124.74,16448,
+0,0,on_time,191.17,111.78,16445,
+3,3,on_time,245.9,191.19,16446,
+2,2,on_time,275.36,227.82,16361,
+5,5,dropped_deadline,455.62,,,Frame deadline expired at the server
+4,4,dropped_deadline,471.55,,,Frame deadline expired at the server
+6,6,dropped_deadline,471.1,,,Frame deadline expired at the server
+7,7,dropped_deadline,468.17,,,Frame deadline expired at the server
+62,8,dropped_full,,,,
+63,0,dropped_full,,,,
+64,1,dropped_full,,,,
+65,2,dropped_full,,,,
+66,3,dropped_full,,,,
+67,4,dropped_full,,,,
+68,5,dropped_full,,,,
+69,6,dropped_full,,,,
+70,7,dropped_full,,,,
+71,8,dropped_full,,,,
+72,0,dropped_full,,,,
+73,1,dropped_full,,,,
+74,2,dropped_full,,,,
+75,3,dropped_full,,,,
+76,4,dropped_full,,,,
+77,5,dropped_full,,,,
+78,6,dropped_full,,,,
+79,7,dropped_full,,,,
+80,8,dropped_full,,,,
+81,0,dropped_full,,,,
+82,1,dropped_full,,,,
+83,2,dropped_full,,,,
+84,3,dropped_full,,,,
+85,4,dropped_full,,,,
+86,5,dropped_full,,,,
+87,6,dropped_full,,,,
+88,7,dropped_full,,,,
+89,8,dropped_full,,,,
+8,8,dropped_deadline,1023.97,,,Frame deadline expired at the server
+90,0,dropped_full,,,,
+91,1,dropped_full,,,,
+92,2,dropped_full,,,,
+93,3,dropped_full,,,,
+94,4,dropped_full,,,,
+95,5,dropped_full,,,,
+96,6,dropped_full,,,,
+97,7,dropped_full,,,,
+98,8,dropped_full,,,,
+13,4,dropped_deadline,,,,
+14,5,dropped_deadline,,,,
+15,6,dropped_deadline,,,,
+16,7,dropped_deadline,,,,
+17,8,dropped_deadline,,,,
+105,6,dropped_full,,,,
+106,7,dropped_full,,,,
+107,8,dropped_full,,,,
+12,3,dropped_deadline,1006.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.024531458970159292)"
+9,0,dropped_deadline,1031.79,,,Frame deadline expired at the server
+10,1,late,1028.57,239.24,16361,
+11,2,dropped_deadline,1033.29,,,Frame deadline expired at the server
+22,4,dropped_deadline,,,,
+23,5,dropped_deadline,,,,
+24,6,dropped_deadline,,,,
+25,7,dropped_deadline,,,,
+26,8,dropped_deadline,,,,
+18,0,dropped_deadline,1021.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08111087488941848)"
+19,1,dropped_deadline,1019.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0628394999075681)"
+20,2,dropped_deadline,1019.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.061865208903327584)"
+21,3,dropped_deadline,1019.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.061579041881486773)"
+31,4,dropped_deadline,,,,
+32,5,dropped_deadline,,,,
+33,6,dropped_deadline,,,,
+34,7,dropped_deadline,,,,
+35,8,dropped_deadline,,,,
+30,3,dropped_deadline,1016.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.050072334008291364)"
+27,0,dropped_deadline,1023.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06048579211346805)"
+28,1,dropped_deadline,1017.9,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.053393542068079114)"
+29,2,dropped_deadline,1017.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.051204000134021044)"
+40,4,dropped_deadline,,,,
+41,5,dropped_deadline,,,,
+42,6,dropped_deadline,,,,
+43,7,dropped_deadline,,,,
+44,8,dropped_deadline,,,,
+36,0,dropped_deadline,1006.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08253166684880853)"
+37,1,dropped_deadline,1042.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06794999982230365)"
+38,2,dropped_deadline,1042.66,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06712591694667935)"
+39,3,dropped_deadline,1040.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0667563749011606)"
+45,0,dropped_deadline,1008.25,,,Frame deadline expired at the server
+46,1,dropped_deadline,1014.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04622083390131593)"
+47,2,dropped_deadline,1006.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.03681691689416766)"
+48,3,dropped_deadline,1007.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.036425583995878696)"
+49,4,dropped_deadline,,,,
+50,5,dropped_deadline,,,,
+51,6,dropped_deadline,,,,
+52,7,dropped_deadline,,,,
+53,8,dropped_deadline,,,,
+58,4,dropped_deadline,,,,
+59,5,dropped_deadline,,,,
+60,6,dropped_deadline,,,,
+61,7,dropped_deadline,,,,
+152,8,dropped_full,,,,
+54,0,dropped_deadline,1006.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0845727501437068)"
+55,1,dropped_deadline,1008.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08451216714456677)"
+56,2,dropped_deadline,1008.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08400400006212294)"
+57,3,dropped_deadline,1008.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08346504205837846)"
+157,4,dropped_full,,,,
+158,5,dropped_full,,,,
+159,6,dropped_full,,,,
+160,7,dropped_full,,,,
+161,8,dropped_full,,,,
+162,0,dropped_full,,,,
+163,1,dropped_full,,,,
+164,2,dropped_full,,,,
+165,3,dropped_full,,,,
+166,4,dropped_full,,,,
+167,5,dropped_full,,,,
+168,6,dropped_full,,,,
+169,7,dropped_full,,,,
+170,8,dropped_full,,,,
+99,0,on_time,732.88,103.37,16361,
+100,1,on_time,736.16,128.35,16445,
+102,3,on_time,733.88,120.75,16446,
+174,3,dropped_full,,,,
+175,4,dropped_full,,,,
+176,5,dropped_full,,,,
+177,6,dropped_full,,,,
+178,7,dropped_full,,,,
+179,8,dropped_full,,,,
+103,4,on_time,853.61,97.4,16445,
+104,5,on_time,852.67,97.05,16446,
+108,0,on_time,758.59,100.88,16361,
+101,2,on_time,864.55,152.63,16448,
+184,4,dropped_full,,,,
+185,5,dropped_full,,,,
+186,6,dropped_full,,,,
+187,7,dropped_full,,,,
+188,8,dropped_full,,,,
+109,1,on_time,868.04,91.38,16361,
+110,2,on_time,866.64,89.21,16448,
+111,3,on_time,876.91,97.58,16446,
+192,3,dropped_full,,,,
+193,4,dropped_full,,,,
+194,5,dropped_full,,,,
+195,6,dropped_full,,,,
+196,7,dropped_full,,,,
+197,8,dropped_full,,,,
+112,4,on_time,947.35,83.98,16445,
+113,5,on_time,971.75,83.38,16448,
+114,6,on_time,975.96,86.48,16446,
+115,7,on_time,972.66,79.79,16361,
+202,4,dropped_full,,,,
+203,5,dropped_full,,,,
+204,6,dropped_full,,,,
+205,7,dropped_full,,,,
+206,8,dropped_full,,,,
+116,8,dropped_deadline,1006.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04320595902390778)"
+119,2,on_time,989.44,85.96,16361,
+117,0,late,1003.15,104.12,16446,
+118,1,on_time,997.93,91.58,16448,
+121,4,dropped_deadline,1004.28,,,Frame deadline expired at the server
+122,5,dropped_deadline,,,,
+123,6,dropped_deadline,,,,
+124,7,dropped_deadline,,,,
+125,8,dropped_deadline,,,,
+213,6,dropped_full,,,,
+214,7,dropped_full,,,,
+215,8,dropped_full,,,,
+120,3,dropped_deadline,1007.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07017020904459059)"
+126,0,dropped_deadline,1006.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09328024997375906)"
+128,2,dropped_deadline,1005.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09195695887319744)"
+130,4,dropped_deadline,,,,
+131,5,dropped_deadline,,,,
+132,6,dropped_deadline,,,,
+133,7,dropped_deadline,,,,
+134,8,dropped_deadline,,,,
+127,1,dropped_deadline,1008.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09229604178108275)"
+129,3,dropped_deadline,1013.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07789779198355973)"
+135,0,dropped_deadline,1012.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09160899999551475)"
+136,1,dropped_deadline,1016.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09116124990396202)"
+137,2,dropped_deadline,1011.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07535083405673504)"
+138,3,dropped_deadline,1011.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07469233404845)"
+139,4,dropped_deadline,,,,
+140,5,dropped_deadline,,,,
+141,6,dropped_deadline,,,,
+142,7,dropped_deadline,,,,
+143,8,dropped_deadline,,,,
+148,4,dropped_deadline,,,,
+149,5,dropped_deadline,,,,
+150,6,dropped_deadline,,,,
+151,7,dropped_deadline,,,,
+242,8,dropped_full,,,,
+144,0,dropped_deadline,1019.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06860295915976167)"
+145,1,dropped_deadline,1019.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06755841709673405)"
+146,2,dropped_deadline,1011.26,,,Frame deadline expired at the server
+147,3,dropped_deadline,1004.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05761208408512175)"
+154,1,dropped_deadline,1007.09,,,Frame deadline expired at the server
+155,2,dropped_deadline,1011.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0669601249974221)"
+156,3,dropped_deadline,1010.88,,,Frame deadline expired at the server
+247,4,dropped_full,,,,
+248,5,dropped_full,,,,
+249,6,dropped_full,,,,
+250,7,dropped_full,,,,
+251,8,dropped_full,,,,
+153,0,dropped_deadline,1020.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07687991694547236)"
+256,4,dropped_full,,,,
+257,5,dropped_full,,,,
+258,6,dropped_full,,,,
+259,7,dropped_full,,,,
+260,8,dropped_full,,,,
+172,1,on_time,972.15,92.87,16446,
+171,0,on_time,998.45,117.86,16448,
+262,1,dropped_full,,,,
+263,2,dropped_full,,,,
+264,3,dropped_full,,,,
+265,4,dropped_full,,,,
+266,5,dropped_full,,,,
+267,6,dropped_full,,,,
+268,7,dropped_full,,,,
+269,8,dropped_full,,,,
+173,2,dropped_deadline,1006.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1877206249628216)"
+180,0,dropped_deadline,1006.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2755728750489652)"
+181,1,dropped_deadline,1006.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12293454189784825)"
+182,2,dropped_deadline,1007.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09877329203300178)"
+183,3,dropped_deadline,1006.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0883834168780595)"
+272,2,dropped_full,,,,
+273,3,dropped_full,,,,
+274,4,dropped_full,,,,
+275,5,dropped_full,,,,
+276,6,dropped_full,,,,
+277,7,dropped_full,,,,
+278,8,dropped_full,,,,
+283,4,dropped_full,,,,
+284,5,dropped_full,,,,
+285,6,dropped_full,,,,
+286,7,dropped_full,,,,
+287,8,dropped_full,,,,
+189,0,dropped_deadline,1008.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0803362091537565)"
+190,1,dropped_deadline,1007.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07976200012490153)"
+191,2,dropped_deadline,1007.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07893183408305049)"
+198,0,on_time,971.94,106.78,16445,
+199,1,dropped_deadline,1005.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08239658386446536)"
+200,2,dropped_deadline,1009.02,,,Frame deadline expired at the server
+201,3,dropped_deadline,1007.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07765766698867083)"
+292,4,dropped_full,,,,
+293,5,dropped_full,,,,
+294,6,dropped_full,,,,
+295,7,dropped_full,,,,
+296,8,dropped_full,,,,
+207,0,dropped_deadline,1003.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11377145908772945)"
+208,1,dropped_deadline,1004.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08598800003528595)"
+209,2,dropped_deadline,1004.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08574462495744228)"
+210,3,dropped_deadline,1004.44,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08514179196208715)"
+211,4,dropped_deadline,,,,
+212,5,dropped_deadline,,,,
+302,5,dropped_full,,,,
+303,6,dropped_full,,,,
+304,7,dropped_full,,,,
+305,8,dropped_full,,,,
+216,0,dropped_deadline,1006.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0938708339817822)"
+217,1,dropped_deadline,1007.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0933106248266995)"
+218,2,dropped_deadline,1004.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09120654198341072)"
+219,3,dropped_deadline,1004.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08989199995994568)"
+220,4,dropped_deadline,,,,
+221,5,dropped_deadline,,,,
+222,6,dropped_deadline,,,,
+223,7,dropped_deadline,,,,
+224,8,dropped_deadline,,,,
+225,0,dropped_deadline,1009.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08840091689489782)"
+226,1,dropped_deadline,1008.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08762874989770353)"
+227,2,dropped_deadline,1006.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.083479291992262)"
+229,4,dropped_deadline,,,,
+230,5,dropped_deadline,,,,
+231,6,dropped_deadline,,,,
+232,7,dropped_deadline,,,,
+233,8,dropped_deadline,,,,
+228,3,dropped_deadline,1019.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08299679192714393)"
+238,4,dropped_deadline,,,,
+239,5,dropped_deadline,,,,
+240,6,dropped_deadline,,,,
+241,7,dropped_deadline,,,,
+332,8,dropped_full,,,,
+234,0,dropped_deadline,1012.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0807507501449436)"
+235,1,dropped_deadline,1011.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07974733412265778)"
+236,2,dropped_deadline,1013.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07887212513014674)"
+237,3,dropped_deadline,1009.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06974750012159348)"
+337,4,dropped_full,,,,
+338,5,dropped_full,,,,
+339,6,dropped_full,,,,
+340,7,dropped_full,,,,
+341,8,dropped_full,,,,
+243,0,dropped_deadline,1008.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0787747090216726)"
+245,2,dropped_deadline,1010.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07488233386538923)"
+246,3,dropped_deadline,1016.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06649054191075265)"
+244,1,dropped_deadline,1020.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07706654188223183)"
+346,4,dropped_full,,,,
+347,5,dropped_full,,,,
+348,6,dropped_full,,,,
+349,7,dropped_full,,,,
+350,8,dropped_full,,,,
+252,0,dropped_deadline,1008.67,,,Frame deadline expired at the server
+253,1,dropped_deadline,1009.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08171570906415582)"
+254,2,dropped_deadline,1007.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08068066695705056)"
+255,3,dropped_deadline,1004.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07235345896333456)"
+355,4,dropped_full,,,,
+356,5,dropped_full,,,,
+357,6,dropped_full,,,,
+358,7,dropped_full,,,,
+359,8,dropped_full,,,,
+261,0,dropped_deadline,1012.84,,,Frame deadline expired at the server
+270,0,on_time,981.06,115.39,16448,
+271,1,on_time,990.01,104.52,16445,
+279,0,on_time,916.37,104.96,16446,
+363,3,dropped_full,,,,
+364,4,dropped_full,,,,
+365,5,dropped_full,,,,
+366,6,dropped_full,,,,
+367,7,dropped_full,,,,
+368,8,dropped_full,,,,
+370,1,dropped_full,,,,
+371,2,dropped_full,,,,
+372,3,dropped_full,,,,
+373,4,dropped_full,,,,
+374,5,dropped_full,,,,
+375,6,dropped_full,,,,
+376,7,dropped_full,,,,
+377,8,dropped_full,,,,
+280,1,dropped_deadline,1004.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17428520903922617)"
+281,2,dropped_deadline,1007.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11518312501721084)"
+282,3,dropped_deadline,1009.61,,,Frame deadline expired at the server
+288,0,on_time,938.04,86.88,16446,
+382,4,dropped_full,,,,
+383,5,dropped_full,,,,
+384,6,dropped_full,,,,
+385,7,dropped_full,,,,
+386,8,dropped_full,,,,
+289,1,dropped_deadline,1012.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0825505000539124)"
+290,2,dropped_deadline,1012.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08127270895056427)"
+291,3,dropped_deadline,1012.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08037774986587465)"
+297,0,on_time,995.06,105.61,16446,
+298,1,dropped_deadline,1005.06,,,Frame deadline expired at the server
+299,2,dropped_deadline,1004.78,,,Frame deadline expired at the server
+301,4,dropped_deadline,1003.94,,,Frame deadline expired at the server
+391,4,dropped_full,,,,
+392,5,dropped_full,,,,
+393,6,dropped_full,,,,
+394,7,dropped_full,,,,
+395,8,dropped_full,,,,
+300,3,dropped_deadline,1007.2,,,Frame deadline expired at the server
+310,4,dropped_deadline,,,,
+311,5,dropped_deadline,,,,
+312,6,dropped_deadline,,,,
+313,7,dropped_deadline,,,,
+314,8,dropped_deadline,,,,
+306,0,dropped_deadline,1005.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09359287493862212)"
+307,1,dropped_deadline,1005.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09261424979194999)"
+308,2,dropped_deadline,1005.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09193229186348617)"
+309,3,dropped_deadline,1004.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08159445878118277)"
+315,0,dropped_deadline,1013.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08727700007148087)"
+316,1,dropped_deadline,1014.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08629900007508695)"
+317,2,dropped_deadline,1013.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08437458402477205)"
+318,3,dropped_deadline,1013.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08317504194565117)"
+319,4,dropped_deadline,,,,
+320,5,dropped_deadline,,,,
+321,6,dropped_deadline,,,,
+322,7,dropped_deadline,,,,
+323,8,dropped_deadline,,,,
+324,0,dropped_deadline,1006.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04328841716051102)"
+325,1,dropped_deadline,1006.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.042913209181278944)"
+326,2,dropped_deadline,1005.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.042723792139440775)"
+327,3,dropped_deadline,1006.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04102108418010175)"
+328,4,dropped_deadline,,,,
+329,5,dropped_deadline,,,,
+330,6,dropped_deadline,,,,
+331,7,dropped_deadline,,,,
+422,8,dropped_full,,,,
+333,0,dropped_deadline,1003.71,,,Frame deadline expired at the server
+334,1,dropped_deadline,1004.69,,,Frame deadline expired at the server
+427,4,dropped_full,,,,
+428,5,dropped_full,,,,
+429,6,dropped_full,,,,
+430,7,dropped_full,,,,
+431,8,dropped_full,,,,
+335,2,dropped_deadline,1009.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08501987485215068)"
+336,3,dropped_deadline,1010.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08492612489499152)"
+342,0,dropped_deadline,1005.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09254524996504188)"
+343,1,dropped_deadline,1005.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09172662510536611)"
+436,4,dropped_full,,,,
+437,5,dropped_full,,,,
+438,6,dropped_full,,,,
+439,7,dropped_full,,,,
+440,8,dropped_full,,,,
+344,2,dropped_deadline,1007.21,,,Frame deadline expired at the server
+345,3,dropped_deadline,1032.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07669975003227592)"
+353,2,dropped_deadline,1005.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07768191699869931)"
+445,4,dropped_full,,,,
+446,5,dropped_full,,,,
+447,6,dropped_full,,,,
+448,7,dropped_full,,,,
+449,8,dropped_full,,,,
+351,0,dropped_deadline,1018.56,,,Frame deadline expired at the server
+352,1,dropped_deadline,1017.47,,,Frame deadline expired at the server
+354,3,dropped_deadline,1018.35,,,Frame deadline expired at the server
+360,0,dropped_deadline,1012.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09122087503783405)"
+361,1,dropped_deadline,1013.02,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0761701250448823)"
+362,2,dropped_deadline,1005.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07608416699804366)"
+454,4,dropped_full,,,,
+455,5,dropped_full,,,,
+456,6,dropped_full,,,,
+457,7,dropped_full,,,,
+458,8,dropped_full,,,,
+369,0,on_time,976.35,90.24,16445,
+463,4,dropped_full,,,,
+464,5,dropped_full,,,,
+465,6,dropped_full,,,,
+466,7,dropped_full,,,,
+467,8,dropped_full,,,,
+380,2,on_time,951.1,93.63,16446,
+378,0,on_time,963.06,98.65,16361,
+379,1,on_time,963.41,97.77,16448,
+471,3,dropped_full,,,,
+472,4,dropped_full,,,,
+473,5,dropped_full,,,,
+474,6,dropped_full,,,,
+475,7,dropped_full,,,,
+476,8,dropped_full,,,,
+381,3,dropped_deadline,1016.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10952933388762176)"
+387,0,on_time,970.05,88.33,16448,
+389,2,on_time,986.02,90.79,16361,
+480,3,dropped_full,,,,
+481,4,dropped_full,,,,
+482,5,dropped_full,,,,
+483,6,dropped_full,,,,
+484,7,dropped_full,,,,
+485,8,dropped_full,,,,
+388,1,dropped_deadline,1008.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13009795895777643)"
+390,3,dropped_deadline,1007.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07491045910865068)"
+400,4,dropped_deadline,,,,
+401,5,dropped_deadline,,,,
+402,6,dropped_deadline,,,,
+403,7,dropped_deadline,,,,
+404,8,dropped_deadline,,,,
+493,7,dropped_full,,,,
+494,8,dropped_full,,,,
+396,0,dropped_deadline,1006.63,,,Frame deadline expired at the server
+397,1,dropped_deadline,1004.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11054920894093812)"
+398,2,dropped_deadline,1012.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0830893749371171)"
+399,3,dropped_deadline,1011.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08114679181016982)"
+405,0,dropped_deadline,1006.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08574816701002419)"
+406,1,dropped_deadline,1005.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08482562494464219)"
+407,2,dropped_deadline,1005.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0838912499602884)"
+408,3,dropped_deadline,1006.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08344445889815688)"
+409,4,dropped_deadline,,,,
+410,5,dropped_deadline,,,,
+411,6,dropped_deadline,,,,
+412,7,dropped_deadline,,,,
+413,8,dropped_deadline,,,,
+414,0,dropped_deadline,1008.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06406762497499585)"
+415,1,dropped_deadline,1006.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06321104196831584)"
+416,2,dropped_deadline,1006.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06257416703738272)"
+417,3,dropped_deadline,1007.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06134395906701684)"
+418,4,dropped_deadline,,,,
+419,5,dropped_deadline,,,,
+420,6,dropped_deadline,,,,
+421,7,dropped_deadline,,,,
+512,8,dropped_full,,,,
+423,0,dropped_deadline,1006.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08689008397050202)"
+426,3,dropped_deadline,1006.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08438195893540978)"
+517,4,dropped_full,,,,
+518,5,dropped_full,,,,
+519,6,dropped_full,,,,
+520,7,dropped_full,,,,
+521,8,dropped_full,,,,
+424,1,dropped_deadline,1014.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08661241689696908)"
+425,2,dropped_deadline,1007.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0847305420320481)"
+526,4,dropped_full,,,,
+527,5,dropped_full,,,,
+528,6,dropped_full,,,,
+529,7,dropped_full,,,,
+530,8,dropped_full,,,,
+432,0,dropped_deadline,1018.23,,,Frame deadline expired at the server
+433,1,dropped_deadline,1018.52,,,Frame deadline expired at the server
+434,2,dropped_deadline,1012.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08133587497286499)"
+435,3,dropped_deadline,1015.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08039858401753008)"
+443,2,dropped_deadline,1015.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0749209588393569)"
+444,3,dropped_deadline,1015.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07439670898020267)"
+535,4,dropped_full,,,,
+536,5,dropped_full,,,,
+537,6,dropped_full,,,,
+538,7,dropped_full,,,,
+539,8,dropped_full,,,,
+441,0,dropped_deadline,1018.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07748199999332428)"
+442,1,dropped_deadline,1015.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07650020881555974)"
+452,2,dropped_deadline,1017.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.047083958983421326)"
+453,3,dropped_deadline,1009.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.030550875002518296)"
+544,4,dropped_full,,,,
+545,5,dropped_full,,,,
+546,6,dropped_full,,,,
+547,7,dropped_full,,,,
+548,8,dropped_full,,,,
+450,0,dropped_deadline,1033.98,,,Frame deadline expired at the server
+451,1,dropped_deadline,1035.39,,,Frame deadline expired at the server
+459,0,dropped_deadline,1007.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06598079204559326)"
+460,1,dropped_deadline,1007.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06556591717526317)"
+461,2,dropped_deadline,1003.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05596650019288063)"
+462,3,dropped_deadline,1003.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.055600417079403996)"
+553,4,dropped_full,,,,
+554,5,dropped_full,,,,
+555,6,dropped_full,,,,
+556,7,dropped_full,,,,
+557,8,dropped_full,,,,
+562,4,dropped_full,,,,
+563,5,dropped_full,,,,
+564,6,dropped_full,,,,
+565,7,dropped_full,,,,
+566,8,dropped_full,,,,
+470,2,dropped_deadline,1011.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08689979184418917)"
+468,0,dropped_deadline,1015.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08841950003989041)"
+469,1,dropped_deadline,1014.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0882541248574853)"
+477,0,on_time,970.31,88.26,16446,
+478,1,dropped_deadline,1006.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08532304200343788)"
+479,2,dropped_deadline,1005.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07074262504465878)"
+571,4,dropped_full,,,,
+572,5,dropped_full,,,,
+573,6,dropped_full,,,,
+574,7,dropped_full,,,,
+575,8,dropped_full,,,,
+490,4,dropped_deadline,,,,
+491,5,dropped_deadline,,,,
+492,6,dropped_deadline,,,,
+581,5,dropped_full,,,,
+582,6,dropped_full,,,,
+583,7,dropped_full,,,,
+584,8,dropped_full,,,,
+486,0,dropped_deadline,1006.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17054104199633002)"
+487,1,dropped_deadline,1002.55,,,Frame deadline expired at the server
+488,2,dropped_deadline,1003.76,,,Frame deadline expired at the server
+489,3,dropped_deadline,1003.99,,,Frame deadline expired at the server
+495,0,dropped_deadline,1009.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08589920890517533)"
+496,1,dropped_deadline,1014.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08576366701163352)"
+497,2,dropped_deadline,1016.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08516016695648432)"
+498,3,dropped_deadline,1015.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08479270897805691)"
+499,4,dropped_deadline,,,,
+500,5,dropped_deadline,,,,
+501,6,dropped_deadline,,,,
+502,7,dropped_deadline,,,,
+503,8,dropped_deadline,,,,
+508,4,dropped_deadline,,,,
+509,5,dropped_deadline,,,,
+510,6,dropped_deadline,,,,
+511,7,dropped_deadline,,,,
+602,8,dropped_full,,,,
+504,0,dropped_deadline,1010.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07472050003707409)"
+505,1,dropped_deadline,1009.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07371912500821054)"
+506,2,dropped_deadline,1009.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07269649999216199)"
+507,3,dropped_deadline,1009.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07114937505684793)"
+513,0,dropped_deadline,1008.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08229933399707079)"
+514,1,dropped_deadline,1008.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08179358392953873)"
+515,2,dropped_deadline,1010.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08104216703213751)"
+516,3,dropped_deadline,1006.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07914929185062647)"
+607,4,dropped_full,,,,
+608,5,dropped_full,,,,
+609,6,dropped_full,,,,
+610,7,dropped_full,,,,
+611,8,dropped_full,,,,
+616,4,dropped_full,,,,
+617,5,dropped_full,,,,
+618,6,dropped_full,,,,
+619,7,dropped_full,,,,
+620,8,dropped_full,,,,
+522,0,dropped_deadline,1012.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08739400003105402)"
+523,1,dropped_deadline,1016.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08456729212775826)"
+524,2,dropped_deadline,1009.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08444233401678503)"
+525,3,dropped_deadline,1011.33,,,Frame deadline expired at the server
+625,4,dropped_full,,,,
+626,5,dropped_full,,,,
+627,6,dropped_full,,,,
+628,7,dropped_full,,,,
+629,8,dropped_full,,,,
+531,0,dropped_deadline,1017.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07707262481562793)"
+532,1,dropped_deadline,1012.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07597395894117653)"
+533,2,dropped_deadline,1015.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07514983392320573)"
+534,3,dropped_deadline,1015.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0736471249256283)"
+540,0,dropped_deadline,1007.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07774595892988145)"
+541,1,dropped_deadline,1004.21,,,Frame deadline expired at the server
+542,2,dropped_deadline,1006.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07546320906840265)"
+543,3,dropped_deadline,1003.73,,,Frame deadline expired at the server
+634,4,dropped_full,,,,
+635,5,dropped_full,,,,
+636,6,dropped_full,,,,
+637,7,dropped_full,,,,
+638,8,dropped_full,,,,
+643,4,dropped_full,,,,
+644,5,dropped_full,,,,
+645,6,dropped_full,,,,
+646,7,dropped_full,,,,
+647,8,dropped_full,,,,
+549,0,dropped_deadline,1018.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07507804199121892)"
+550,1,dropped_deadline,1018.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07458770903758705)"
+551,2,dropped_deadline,1011.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07404329208657146)"
+552,3,dropped_deadline,1010.21,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07375137507915497)"
+652,4,dropped_full,,,,
+653,5,dropped_full,,,,
+654,6,dropped_full,,,,
+655,7,dropped_full,,,,
+656,8,dropped_full,,,,
+558,0,dropped_deadline,1009.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07676154188811779)"
+559,1,dropped_deadline,1009.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07660033390857279)"
+560,2,dropped_deadline,1016.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07479108404368162)"
+561,3,dropped_deadline,1016.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07293799985200167)"
+661,4,dropped_full,,,,
+662,5,dropped_full,,,,
+663,6,dropped_full,,,,
+664,7,dropped_full,,,,
+665,8,dropped_full,,,,
+567,0,dropped_deadline,1012.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07587375002913177)"
+568,1,dropped_deadline,1012.21,,,Frame deadline expired at the server
+569,2,dropped_deadline,1009.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07489745900966227)"
+570,3,dropped_deadline,1009.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07199170906096697)"
+580,4,dropped_deadline,,,,
+671,5,dropped_full,,,,
+672,6,dropped_full,,,,
+673,7,dropped_full,,,,
+674,8,dropped_full,,,,
+576,0,dropped_deadline,1007.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0792089169844985)"
+577,1,dropped_deadline,1008.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07829024991951883)"
+578,2,dropped_deadline,1008.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07818904193118215)"
+579,3,dropped_deadline,1006.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07756295893341303)"
+585,0,dropped_deadline,1007.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07928016688674688)"
+586,1,dropped_deadline,1008.66,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07809220906347036)"
+587,2,dropped_deadline,1008.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0745927500538528)"
+588,3,dropped_deadline,1005.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07395004201680422)"
+589,4,dropped_deadline,,,,
+590,5,dropped_deadline,,,,
+591,6,dropped_deadline,,,,
+592,7,dropped_deadline,,,,
+593,8,dropped_deadline,,,,
+594,0,dropped_deadline,1008.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08126675011590123)"
+595,1,dropped_deadline,1008.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08032350009307265)"
+596,2,dropped_deadline,1008.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08022245904430747)"
+597,3,dropped_deadline,1008.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07900187512859702)"
+598,4,dropped_deadline,,,,
+599,5,dropped_deadline,,,,
+600,6,dropped_deadline,,,,
+601,7,dropped_deadline,,,,
+692,8,dropped_full,,,,
+697,4,dropped_full,,,,
+698,5,dropped_full,,,,
+699,6,dropped_full,,,,
+700,7,dropped_full,,,,
+701,8,dropped_full,,,,
+603,0,dropped_deadline,1009.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0900326669216156)"
+604,1,dropped_deadline,1011.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08981633395887911)"
+605,2,dropped_deadline,1005.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08760012499988079)"
+606,3,dropped_deadline,1005.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08658837503753603)"
+706,4,dropped_full,,,,
+707,5,dropped_full,,,,
+708,6,dropped_full,,,,
+709,7,dropped_full,,,,
+710,8,dropped_full,,,,
+613,1,dropped_deadline,1014.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08370712492614985)"
+614,2,dropped_deadline,1013.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08238212508149445)"
+615,3,dropped_deadline,1014.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08117766701616347)"
+612,0,dropped_deadline,1019.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08394933398813009)"
+715,4,dropped_full,,,,
+716,5,dropped_full,,,,
+717,6,dropped_full,,,,
+718,7,dropped_full,,,,
+719,8,dropped_full,,,,
+621,0,dropped_deadline,1008.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08256720891222358)"
+622,1,dropped_deadline,1006.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0813810839317739)"
+623,2,dropped_deadline,1006.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08075741678476334)"
+624,3,dropped_deadline,1004.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06793579179793596)"
+630,0,dropped_deadline,1009.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08320587500929832)"
+631,1,dropped_deadline,1007.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08309895894490182)"
+632,2,dropped_deadline,1006.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08261770894750953)"
+633,3,dropped_deadline,1008.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08178858389146626)"
+724,4,dropped_full,,,,
+725,5,dropped_full,,,,
+726,6,dropped_full,,,,
+727,7,dropped_full,,,,
+728,8,dropped_full,,,,
+639,0,dropped_deadline,1010.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06865437515079975)"
+641,2,dropped_deadline,1010.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06666829204186797)"
+642,3,dropped_deadline,1010.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06508291698992252)"
+733,4,dropped_full,,,,
+734,5,dropped_full,,,,
+735,6,dropped_full,,,,
+736,7,dropped_full,,,,
+737,8,dropped_full,,,,
+640,1,dropped_deadline,1014.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06775616714730859)"
+742,4,dropped_full,,,,
+743,5,dropped_full,,,,
+744,6,dropped_full,,,,
+745,7,dropped_full,,,,
+746,8,dropped_full,,,,
+648,0,dropped_deadline,1010.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08933124993927777)"
+649,1,dropped_deadline,1010.41,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08831329201348126)"
+650,2,dropped_deadline,1010.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0876691669691354)"
+651,3,dropped_deadline,1028.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07710070884786546)"
+657,0,dropped_deadline,1008.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0831496671307832)"
+658,1,dropped_deadline,1011.97,,,Frame deadline expired at the server
+659,2,dropped_deadline,1006.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08279341692104936)"
+660,3,dropped_deadline,1006.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.058927084086462855)"
+751,4,dropped_full,,,,
+752,5,dropped_full,,,,
+753,6,dropped_full,,,,
+754,7,dropped_full,,,,
+755,8,dropped_full,,,,
+670,4,dropped_deadline,,,,
+761,5,dropped_full,,,,
+762,6,dropped_full,,,,
+763,7,dropped_full,,,,
+764,8,dropped_full,,,,
+666,0,dropped_deadline,1008.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08700454188510776)"
+667,1,dropped_deadline,1009.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08512037480250001)"
+668,2,dropped_deadline,1008.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08428216679021716)"
+669,3,dropped_deadline,1005.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.083533416967839)"
+675,0,dropped_deadline,1014.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08678395906463265)"
+676,1,dropped_deadline,1009.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08135312492959201)"
+677,2,dropped_deadline,1005.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08086229208856821)"
+678,3,dropped_deadline,1007.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07647858397103846)"
+679,4,dropped_deadline,,,,
+680,5,dropped_deadline,,,,
+681,6,dropped_deadline,,,,
+682,7,dropped_deadline,,,,
+683,8,dropped_deadline,,,,
+684,0,dropped_deadline,1011.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07847420917823911)"
+685,1,dropped_deadline,1009.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07754166703671217)"
+686,2,dropped_deadline,1010.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07709725014865398)"
+687,3,dropped_deadline,1008.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07661820901557803)"
+689,5,dropped_deadline,1009.66,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07215912500396371)"
+690,6,dropped_deadline,1006.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06996779213659465)"
+691,7,dropped_deadline,1004.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06865074997767806)"
+782,8,dropped_full,,,,
+688,4,dropped_deadline,1013.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07555154198780656)"
+791,8,dropped_full,,,,
+693,0,dropped_deadline,1010.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08768379199318588)"
+694,1,dropped_deadline,1010.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08724937494844198)"
+695,2,dropped_deadline,1010.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08673416683450341)"
+696,3,dropped_deadline,1009.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08613812504336238)"
+702,0,on_time,994.13,94.18,16446,
+703,1,dropped_deadline,1006.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18427091697230935)"
+704,2,dropped_deadline,1006.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18378691701218486)"
+705,3,dropped_deadline,1006.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17449091700837016)"
+797,5,dropped_full,,,,
+798,6,dropped_full,,,,
+799,7,dropped_full,,,,
+800,8,dropped_full,,,,
+713,2,on_time,945.88,100.02,16498,
+711,0,on_time,964.71,102.07,16497,
+714,3,on_time,960.8,102.07,16496,
+712,1,on_time,972.66,113.47,16493,
+808,7,dropped_full,,,,
+809,8,dropped_full,,,,
+720,0,on_time,935.44,103.03,16494,
+721,1,on_time,935.91,90.84,16361,
+722,2,on_time,942.35,95.08,16448,
+723,3,on_time,961.6,109.36,16495,
+729,0,on_time,914.47,131.72,16497,
+730,1,on_time,905.16,111.57,16498,
+731,2,on_time,898.87,108.56,16493,
+732,3,on_time,899.44,91.59,16446,
+814,4,dropped_full,,,,
+815,5,dropped_full,,,,
+816,6,dropped_full,,,,
+817,7,dropped_full,,,,
+818,8,dropped_full,,,,
+738,0,on_time,852.43,97.41,16496,
+740,2,on_time,877.34,102.37,16361,
+739,1,on_time,902.76,139.54,16494,
+827,8,dropped_full,,,,
+741,3,on_time,906.14,107.37,16495,
+748,1,on_time,848.04,102.88,16498,
+757,1,on_time,747.59,99.09,16445,
+747,0,on_time,857.66,99.01,16446,
+756,0,on_time,776.63,117.03,16448,
+758,2,on_time,784.46,97.0,16496,
+835,7,dropped_full,,,,
+836,8,dropped_full,,,,
+750,3,on_time,917.4,163.41,16497,
+759,3,on_time,820.71,100.09,16361,
+765,0,on_time,754.51,97.57,16495,
+749,2,on_time,980.56,210.0,16493,
+766,1,on_time,796.65,89.2,16498,
+767,2,on_time,797.5,104.8,16446,
+768,3,on_time,801.28,94.17,16496,
+769,4,on_time,801.77,90.19,16448,
+841,4,dropped_full,,,,
+842,5,dropped_full,,,,
+843,6,dropped_full,,,,
+844,7,dropped_full,,,,
+845,8,dropped_full,,,,
+760,4,on_time,925.25,171.75,16494,
+770,5,on_time,829.81,85.78,16445,
+772,7,on_time,869.3,102.57,16497,
+771,6,on_time,894.82,93.26,16361,
+853,7,dropped_full,,,,
+854,8,dropped_full,,,,
+774,0,on_time,829.79,111.03,16495,
+777,3,on_time,875.72,111.19,16445,
+779,5,on_time,864.93,90.48,16448,
+776,2,on_time,886.43,145.97,16446,
+778,4,on_time,886.69,133.5,16496,
+780,6,on_time,889.41,123.47,16498,
+773,8,dropped_deadline,1005.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.23899674997664988)"
+862,7,dropped_full,,,,
+863,8,dropped_full,,,,
+775,1,on_time,940.67,138.41,16494,
+781,7,on_time,942.83,113.67,16497,
+783,0,on_time,854.25,87.18,16361,
+784,1,on_time,856.35,88.83,16495,
+869,5,dropped_full,,,,
+870,6,dropped_full,,,,
+871,7,dropped_full,,,,
+872,8,dropped_full,,,,
+785,2,on_time,911.48,98.02,16448,
+786,3,on_time,909.86,99.57,16445,
+789,6,on_time,933.43,86.97,16496,
+787,4,on_time,950.95,101.52,16446,
+788,5,on_time,957.54,95.75,16497,
+790,7,on_time,964.77,92.11,16494,
+792,0,on_time,878.55,90.54,16493,
+793,1,on_time,901.28,90.12,16495,
+880,7,dropped_full,,,,
+881,8,dropped_full,,,,
+794,2,on_time,917.72,93.94,16498,
+795,3,on_time,972.66,100.81,16448,
+796,4,on_time,991.62,114.78,16361,
+801,0,on_time,892.67,120.75,16445,
+802,1,on_time,884.25,118.32,16496,
+888,6,dropped_full,,,,
+889,7,dropped_full,,,,
+890,8,dropped_full,,,,
+803,2,on_time,913.19,118.03,16446,
+804,3,on_time,918.27,106.97,16494,
+805,4,on_time,926.13,112.52,16497,
+806,5,on_time,942.81,86.08,16495,
+807,6,on_time,944.35,88.35,16493,
+810,0,on_time,879.8,85.79,16448,
+897,6,dropped_full,,,,
+898,7,dropped_full,,,,
+899,8,dropped_full,,,,
+811,1,on_time,925.67,96.86,16445,
+812,2,on_time,932.28,97.1,16496,
+813,3,on_time,938.75,90.25,16446,
+819,0,on_time,835.53,95.92,16361,
+820,1,on_time,876.79,104.66,16498,
+821,2,on_time,891.27,128.42,16494,
+822,3,on_time,880.63,87.52,16493,
+823,4,on_time,914.53,97.72,16495,
+907,7,dropped_full,,,,
+908,8,dropped_full,,,,
+824,5,on_time,988.55,147.89,16448,
+826,7,late,1002.16,134.57,16361,
+829,1,on_time,899.41,130.46,16496,
+911,2,dropped_full,,,,
+912,3,dropped_full,,,,
+913,4,dropped_full,,,,
+914,5,dropped_full,,,,
+915,6,dropped_full,,,,
+916,7,dropped_full,,,,
+917,8,dropped_full,,,,
+825,6,dropped_deadline,1011.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.20691291708499193)"
+828,0,on_time,914.12,148.29,16446,
+830,2,on_time,915.28,108.35,16498,
+832,4,on_time,921.32,103.1,16445,
+831,3,on_time,932.93,109.34,16494,
+833,5,on_time,941.53,105.24,16493,
+834,6,on_time,990.48,89.55,16495,
+926,8,dropped_full,,,,
+837,0,on_time,916.21,89.19,16361,
+839,2,on_time,946.78,113.05,16498,
+847,1,on_time,842.63,86.32,16446,
+840,3,on_time,960.18,99.89,16496,
+838,1,on_time,994.37,159.96,16497,
+933,6,dropped_full,,,,
+934,7,dropped_full,,,,
+935,8,dropped_full,,,,
+849,3,on_time,910.7,96.75,16495,
+850,4,on_time,917.08,98.73,16445,
+852,6,on_time,953.82,97.75,16448,
+851,5,on_time,971.17,130.11,16361,
+848,2,on_time,982.42,225.53,16494,
+855,0,on_time,881.86,91.85,16496,
+846,0,late,1002.1,207.28,16493,
+942,6,dropped_full,,,,
+943,7,dropped_full,,,,
+944,8,dropped_full,,,,
+857,2,on_time,920.41,91.35,16498,
+856,1,on_time,922.1,115.92,16446,
+858,3,late,1001.19,130.13,16497,
+859,4,dropped_deadline,1005.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17572487494908273)"
+860,5,on_time,994.09,129.93,16445,
+861,6,on_time,998.41,103.99,16448,
+948,3,dropped_full,,,,
+949,4,dropped_full,,,,
+950,5,dropped_full,,,,
+951,6,dropped_full,,,,
+952,7,dropped_full,,,,
+953,8,dropped_full,,,,
+865,1,on_time,923.12,95.68,16495,
+864,0,on_time,941.25,112.06,16496,
+873,0,on_time,860.06,89.64,16446,
+866,2,dropped_deadline,1004.47,,,Frame deadline expired at the server
+868,4,dropped_deadline,1003.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17873891699127853)"
+961,7,dropped_full,,,,
+962,8,dropped_full,,,,
+867,3,dropped_deadline,1005.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1930645420216024)"
+874,1,on_time,985.72,136.23,16445,
+878,5,on_time,992.28,124.52,16448,
+879,6,dropped_deadline,1004.32,,,Frame deadline expired at the server
+967,4,dropped_full,,,,
+968,5,dropped_full,,,,
+969,6,dropped_full,,,,
+970,7,dropped_full,,,,
+971,8,dropped_full,,,,
+875,2,dropped_deadline,1007.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18125216686166823)"
+876,3,dropped_deadline,1008.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18072008388116956)"
+877,4,dropped_deadline,1005.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1799740418791771)"
+883,1,on_time,964.26,107.16,16498,
+882,0,on_time,990.15,193.94,16446,
+884,2,on_time,980.39,87.27,16494,
+885,3,dropped_deadline,1004.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18424991704523563)"
+886,4,dropped_deadline,1004.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10753970895893872)"
+887,5,dropped_deadline,1005.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09474049997515976)"
+980,8,dropped_full,,,,
+891,0,on_time,950.48,102.08,16445,
+894,3,on_time,950.28,94.63,16448,
+892,1,on_time,970.51,99.73,16361,
+987,6,dropped_full,,,,
+988,7,dropped_full,,,,
+989,8,dropped_full,,,,
+893,2,late,1002.98,107.94,16498,
+895,4,dropped_deadline,1006.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13225770881399512)"
+896,5,dropped_deadline,1007.0,,,Frame deadline expired at the server
+901,1,on_time,982.51,102.01,16495,
+903,3,on_time,982.32,106.07,16493,
+900,0,dropped_deadline,1004.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.207995458971709)"
+902,2,dropped_deadline,1016.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19286654191091657)"
+904,4,dropped_deadline,1005.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13791749998927116)"
+905,5,dropped_deadline,1006.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13737441692501307)"
+906,6,dropped_deadline,1006.33,,,Frame deadline expired at the server
+995,5,dropped_full,,,,
+996,6,dropped_full,,,,
+997,7,dropped_full,,,,
+998,8,dropped_full,,,,
+910,1,on_time,956.72,90.22,16498,
+909,0,on_time,967.55,96.93,16446,
+918,0,on_time,887.21,106.56,16448,
+1007,8,dropped_full,,,,
+920,2,on_time,946.6,114.06,16495,
+919,1,on_time,962.77,144.78,16493,
+922,4,on_time,973.52,121.7,16497,
+925,7,on_time,996.49,110.89,16445,
+1011,3,dropped_full,,,,
+1012,4,dropped_full,,,,
+1013,5,dropped_full,,,,
+1014,6,dropped_full,,,,
+1015,7,dropped_full,,,,
+1016,8,dropped_full,,,,
+921,3,dropped_deadline,1008.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17795679182745516)"
+923,5,dropped_deadline,1008.42,,,Frame deadline expired at the server
+924,6,dropped_deadline,1007.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17656133393757045)"
+927,0,on_time,930.5,129.73,16498,
+928,1,on_time,944.93,112.81,16446,
+929,2,on_time,985.25,154.66,16448,
+930,3,dropped_deadline,1003.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.14249325008131564)"
+931,4,dropped_deadline,1005.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1314730839803815)"
+932,5,dropped_deadline,1003.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11891025002114475)"
+1024,7,dropped_full,,,,
+1025,8,dropped_full,,,,
+940,4,on_time,960.74,95.81,16445,
+936,0,on_time,994.66,155.14,16496,
+937,1,on_time,994.25,140.56,16361,
+1030,4,dropped_full,,,,
+1031,5,dropped_full,,,,
+1032,6,dropped_full,,,,
+1033,7,dropped_full,,,,
+1034,8,dropped_full,,,,
+938,2,dropped_deadline,1008.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18005854194052517)"
+939,3,dropped_deadline,1008.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17877825000323355)"
+941,5,dropped_deadline,1008.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1533782919868827)"
+945,0,on_time,967.55,108.06,16495,
+954,0,on_time,862.71,108.23,16448,
+946,1,on_time,989.8,94.12,16493,
+947,2,dropped_deadline,1004.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1888151669409126)"
+1042,7,dropped_full,,,,
+1043,8,dropped_full,,,,
+955,1,on_time,951.81,101.46,16445,
+960,6,on_time,962.47,94.59,16446,
+956,2,on_time,973.24,109.44,16498,
+957,3,on_time,981.58,115.81,16496,
+958,4,dropped_deadline,1005.97,,,Frame deadline expired at the server
+959,5,late,1005.34,91.21,16361,
+1050,6,dropped_full,,,,
+1051,7,dropped_full,,,,
+1052,8,dropped_full,,,,
+963,0,on_time,922.32,99.48,16493,
+964,1,on_time,942.01,123.98,16494,
+965,2,on_time,957.02,100.41,16448,
+966,3,on_time,997.34,112.23,16445,
+972,0,on_time,896.92,92.37,16446,
+1060,7,dropped_full,,,,
+1061,8,dropped_full,,,,
+973,1,on_time,916.29,94.65,16497,
+977,5,on_time,954.68,106.66,16496,
+974,2,on_time,965.29,139.33,16498,
+976,4,on_time,960.82,109.87,16361,
+975,3,on_time,981.16,121.55,16495,
+978,6,on_time,989.29,106.67,16448,
+1068,6,dropped_full,,,,
+1069,7,dropped_full,,,,
+1070,8,dropped_full,,,,
+979,7,dropped_deadline,1004.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1552048339508474)"
+981,0,on_time,915.19,95.56,16493,
+982,1,on_time,930.82,95.6,16446,
+983,2,on_time,930.61,89.32,16497,
+984,3,on_time,995.0,111.18,16361,
+985,4,on_time,993.73,104.5,16445,
+1075,4,dropped_full,,,,
+1076,5,dropped_full,,,,
+1077,6,dropped_full,,,,
+1078,7,dropped_full,,,,
+1079,8,dropped_full,,,,
+986,5,dropped_deadline,1005.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12920079194009304)"
+990,0,on_time,924.45,108.63,16448,
+991,1,on_time,944.34,106.01,16493,
+992,2,on_time,949.74,107.21,16498,
+993,3,on_time,966.34,106.69,16494,
+994,4,on_time,959.79,112.45,16496,
+1000,1,on_time,864.76,96.29,16446,
+1001,2,on_time,959.33,118.44,16445,
+1002,3,on_time,966.8,122.48,16448,
+1003,4,on_time,966.41,111.79,16497,
+1004,5,on_time,963.09,91.73,16493,
+999,0,on_time,976.43,139.23,16361,
+1006,7,on_time,989.92,104.79,16496,
+1005,6,dropped_deadline,1004.3,,,Frame deadline expired at the server
+1095,6,dropped_full,,,,
+1096,7,dropped_full,,,,
+1097,8,dropped_full,,,,
+1008,0,on_time,913.76,103.7,16498,
+1009,1,on_time,913.22,103.09,16494,
+1010,2,late,1000.6,151.52,16495,
+1101,3,dropped_full,,,,
+1102,4,dropped_full,,,,
+1103,5,dropped_full,,,,
+1104,6,dropped_full,,,,
+1105,7,dropped_full,,,,
+1106,8,dropped_full,,,,
+1020,3,on_time,922.07,94.94,16445,
+1019,2,on_time,932.02,112.89,16361,
+1021,4,on_time,938.88,112.06,16497,
+1017,0,on_time,948.13,137.7,16493,
+1018,1,on_time,948.29,118.41,16448,
+1022,5,on_time,947.46,104.54,16496,
+1023,6,on_time,952.86,108.45,16494,
+1115,8,dropped_full,,,,
+1027,1,on_time,952.35,153.38,16498,
+1035,0,on_time,876.33,105.11,16448,
+1026,0,on_time,990.65,142.49,16446,
+1028,2,late,1000.22,152.11,16445,
+1029,3,on_time,998.08,129.08,16361,
+1038,3,on_time,900.9,112.68,16496,
+1040,5,on_time,896.39,92.61,16495,
+1118,2,dropped_full,,,,
+1119,3,dropped_full,,,,
+1120,4,dropped_full,,,,
+1121,5,dropped_full,,,,
+1122,6,dropped_full,,,,
+1123,7,dropped_full,,,,
+1124,8,dropped_full,,,,
+1036,1,on_time,911.2,133.35,16494,
+1037,2,on_time,950.56,97.79,16497,
+1039,4,on_time,940.26,90.55,16493,
+1041,6,on_time,996.19,96.74,16498,
+1044,0,on_time,915.93,97.85,16495,
+1133,8,dropped_full,,,,
+1049,5,on_time,930.24,93.49,16361,
+1045,1,on_time,932.76,104.27,16446,
+1046,2,on_time,948.11,108.42,16448,
+1047,3,on_time,949.21,97.36,16496,
+1053,0,on_time,875.45,87.11,16497,
+1048,4,dropped_deadline,1005.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19715262507088482)"
+1141,7,dropped_full,,,,
+1142,8,dropped_full,,,,
+1054,1,on_time,927.01,93.92,16445,
+1055,2,on_time,946.13,99.35,16493,
+1057,4,on_time,967.8,116.42,16498,
+1056,3,on_time,985.53,126.23,16361,
+1058,5,on_time,979.67,118.26,16446,
+1063,1,on_time,886.18,91.53,16495,
+1059,6,on_time,998.39,125.95,16448,
+1062,0,on_time,892.74,104.62,16496,
+1150,7,dropped_full,,,,
+1151,8,dropped_full,,,,
+1065,3,on_time,978.54,111.03,16445,
+1064,2,on_time,995.95,158.25,16497,
+1066,4,dropped_deadline,1003.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16282479208894074)"
+1067,5,dropped_deadline,1005.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.15150441695004702)"
+1155,3,dropped_full,,,,
+1156,4,dropped_full,,,,
+1157,5,dropped_full,,,,
+1158,6,dropped_full,,,,
+1159,7,dropped_full,,,,
+1160,8,dropped_full,,,,
+1071,0,on_time,959.87,149.35,16361,
+1073,2,on_time,960.28,147.47,16496,
+1072,1,on_time,971.74,149.63,16446,
+1080,0,on_time,875.89,138.3,16448,
+1074,3,on_time,990.42,175.62,16495,
+1082,2,on_time,896.5,94.02,16445,
+1081,1,on_time,907.26,99.55,16498,
+1084,4,on_time,968.35,129.8,16494,
+1085,5,on_time,977.44,136.64,16493,
+1083,3,dropped_deadline,1006.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19222450000233948)"
+1086,6,dropped_deadline,1004.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13826641696505249)"
+1087,7,dropped_deadline,1004.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13776200008578598)"
+1088,8,late,1001.72,95.44,16497,
+1173,3,dropped_full,,,,
+1174,4,dropped_full,,,,
+1175,5,dropped_full,,,,
+1176,6,dropped_full,,,,
+1177,7,dropped_full,,,,
+1178,8,dropped_full,,,,
+1089,0,on_time,919.95,101.68,16495,
+1090,1,on_time,936.35,105.47,16445,
+1091,2,on_time,932.36,93.52,16361,
+1092,3,late,1004.19,97.77,16498,
+1093,4,dropped_deadline,1006.02,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12148504215292633)"
+1094,5,dropped_deadline,1006.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12132404209114611)"
+1186,7,dropped_full,,,,
+1187,8,dropped_full,,,,
+1099,1,on_time,946.25,98.84,16497,
+1107,0,on_time,845.87,97.7,16493,
+1098,0,on_time,984.31,124.88,16361,
+1100,2,on_time,984.75,117.33,16495,
+1108,1,on_time,892.82,115.89,16445,
+1109,2,on_time,910.09,93.35,16496,
+1196,8,dropped_full,,,,
+1111,4,on_time,935.65,92.85,16498,
+1112,5,on_time,965.99,98.5,16446,
+1110,3,on_time,984.69,132.41,16494,
+1113,6,dropped_deadline,1006.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19215491693466902)"
+1114,7,dropped_deadline,1006.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.14226608397439122)"
+1201,4,dropped_full,,,,
+1202,5,dropped_full,,,,
+1203,6,dropped_full,,,,
+1204,7,dropped_full,,,,
+1205,8,dropped_full,,,,
+1116,0,on_time,936.69,100.49,16361,
+1125,0,on_time,837.66,92.95,16448,
+1126,1,on_time,837.48,95.05,16497,
+1211,5,dropped_full,,,,
+1212,6,dropped_full,,,,
+1213,7,dropped_full,,,,
+1214,8,dropped_full,,,,
+1117,1,dropped_deadline,1005.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2150504169985652)"
+1129,4,on_time,912.32,104.58,16494,
+1127,2,on_time,940.43,120.48,16498,
+1128,3,on_time,949.92,157.51,16496,
+1130,5,on_time,950.29,103.22,16493,
+1131,6,on_time,974.41,123.4,16361,
+1132,7,on_time,973.47,113.37,16448,
+1134,0,on_time,873.81,87.82,16495,
+1135,1,on_time,867.85,89.06,16446,
+1136,2,on_time,873.67,94.04,16497,
+1137,3,late,1001.65,136.83,16445,
+1138,4,on_time,998.33,120.49,16496,
+1143,0,on_time,897.76,113.96,16494,
+1225,1,dropped_full,,,,
+1226,2,dropped_full,,,,
+1227,3,dropped_full,,,,
+1228,4,dropped_full,,,,
+1229,5,dropped_full,,,,
+1230,6,dropped_full,,,,
+1231,7,dropped_full,,,,
+1232,8,dropped_full,,,,
+1139,5,late,1006.89,122.85,16493,
+1140,6,dropped_deadline,1007.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.144768042024225)"
+1144,1,on_time,915.42,108.39,16497,
+1145,2,on_time,925.37,115.58,16361,
+1147,4,on_time,922.07,114.71,16495,
+1148,5,on_time,922.92,102.98,16448,
+1146,3,dropped_deadline,1005.13,,,Frame deadline expired at the server
+1149,6,dropped_deadline,1007.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0961090000346303)"
+1152,0,on_time,919.52,93.19,16445,
+1161,0,on_time,860.69,122.63,16498,
+1153,1,on_time,980.0,148.62,16493,
+1154,2,on_time,998.54,155.45,16448,
+1162,1,on_time,906.97,141.67,16361,
+1163,2,on_time,907.9,143.49,16495,
+1164,3,on_time,898.84,136.07,16496,
+1165,4,on_time,907.64,143.85,16497,
+1247,5,dropped_full,,,,
+1248,6,dropped_full,,,,
+1249,7,dropped_full,,,,
+1250,8,dropped_full,,,,
+1167,6,on_time,946.74,91.25,16445,
+1166,5,on_time,983.43,107.97,16494,
+1168,7,on_time,981.3,107.82,16446,
+1169,8,on_time,999.33,97.43,16498,
+1259,8,dropped_full,,,,
+1170,0,on_time,941.1,118.05,16361,
+1179,0,on_time,842.11,103.98,16493,
+1171,1,on_time,967.0,104.12,16497,
+1172,2,on_time,967.22,129.43,16495,
+1180,1,on_time,870.99,90.68,16445,
+1181,2,on_time,891.51,98.93,16448,
+1266,6,dropped_full,,,,
+1267,7,dropped_full,,,,
+1268,8,dropped_full,,,,
+1184,5,on_time,926.45,97.65,16446,
+1182,3,on_time,948.73,125.68,16496,
+1185,6,on_time,953.36,102.4,16494,
+1183,4,on_time,969.23,138.82,16498,
+1189,1,on_time,870.04,90.37,16361,
+1192,4,on_time,902.81,90.66,16495,
+1275,6,dropped_full,,,,
+1276,7,dropped_full,,,,
+1277,8,dropped_full,,,,
+1190,2,on_time,912.35,100.7,16493,
+1191,3,on_time,913.17,102.3,16448,
+1188,0,on_time,934.03,143.13,16497,
+1193,5,on_time,971.69,102.95,16446,
+1194,6,on_time,973.18,93.03,16494,
+1195,7,on_time,998.82,105.23,16498,
+1285,7,dropped_full,,,,
+1286,8,dropped_full,,,,
+1197,0,on_time,920.68,128.58,16445,
+1198,1,on_time,919.44,98.64,16496,
+1199,2,on_time,924.05,105.75,16361,
+1200,3,on_time,926.64,87.29,16493,
+1207,1,on_time,849.02,92.53,16448,
+1206,0,on_time,863.52,95.5,16495,
+1293,6,dropped_full,,,,
+1294,7,dropped_full,,,,
+1295,8,dropped_full,,,,
+1208,2,on_time,934.31,135.28,16494,
+1209,3,on_time,930.05,99.62,16498,
+1210,4,on_time,944.34,108.7,16446,
+1215,0,on_time,843.71,102.53,16497,
+1218,3,on_time,854.28,92.17,16361,
+1219,4,on_time,875.3,95.59,16493,
+1216,1,on_time,887.32,95.7,16496,
+1217,2,on_time,884.45,108.3,16448,
+1220,5,on_time,905.01,96.09,16445,
+1304,8,dropped_full,,,,
+1221,6,on_time,974.11,106.99,16495,
+1222,7,on_time,989.89,122.74,16497,
+1223,8,on_time,996.63,128.72,16446,
+1224,0,on_time,915.61,109.15,16448,
+1308,3,dropped_full,,,,
+1309,4,dropped_full,,,,
+1310,5,dropped_full,,,,
+1311,6,dropped_full,,,,
+1312,7,dropped_full,,,,
+1313,8,dropped_full,,,,
+1233,0,on_time,824.07,132.06,16361,
+1234,1,on_time,831.39,122.08,16493,
+1235,2,on_time,832.12,122.65,16498,
+1236,3,on_time,831.56,94.34,16494,
+1237,4,on_time,841.98,111.82,16445,
+1238,5,on_time,843.14,92.97,16496,
+1322,8,dropped_full,,,,
+1239,6,on_time,945.56,115.07,16495,
+1241,8,on_time,956.91,106.7,16497,
+1243,1,on_time,867.53,108.61,16498,
+1240,7,on_time,981.42,138.99,16448,
+1242,0,on_time,873.69,112.17,16494,
+1244,2,on_time,878.39,120.51,16361,
+1245,3,on_time,873.85,102.42,16496,
+1246,4,on_time,877.84,115.61,16445,
+1252,1,on_time,780.09,93.77,16446,
+1253,2,on_time,882.18,87.72,16495,
+1251,0,on_time,904.87,115.91,16497,
+1254,3,on_time,905.97,116.02,16493,
+1255,4,on_time,904.61,106.3,16496,
+1256,5,on_time,907.01,101.41,16498,
+1258,7,on_time,907.15,96.89,16494,
+1261,1,on_time,806.68,100.24,16361,
+1262,2,on_time,808.45,101.52,16448,
+1333,1,dropped_full,,,,
+1334,2,dropped_full,,,,
+1335,3,dropped_full,,,,
+1336,4,dropped_full,,,,
+1337,5,dropped_full,,,,
+1338,6,dropped_full,,,,
+1339,7,dropped_full,,,,
+1340,8,dropped_full,,,,
+1257,6,on_time,978.0,93.89,16445,
+1349,8,dropped_full,,,,
+1263,3,on_time,909.3,99.95,16446,
+1260,0,on_time,953.2,140.05,16495,
+1269,0,on_time,848.37,113.85,16494,
+1265,5,on_time,955.92,110.04,16497,
+1270,1,on_time,863.28,128.88,16496,
+1271,2,on_time,863.12,129.67,16498,
+1272,3,on_time,856.88,114.8,16493,
+1273,4,on_time,865.48,109.68,16448,
+1264,4,late,1004.85,85.17,16445,
+1358,8,dropped_full,,,,
+1359,9,dropped_full,,,,
+1274,5,on_time,944.11,116.49,16361,
+1278,0,on_time,886.3,111.17,16495,
+1279,1,on_time,901.16,123.36,16497,
+1280,2,on_time,901.78,129.93,16446,
+1281,3,on_time,902.04,105.26,16496,
+1282,4,on_time,901.91,98.64,16493,
+1284,6,on_time,901.57,97.8,16448,
+1363,3,dropped_full,,,,
+1364,4,dropped_full,,,,
+1365,5,dropped_full,,,,
+1366,6,dropped_full,,,,
+1367,7,dropped_full,,,,
+1368,8,dropped_full,,,,
+1369,9,dropped_full,,,,
+1287,0,on_time,863.15,105.37,16445,
+1283,5,on_time,974.13,121.57,16494,
+1289,2,on_time,873.96,93.37,16361,
+1288,1,on_time,895.79,116.57,16498,
+1379,9,dropped_full,,,,
+1290,3,on_time,933.65,119.95,16495,
+1296,0,on_time,832.53,96.06,16493,
+1297,1,on_time,847.62,117.98,16448,
+1291,4,on_time,952.48,111.75,16496,
+1298,2,on_time,863.16,129.92,16497,
+1292,5,late,1003.04,109.43,16446,
+1385,5,dropped_full,,,,
+1386,6,dropped_full,,,,
+1387,7,dropped_full,,,,
+1388,8,dropped_full,,,,
+1389,9,dropped_full,,,,
+1301,5,on_time,931.89,109.65,16494,
+1299,3,on_time,965.5,168.44,16361,
+1300,4,on_time,965.05,140.05,16445,
+1303,7,on_time,968.91,97.65,16496,
+1305,0,on_time,870.63,107.25,16498,
+1302,6,on_time,974.82,112.57,16493,
+1306,1,on_time,888.04,107.5,16448,
+1314,0,on_time,790.32,100.58,16495,
+1399,9,dropped_full,,,,
+1315,1,on_time,874.26,99.78,16497,
+1307,2,on_time,998.66,165.87,16446,
+1316,2,on_time,919.59,127.21,16445,
+1317,3,on_time,907.26,107.48,16493,
+1318,4,on_time,917.8,118.67,16498,
+1320,6,on_time,921.61,126.16,16496,
+1321,7,on_time,920.26,103.26,16448,
+1323,0,on_time,819.36,88.82,16361,
+1401,1,dropped_full,,,,
+1402,2,dropped_full,,,,
+1403,3,dropped_full,,,,
+1404,4,dropped_full,,,,
+1405,5,dropped_full,,,,
+1406,6,dropped_full,,,,
+1407,7,dropped_full,,,,
+1408,8,dropped_full,,,,
+1409,9,dropped_full,,,,
+1319,5,on_time,934.42,122.72,16495,
+1324,1,on_time,840.69,102.18,16494,
+1419,9,dropped_full,,,,
+1325,2,on_time,968.95,126.06,16493,
+1328,5,on_time,969.49,125.84,16448,
+1329,6,on_time,966.15,123.75,16497,
+1327,4,on_time,984.34,122.88,16495,
+1332,0,on_time,886.06,124.79,16494,
+1341,0,on_time,783.86,119.76,16361,
+1326,3,dropped_deadline,1005.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17686604196205735)"
+1330,7,on_time,993.3,123.73,16445,
+1331,8,on_time,993.47,123.88,16496,
+1426,6,dropped_full,,,,
+1427,7,dropped_full,,,,
+1428,8,dropped_full,,,,
+1429,9,dropped_full,,,,
+1433,3,dropped_full,,,,
+1434,4,dropped_full,,,,
+1435,5,dropped_full,,,,
+1436,6,dropped_full,,,,
+1437,7,dropped_full,,,,
+1438,8,dropped_full,,,,
+1439,9,dropped_full,,,,
+1344,3,on_time,922.38,106.41,16497,
+1345,4,on_time,922.18,105.86,16446,
+1343,2,on_time,938.53,126.73,16445,
+1342,1,on_time,945.03,145.89,16494,
+1346,5,on_time,948.07,136.33,16496,
+1347,6,on_time,945.41,116.58,16495,
+1348,7,on_time,944.02,129.35,16361,
+1351,1,on_time,845.23,117.72,16493,
+1352,2,on_time,844.17,114.24,16498,
+1449,9,dropped_full,,,,
+1350,0,on_time,951.56,94.44,16497,
+1353,3,on_time,956.28,99.92,16448,
+1354,4,dropped_deadline,1006.97,,,Frame deadline expired at the server
+1355,5,dropped_deadline,1004.15,,,Frame deadline expired at the server
+1356,6,dropped_deadline,1006.36,,,Frame deadline expired at the server
+1357,7,dropped_deadline,1005.0,,,Frame deadline expired at the server
+1360,0,on_time,914.12,123.05,16361,
+1362,2,on_time,922.82,142.33,16446,
+1452,2,dropped_full,,,,
+1453,3,dropped_full,,,,
+1454,4,dropped_full,,,,
+1455,5,dropped_full,,,,
+1456,6,dropped_full,,,,
+1457,7,dropped_full,,,,
+1458,8,dropped_full,,,,
+1459,9,dropped_full,,,,
+1466,6,dropped_full,,,,
+1467,7,dropped_full,,,,
+1468,8,dropped_full,,,,
+1469,9,dropped_full,,,,
+1361,1,dropped_deadline,1009.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.24443579209037125)"
+1371,1,on_time,994.52,198.73,16498,
+1471,1,dropped_full,,,,
+1472,2,dropped_full,,,,
+1473,3,dropped_full,,,,
+1474,4,dropped_full,,,,
+1475,5,dropped_full,,,,
+1476,6,dropped_full,,,,
+1477,7,dropped_full,,,,
+1478,8,dropped_full,,,,
+1479,9,dropped_full,,,,
+1370,0,dropped_deadline,1007.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.34350479184649885)"
+1372,2,dropped_deadline,1006.78,,,Frame deadline expired at the server
+1373,3,dropped_deadline,1014.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17548320884816349)"
+1374,4,dropped_deadline,1014.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17527487501502037)"
+1375,5,dropped_deadline,1012.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17455054190941155)"
+1376,6,dropped_deadline,1018.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.173862166935578)"
+1377,7,dropped_deadline,1012.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.172935833921656)"
+1378,8,dropped_deadline,1010.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17184945894405246)"
+1380,0,dropped_deadline,1003.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.185717917047441)"
+1489,9,dropped_full,,,,
+1381,1,dropped_deadline,1006.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0977379169780761)"
+1382,2,dropped_deadline,1026.72,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07790899998508394)"
+1383,3,dropped_deadline,1021.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07724041701294482)"
+1384,4,dropped_deadline,1022.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07419366692192852)"
+1392,2,dropped_deadline,1013.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16027483390644193)"
+1393,3,dropped_deadline,1011.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1596123748458922)"
+1394,4,dropped_deadline,1011.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.15933199995197356)"
+1395,5,dropped_deadline,1005.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09474391699768603)"
+1396,6,dropped_deadline,1004.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0797417089343071)"
+1397,7,dropped_deadline,1008.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06713104178197682)"
+1398,8,dropped_deadline,1008.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06692170887254179)"
+1495,5,dropped_full,,,,
+1496,6,dropped_full,,,,
+1497,7,dropped_full,,,,
+1498,8,dropped_full,,,,
+1499,9,dropped_full,,,,
+1390,0,dropped_deadline,1020.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16963358386419713)"
+1391,1,dropped_deadline,1014.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16707716695964336)"
+1400,0,dropped_deadline,1003.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16571362502872944)"
+1509,9,dropped_full,,,,
+1418,8,on_time,962.55,98.73,16445,
+1411,1,on_time,981.41,127.41,16495,
+1413,3,on_time,990.32,135.67,16448,
+1514,4,dropped_full,,,,
+1515,5,dropped_full,,,,
+1516,6,dropped_full,,,,
+1517,7,dropped_full,,,,
+1518,8,dropped_full,,,,
+1519,9,dropped_full,,,,
+1410,0,dropped_deadline,1013.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18595958407968283)"
+1412,2,dropped_deadline,1011.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18354916712269187)"
+1414,4,dropped_deadline,1011.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18172191712073982)"
+1415,5,dropped_deadline,1008.35,,,Frame deadline expired at the server
+1416,6,dropped_deadline,1008.73,,,Frame deadline expired at the server
+1417,7,dropped_deadline,1005.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17145087500102818)"
+1526,6,dropped_full,,,,
+1527,7,dropped_full,,,,
+1528,8,dropped_full,,,,
+1529,9,dropped_full,,,,
+1420,0,dropped_deadline,1005.06,,,Frame deadline expired at the server
+1421,1,dropped_deadline,1004.73,,,Frame deadline expired at the server
+1422,2,dropped_deadline,1006.1,,,Frame deadline expired at the server
+1423,3,dropped_deadline,1006.85,,,Frame deadline expired at the server
+1424,4,dropped_deadline,1014.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08388045895844698)"
+1425,5,dropped_deadline,1007.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08368295896798372)"
+1430,0,on_time,976.58,105.46,16361,
+1440,0,on_time,875.25,102.99,16496,
+1538,8,dropped_full,,,,
+1539,9,dropped_full,,,,
+1431,1,dropped_deadline,1011.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1826243749819696)"
+1432,2,dropped_deadline,1008.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1817841250449419)"
+1445,5,on_time,961.26,97.23,16494,
+1441,1,on_time,977.14,86.9,16498,
+1443,3,on_time,990.55,107.72,16445,
+1446,6,on_time,995.54,92.79,16446,
+1442,2,dropped_deadline,1006.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.183980125002563)"
+1444,4,dropped_deadline,1007.02,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1825676669832319)"
+1447,7,dropped_deadline,1008.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11967899999581277)"
+1448,8,dropped_deadline,1008.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11893724999390543)"
+1546,6,dropped_full,,,,
+1547,7,dropped_full,,,,
+1548,8,dropped_full,,,,
+1549,9,dropped_full,,,,
+1450,0,dropped_deadline,1004.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1787502090446651)"
+1451,1,dropped_deadline,1003.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17831799993291497)"
+1460,0,on_time,921.26,111.93,16498,
+1461,1,on_time,920.7,100.25,16445,
+1470,0,on_time,875.3,93.84,16497,
+1462,2,on_time,977.83,86.74,16448,
+1463,3,on_time,981.91,148.03,16494,
+1464,4,on_time,983.32,101.94,16493,
+1465,5,dropped_deadline,1006.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18887341697700322)"
+1480,0,on_time,839.67,91.72,16498,
+1482,2,on_time,838.35,88.02,16446,
+1481,1,on_time,854.93,87.03,16495,
+1484,4,on_time,888.1,103.89,16445,
+1485,5,on_time,908.66,103.65,16496,
+1483,3,on_time,932.83,119.69,16494,
+1486,6,on_time,933.06,90.02,16497,
+1488,8,on_time,940.95,103.59,16493,
+1487,7,on_time,952.32,93.51,16448,
+1491,1,on_time,861.95,86.79,16361,
+1490,0,on_time,876.9,97.06,16498,
+1492,2,on_time,890.47,91.69,16446,
+1493,3,on_time,944.21,97.88,16496,
+1501,1,on_time,856.42,87.92,16445,
+1494,4,on_time,972.11,114.49,16494,
+1500,0,on_time,866.33,92.21,16448,
+1502,2,on_time,872.98,99.03,16493,
+1503,3,on_time,899.84,102.11,16498,
+1504,4,on_time,900.05,90.36,16361,
+1505,5,on_time,915.91,98.79,16446,
+1506,6,on_time,975.99,103.43,16445,
+1507,7,on_time,977.16,95.39,16448,
+1508,8,on_time,973.74,89.91,16496,
+1510,0,on_time,903.54,99.06,16493,
+1511,1,on_time,906.2,88.51,16494,
+1512,2,on_time,903.71,84.74,16361,
+1513,3,on_time,933.43,91.53,16446,
+1520,0,on_time,884.87,89.21,16496,
+1521,1,on_time,891.46,90.5,16498,
+1522,2,on_time,907.74,99.95,16448,
+1523,3,on_time,909.84,89.85,16494,
+1524,4,on_time,909.5,93.42,16445,
+1525,5,on_time,926.11,92.17,16361,
+1530,0,on_time,862.51,96.13,16493,
+1531,1,on_time,899.54,86.8,16446,
+1532,2,on_time,913.19,93.68,16445,
+1533,3,on_time,910.51,97.62,16496,
+1534,4,on_time,927.93,87.88,16448,
+1535,5,on_time,936.65,91.14,16494,
+1536,6,on_time,934.3,94.66,16361,
+1537,7,on_time,969.41,83.74,16493,
+1540,0,on_time,902.54,82.73,16446,
+1541,1,on_time,914.95,85.48,16496,
+1542,2,on_time,927.48,87.12,16498,
+1543,3,on_time,932.32,88.72,16448,
+1544,4,on_time,928.59,82.43,16361,
+1545,5,on_time,944.0,81.32,16494,
+1550,10,on_time,157.7,111.74,16361,
+1551,11,on_time,154.56,96.76,16445,
+1552,12,on_time,155.23,106.74,16446,
+1553,13,on_time,152.94,100.51,16494,
+1555,15,on_time,154.75,98.9,16498,
+1560,11,on_time,241.13,85.57,16494,
+1556,16,on_time,370.17,93.22,16498,
+1559,10,on_time,316.04,152.23,16445,
+1554,14,on_time,418.4,164.5,16361,
+1557,17,on_time,428.22,149.63,16446,
+1561,12,on_time,367.43,101.13,16494,
+1562,13,on_time,383.41,86.27,16498,
+1558,18,on_time,494.42,223.05,16448,
+1563,14,on_time,446.13,94.47,16445,
+1564,15,on_time,457.42,90.12,16361,
+1565,16,on_time,505.45,93.93,16446,
+1566,17,on_time,517.19,95.68,16498,
+1567,18,on_time,528.78,89.92,16448,
+1568,10,on_time,434.42,104.37,16494,
+1569,11,on_time,473.24,85.56,16361,
+1570,12,on_time,532.47,123.03,16445,
+1572,14,on_time,547.06,98.83,16498,
+1571,13,on_time,567.16,122.98,16446,
+1573,15,on_time,567.77,96.42,16494,
+1574,16,on_time,593.98,112.73,16448,
+1630,18,dropped_full,,,,
+1575,17,on_time,616.29,89.59,16361,
+1576,18,on_time,667.47,99.2,16445,
+1634,13,dropped_full,,,,
+1635,14,dropped_full,,,,
+1636,15,dropped_full,,,,
+1637,16,dropped_full,,,,
+1638,17,dropped_full,,,,
+1639,18,dropped_full,,,,
+1577,10,on_time,621.38,104.89,16494,
+1579,12,on_time,622.26,99.52,16448,
+1578,11,on_time,638.99,103.97,16498,
+1581,14,on_time,701.69,104.47,16446,
+1643,13,dropped_full,,,,
+1644,14,dropped_full,,,,
+1645,15,dropped_full,,,,
+1646,16,dropped_full,,,,
+1647,17,dropped_full,,,,
+1648,18,dropped_full,,,,
+1582,15,on_time,751.23,97.76,16445,
+1580,13,on_time,756.85,165.54,16361,
+1583,16,on_time,759.82,95.68,16498,
+1584,17,on_time,757.34,104.16,16494,
+1654,15,dropped_full,,,,
+1655,16,dropped_full,,,,
+1656,17,dropped_full,,,,
+1657,18,dropped_full,,,,
+1585,18,on_time,841.43,86.48,16446,
+1586,10,on_time,760.36,84.38,16445,
+1587,11,on_time,769.07,99.46,16361,
+1588,12,on_time,783.9,81.39,16448,
+1589,13,on_time,793.78,94.0,16498,
+1662,14,dropped_full,,,,
+1663,15,dropped_full,,,,
+1664,16,dropped_full,,,,
+1665,17,dropped_full,,,,
+1666,18,dropped_full,,,,
+1590,14,on_time,884.82,91.35,16494,
+1592,16,on_time,895.0,99.76,16445,
+1591,15,on_time,904.43,106.77,16446,
+1670,13,dropped_full,,,,
+1671,14,dropped_full,,,,
+1672,15,dropped_full,,,,
+1673,16,dropped_full,,,,
+1674,17,dropped_full,,,,
+1675,18,dropped_full,,,,
+1593,17,on_time,922.73,118.81,16448,
+1594,18,on_time,958.55,118.91,16361,
+1679,13,dropped_full,,,,
+1680,14,dropped_full,,,,
+1681,15,dropped_full,,,,
+1682,16,dropped_full,,,,
+1683,17,dropped_full,,,,
+1684,18,dropped_full,,,,
+1597,12,on_time,973.53,141.28,16445,
+1595,10,on_time,985.65,171.12,16498,
+1596,11,on_time,980.49,144.56,16446,
+1599,14,on_time,983.94,97.97,16361,
+1600,15,on_time,986.02,103.65,16448,
+1598,13,on_time,999.46,145.7,16494,
+1601,16,dropped_deadline,1006.25,,,Frame deadline expired at the server
+1602,17,dropped_deadline,1005.75,,,Frame deadline expired at the server
+1603,18,dropped_deadline,1004.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.011797749903053045)"
+1690,15,dropped_full,,,,
+1691,16,dropped_full,,,,
+1692,17,dropped_full,,,,
+1693,18,dropped_full,,,,
+1604,10,dropped_deadline,1010.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11132016708143055)"
+1605,11,dropped_deadline,1008.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11011541704647243)"
+1606,12,dropped_deadline,1008.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08071812498383224)"
+1607,13,dropped_deadline,1007.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08037762506864965)"
+1608,14,dropped_deadline,1008.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08021004218608141)"
+1609,15,dropped_deadline,1007.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08013733406551182)"
+1610,16,dropped_deadline,,,,
+1611,17,dropped_deadline,,,,
+1612,18,dropped_deadline,,,,
+1701,17,dropped_full,,,,
+1702,18,dropped_full,,,,
+1619,16,dropped_deadline,,,,
+1620,17,dropped_deadline,,,,
+1621,18,dropped_deadline,,,,
+1613,10,dropped_deadline,1009.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08862158400006592)"
+1614,11,dropped_deadline,1009.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08775712503120303)"
+1615,12,dropped_deadline,1004.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08738508401438594)"
+1616,13,dropped_deadline,1006.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0851915420498699)"
+1617,14,dropped_deadline,1005.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08333333395421505)"
+1618,15,dropped_deadline,1006.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08289458393119276)"
+1628,16,dropped_deadline,,,,
+1629,17,dropped_deadline,,,,
+1720,18,dropped_full,,,,
+1622,10,dropped_deadline,1009.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08453958411701024)"
+1623,11,dropped_deadline,1008.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08395124995149672)"
+1624,12,dropped_deadline,1009.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08310337504372001)"
+1625,13,dropped_deadline,1005.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08195000002160668)"
+1626,14,dropped_deadline,1006.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08132241712883115)"
+1627,15,dropped_deadline,1006.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08103662496432662)"
+1727,16,dropped_full,,,,
+1728,17,dropped_full,,,,
+1729,18,dropped_full,,,,
+1633,12,dropped_deadline,1012.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08042604196816683)"
+1631,10,dropped_deadline,1014.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0845420837868005)"
+1632,11,dropped_deadline,1015.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08185554179362953)"
+1640,10,dropped_deadline,1012.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1790442920755595)"
+1641,11,dropped_deadline,1012.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17851933394558728)"
+1642,12,dropped_deadline,1012.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17844166699796915)"
+1733,13,dropped_full,,,,
+1734,14,dropped_full,,,,
+1735,15,dropped_full,,,,
+1736,16,dropped_full,,,,
+1737,17,dropped_full,,,,
+1738,18,dropped_full,,,,
+1742,13,dropped_full,,,,
+1743,14,dropped_full,,,,
+1744,15,dropped_full,,,,
+1745,16,dropped_full,,,,
+1746,17,dropped_full,,,,
+1747,18,dropped_full,,,,
+1649,10,dropped_deadline,1004.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18682225001975894)"
+1650,11,dropped_deadline,1005.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17375854216516018)"
+1651,12,dropped_deadline,1004.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17278595897369087)"
+1652,13,dropped_deadline,1009.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06792662502266467)"
+1653,14,dropped_deadline,1013.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06733800005167723)"
+1753,15,dropped_full,,,,
+1754,16,dropped_full,,,,
+1755,17,dropped_full,,,,
+1756,18,dropped_full,,,,
+1658,10,dropped_deadline,1018.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16563087492249906)"
+1659,11,dropped_deadline,1018.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08085745899006724)"
+1660,12,dropped_deadline,1018.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07992345886304975)"
+1661,13,dropped_deadline,1018.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07925091683864594)"
+1667,10,dropped_deadline,1006.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17801029211841524)"
+1668,11,dropped_deadline,1006.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17654479201883078)"
+1761,14,dropped_full,,,,
+1762,15,dropped_full,,,,
+1763,16,dropped_full,,,,
+1764,17,dropped_full,,,,
+1765,18,dropped_full,,,,
+1669,12,dropped_deadline,1012.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07160691707395017)"
+1677,11,dropped_deadline,1011.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16930208378471434)"
+1678,12,dropped_deadline,1011.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1623352498281747)"
+1769,13,dropped_full,,,,
+1770,14,dropped_full,,,,
+1771,15,dropped_full,,,,
+1772,16,dropped_full,,,,
+1773,17,dropped_full,,,,
+1774,18,dropped_full,,,,
+1676,10,dropped_deadline,1020.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17062349990010262)"
+1685,10,on_time,989.44,115.79,16446,
+1686,11,dropped_deadline,1012.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19193429197184741)"
+1687,12,dropped_deadline,1012.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17729516699910164)"
+1688,13,dropped_deadline,1017.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0836476250551641)"
+1689,14,dropped_deadline,1015.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07984637492336333)"
+1778,13,dropped_full,,,,
+1779,14,dropped_full,,,,
+1780,15,dropped_full,,,,
+1781,16,dropped_full,,,,
+1782,17,dropped_full,,,,
+1783,18,dropped_full,,,,
+1694,10,dropped_deadline,1009.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16924941702745855)"
+1700,16,dropped_deadline,,,,
+1790,16,dropped_full,,,,
+1791,17,dropped_full,,,,
+1792,18,dropped_full,,,,
+1695,11,dropped_deadline,1010.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.043905958998948336)"
+1696,12,dropped_deadline,1011.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04242170904763043)"
+1697,13,dropped_deadline,1018.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04047695896588266)"
+1698,14,dropped_deadline,1018.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.039914458990097046)"
+1699,15,dropped_deadline,1018.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.038890209048986435)"
+1709,16,dropped_deadline,,,,
+1710,17,dropped_deadline,,,,
+1711,18,dropped_deadline,,,,
+1703,10,dropped_deadline,1010.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08980283397249877)"
+1704,11,dropped_deadline,1018.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07665220904164016)"
+1705,12,dropped_deadline,1017.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0757269999012351)"
+1706,13,dropped_deadline,1021.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07507816702127457)"
+1707,14,dropped_deadline,1019.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07468887488357723)"
+1708,15,dropped_deadline,1016.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07073033391498029)"
+1718,16,dropped_deadline,,,,
+1719,17,dropped_deadline,,,,
+1810,18,dropped_full,,,,
+1712,10,dropped_deadline,1011.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07520845904946327)"
+1713,11,dropped_deadline,1013.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07479816698469222)"
+1714,12,dropped_deadline,1012.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0743996249511838)"
+1715,13,dropped_deadline,1009.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07322837505489588)"
+1716,14,dropped_deadline,1010.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07206487492658198)"
+1717,15,dropped_deadline,1010.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07181583414785564)"
+1817,16,dropped_full,,,,
+1818,17,dropped_full,,,,
+1819,18,dropped_full,,,,
+1722,11,dropped_deadline,1018.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0814251669216901)"
+1723,12,dropped_deadline,1016.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0807608338072896)"
+1724,13,dropped_deadline,1017.28,,,Frame deadline expired at the server
+1725,14,dropped_deadline,1016.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07948937499895692)"
+1726,15,dropped_deadline,1015.28,,,Frame deadline expired at the server
+1721,10,dropped_deadline,1022.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08385487482883036)"
+1730,10,dropped_deadline,1021.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07978449994698167)"
+1731,11,dropped_deadline,1028.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07744487491436303)"
+1732,12,dropped_deadline,1010.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07445591688156128)"
+1826,16,dropped_full,,,,
+1827,17,dropped_full,,,,
+1828,18,dropped_full,,,,
+1740,11,dropped_deadline,1010.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17079375009052455)"
+1741,12,dropped_deadline,1010.53,,,Frame deadline expired at the server
+1832,13,dropped_full,,,,
+1833,14,dropped_full,,,,
+1834,15,dropped_full,,,,
+1835,16,dropped_full,,,,
+1836,17,dropped_full,,,,
+1837,18,dropped_full,,,,
+1739,10,dropped_deadline,1019.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1724582090973854)"
+1749,11,dropped_deadline,1009.9,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.15566779184155166)"
+1841,13,dropped_full,,,,
+1842,14,dropped_full,,,,
+1843,15,dropped_full,,,,
+1844,16,dropped_full,,,,
+1845,17,dropped_full,,,,
+1846,18,dropped_full,,,,
+1748,10,dropped_deadline,1349.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.15934987482614815)"
+1750,12,dropped_deadline,1307.72,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.14748258399777114)"
+1751,13,dropped_deadline,1074.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08851816691458225)"
+1752,14,dropped_deadline,1350.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08772945892997086)"
+1757,10,dropped_deadline,1342.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1739437091164291)"
+1758,11,dropped_deadline,1407.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.02518462506122887)"
+1759,12,dropped_deadline,,,,
+1760,13,dropped_deadline,,,,
+1766,10,dropped_deadline,,,,
+1767,11,dropped_deadline,,,,
+1768,12,dropped_deadline,,,,
+1775,10,dropped_deadline,,,,
+1776,11,dropped_deadline,,,,
+1777,12,dropped_deadline,,,,
+1856,10,dropped_full,,,,
+1857,11,dropped_full,,,,
+1858,12,dropped_full,,,,
+1859,13,dropped_full,,,,
+1860,14,dropped_full,,,,
+1861,15,dropped_full,,,,
+1862,16,dropped_full,,,,
+1863,17,dropped_full,,,,
+1864,18,dropped_full,,,,
+1865,10,dropped_full,,,,
+1866,11,dropped_full,,,,
+1867,12,dropped_full,,,,
+1868,13,dropped_full,,,,
+1869,14,dropped_full,,,,
+1870,15,dropped_full,,,,
+1871,16,dropped_full,,,,
+1872,17,dropped_full,,,,
+1873,18,dropped_full,,,,
+1784,10,dropped_deadline,,,,
+1785,11,dropped_deadline,,,,
+1786,12,dropped_deadline,,,,
+1787,13,dropped_deadline,,,,
+1788,14,dropped_deadline,,,,
+1789,15,dropped_deadline,,,,
+1793,10,dropped_deadline,,,,
+1794,11,dropped_deadline,,,,
+1795,12,dropped_deadline,,,,
+1796,13,dropped_deadline,,,,
+1797,14,dropped_deadline,,,,
+1798,15,dropped_deadline,,,,
+1799,16,dropped_deadline,,,,
+1800,17,dropped_deadline,,,,
+1801,18,dropped_deadline,,,,
+1802,10,dropped_deadline,,,,
+1803,11,dropped_deadline,,,,
+1804,12,dropped_deadline,,,,
+1805,13,dropped_deadline,,,,
+1806,14,dropped_deadline,,,,
+1807,15,dropped_deadline,,,,
+1808,16,dropped_deadline,,,,
+1809,17,dropped_deadline,,,,
+1811,10,dropped_deadline,,,,
+1812,11,dropped_deadline,,,,
+1813,12,dropped_deadline,,,,
+1814,13,dropped_deadline,,,,
+1815,14,dropped_deadline,,,,
+1816,15,dropped_deadline,,,,
+1820,10,dropped_deadline,,,,
+1821,11,dropped_deadline,,,,
+1822,12,dropped_deadline,,,,
+1823,13,dropped_deadline,,,,
+1824,14,dropped_deadline,,,,
+1825,15,dropped_deadline,,,,
+1829,10,dropped_deadline,,,,
+1830,11,dropped_deadline,,,,
+1831,12,dropped_deadline,,,,
+1838,10,dropped_deadline,,,,
+1839,11,dropped_deadline,,,,
+1840,12,dropped_deadline,,,,
+1847,10,dropped_deadline,1019.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07626216695643961)"
+1848,11,dropped_deadline,1018.13,,,Frame deadline expired at the server
+1849,12,dropped_deadline,1019.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07453770912252367)"
+1850,13,dropped_deadline,1020.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07392524997703731)"
+1851,14,dropped_deadline,1015.79,,,Frame deadline expired at the server
+1852,15,dropped_deadline,1016.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07115783402696252)"
+1921,11,dropped_full,,,,
+1922,12,dropped_full,,,,
+1923,13,dropped_full,,,,
+1924,14,dropped_full,,,,
+1925,15,dropped_full,,,,
+1926,16,dropped_full,,,,
+1927,17,dropped_full,,,,
+1928,18,dropped_full,,,,
+1929,19,dropped_full,,,,
+1930,10,dropped_full,,,,
+1931,11,dropped_full,,,,
+1932,12,dropped_full,,,,
+1933,13,dropped_full,,,,
+1934,14,dropped_full,,,,
+1935,15,dropped_full,,,,
+1936,16,dropped_full,,,,
+1937,17,dropped_full,,,,
+1938,18,dropped_full,,,,
+1939,19,dropped_full,,,,
+1853,16,dropped_deadline,,,,
+1854,17,dropped_deadline,,,,
+1855,18,dropped_deadline,,,,
+1949,19,dropped_full,,,,
+1950,10,dropped_full,,,,
+1951,11,dropped_full,,,,
+1952,12,dropped_full,,,,
+1953,13,dropped_full,,,,
+1954,14,dropped_full,,,,
+1955,15,dropped_full,,,,
+1956,16,dropped_full,,,,
+1957,17,dropped_full,,,,
+1958,18,dropped_full,,,,
+1959,19,dropped_full,,,,
+1874,10,dropped_deadline,1119.45,,,Frame deadline expired at the server
+1875,11,dropped_deadline,1115.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.21898450003936887)"
+1876,12,dropped_deadline,1120.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2171806669794023)"
+1877,13,dropped_deadline,1125.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2119078750256449)"
+1878,14,dropped_deadline,1125.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.21028579212725163)"
+1879,15,dropped_deadline,1111.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.20514341699890792)"
+1960,10,dropped_full,,,,
+1961,11,dropped_full,,,,
+1962,12,dropped_full,,,,
+1963,13,dropped_full,,,,
+1964,14,dropped_full,,,,
+1965,15,dropped_full,,,,
+1966,16,dropped_full,,,,
+1967,17,dropped_full,,,,
+1968,18,dropped_full,,,,
+1969,19,dropped_full,,,,
+1880,16,dropped_deadline,,,,
+1881,17,dropped_deadline,,,,
+1882,18,dropped_deadline,,,,
+1883,10,dropped_deadline,,,,
+1884,11,dropped_deadline,,,,
+1885,12,dropped_deadline,,,,
+1886,13,dropped_deadline,,,,
+1887,14,dropped_deadline,,,,
+1888,15,dropped_deadline,,,,
+1889,16,dropped_deadline,,,,
+1890,17,dropped_deadline,,,,
+1891,18,dropped_deadline,,,,
+1988,18,dropped_full,,,,
+1989,19,dropped_full,,,,
+1895,13,dropped_deadline,1009.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.013403791934251785)"
+1896,14,dropped_deadline,1008.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.011158459121361375)"
+1897,15,dropped_deadline,1004.9,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.009831249946728349)"
+1898,16,dropped_deadline,,,,
+1899,17,dropped_deadline,,,,
+1900,18,dropped_deadline,,,,
+1993,13,dropped_full,,,,
+1994,14,dropped_full,,,,
+1995,15,dropped_full,,,,
+1996,16,dropped_full,,,,
+1997,17,dropped_full,,,,
+1998,18,dropped_full,,,,
+1999,19,dropped_full,,,,
+1892,10,dropped_deadline,1016.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.024093500105664134)"
+1893,11,dropped_deadline,1016.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.019914374919608235)"
+1894,12,dropped_deadline,1011.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.01687479205429554)"
+1907,16,dropped_deadline,,,,
+1908,17,dropped_deadline,,,,
+1909,18,dropped_deadline,,,,
+2009,19,dropped_full,,,,
+1902,11,dropped_deadline,1025.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08872029185295105)"
+1903,12,dropped_deadline,1024.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08824399998411536)"
+1906,15,dropped_deadline,1020.06,,,Frame deadline expired before dispatch
+1901,10,dropped_deadline,1035.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08989062486216426)"
+1905,14,dropped_deadline,1050.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.002575166989117861)"
+1904,13,dropped_deadline,1112.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06177133391611278)"
+1910,10,dropped_deadline,1021.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06457937508821487)"
+1911,11,dropped_deadline,1014.93,,,Frame deadline expired at the server
+1912,12,dropped_deadline,1015.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0562950000166893)"
+1913,13,dropped_deadline,1008.33,,,Frame deadline expired at the server
+1914,14,dropped_deadline,1005.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.03925258410163224)"
+1915,15,dropped_deadline,,,,
+1916,16,dropped_deadline,,,,
+1917,17,dropped_deadline,,,,
+1918,18,dropped_deadline,,,,
+1919,19,dropped_deadline,,,,
+1920,10,dropped_deadline,1007.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.03352850000374019)"
+2026,18,dropped_full,,,,
+2027,19,dropped_full,,,,
+2029,11,dropped_full,,,,
+2030,12,dropped_full,,,,
+2031,14,dropped_full,,,,
+2032,15,dropped_full,,,,
+2033,16,dropped_full,,,,
+2034,17,dropped_full,,,,
+2035,18,dropped_full,,,,
+2036,19,dropped_full,,,,
+1940,10,dropped_deadline,1011.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.23266112501733005)"
+1941,11,dropped_deadline,1010.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.23120375000871718)"
+1946,16,dropped_deadline,,,,
+1947,17,dropped_deadline,,,,
+1948,18,dropped_deadline,,,,
+2040,14,dropped_full,,,,
+2041,15,dropped_full,,,,
+2042,16,dropped_full,,,,
+2043,17,dropped_full,,,,
+2044,18,dropped_full,,,,
+2045,19,dropped_full,,,,
+1942,12,dropped_deadline,1046.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2298204591497779)"
+1944,14,dropped_deadline,1034.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.22812833404168487)"
+1945,15,dropped_deadline,1039.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17632583412341774)"
+1943,13,dropped_deadline,1050.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2287762500345707)"
+2052,17,dropped_full,,,,
+2053,18,dropped_full,,,,
+2054,19,dropped_full,,,,
+2055,10,dropped_full,,,,
+2056,11,dropped_full,,,,
+2057,12,dropped_full,,,,
+2058,14,dropped_full,,,,
+2059,15,dropped_full,,,,
+2060,16,dropped_full,,,,
+2061,17,dropped_full,,,,
+2062,18,dropped_full,,,,
+2063,19,dropped_full,,,,
+1976,16,dropped_deadline,,,,
+1977,17,dropped_deadline,,,,
+1978,18,dropped_deadline,,,,
+1979,19,dropped_deadline,,,,
+2068,15,dropped_full,,,,
+2069,16,dropped_full,,,,
+2070,17,dropped_full,,,,
+2071,18,dropped_full,,,,
+2072,19,dropped_full,,,,
+1974,14,dropped_deadline,1029.28,,,Frame deadline expired at the server
+1975,15,dropped_deadline,1038.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17229600017890334)"
+1973,13,dropped_deadline,1053.35,,,Frame deadline expired at the server
+1971,11,dropped_deadline,1068.87,,,Frame deadline expired at the server
+1970,10,dropped_deadline,1087.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2606161250732839)"
+1984,14,dropped_deadline,,,,
+1985,15,dropped_deadline,,,,
+1986,16,dropped_deadline,,,,
+1987,17,dropped_deadline,,,,
+2081,19,dropped_full,,,,
+1972,12,dropped_deadline,1112.69,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.24958245898596942)"
+1980,10,dropped_deadline,1008.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06281195883639157)"
+1981,11,dropped_deadline,1012.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05026095896027982)"
+1982,12,dropped_deadline,1003.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.03695158404298127)"
+1983,13,dropped_deadline,1004.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.024629708845168352)"
+2088,17,dropped_full,,,,
+2089,18,dropped_full,,,,
+2090,19,dropped_full,,,,
+1990,10,dropped_deadline,1005.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0988650000654161)"
+1991,11,dropped_deadline,1020.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08514220896176994)"
+1992,12,dropped_deadline,1020.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0849699170794338)"
+2006,16,dropped_deadline,,,,
+2007,17,dropped_deadline,,,,
+2008,18,dropped_deadline,,,,
+2097,17,dropped_full,,,,
+2098,18,dropped_full,,,,
+2099,19,dropped_full,,,,
+2000,10,dropped_deadline,1008.36,,,Frame deadline expired at the server
+2001,11,dropped_deadline,1006.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18377074995078146)"
+2002,12,dropped_deadline,1008.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1834255838766694)"
+2003,13,dropped_deadline,1014.84,,,Frame deadline expired at the server
+2005,15,dropped_deadline,1019.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06837249989621341)"
+2004,14,dropped_deadline,1029.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07513420889154077)"
+2010,10,dropped_deadline,1008.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08511366695165634)"
+2011,11,dropped_deadline,1007.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08503137505613267)"
+2012,12,dropped_deadline,1004.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08468154189176857)"
+2013,14,dropped_deadline,1009.21,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0705190000589937)"
+2014,15,dropped_deadline,1005.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07036200002767146)"
+2015,16,dropped_deadline,1005.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05855616694316268)"
+2016,17,dropped_deadline,,,,
+2017,18,dropped_deadline,,,,
+2018,19,dropped_deadline,,,,
+2023,15,dropped_deadline,1005.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.058620542054995894)"
+2025,17,dropped_deadline,,,,
+2116,18,dropped_full,,,,
+2117,19,dropped_full,,,,
+2019,10,dropped_deadline,1010.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06229137512855232)"
+2020,11,dropped_deadline,1010.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.061717333970591426)"
+2021,12,dropped_deadline,1014.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06114004203118384)"
+2022,14,dropped_deadline,1010.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05963966716080904)"
+2024,16,dropped_deadline,1007.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.057221250142902136)"
+2124,17,dropped_full,,,,
+2125,18,dropped_full,,,,
+2126,19,dropped_full,,,,
+2028,10,dropped_deadline,1005.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09347116691060364)"
+2038,11,on_time,995.94,96.43,16445,
+2046,10,on_time,897.59,102.41,16361,
+2037,10,late,1009.21,128.75,16494,
+2039,12,dropped_deadline,1007.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17788779200054705)"
+2130,14,dropped_full,,,,
+2131,15,dropped_full,,,,
+2132,16,dropped_full,,,,
+2133,17,dropped_full,,,,
+2134,18,dropped_full,,,,
+2135,19,dropped_full,,,,
+2138,12,dropped_full,,,,
+2139,14,dropped_full,,,,
+2140,15,dropped_full,,,,
+2141,16,dropped_full,,,,
+2142,17,dropped_full,,,,
+2143,18,dropped_full,,,,
+2144,19,dropped_full,,,,
+2047,11,dropped_deadline,1011.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.27464649989269674)"
+2048,12,dropped_deadline,1007.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18409920879639685)"
+2049,14,dropped_deadline,1007.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10163466678932309)"
+2050,15,dropped_deadline,1011.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10090437484905124)"
+2051,16,dropped_deadline,1006.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08814733382314444)"
+2064,10,on_time,883.17,93.65,16498,
+2151,17,dropped_full,,,,
+2152,18,dropped_full,,,,
+2153,19,dropped_full,,,,
+2065,11,dropped_deadline,1010.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18609041697345674)"
+2067,14,dropped_deadline,1011.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17893650010228157)"
+2154,10,dropped_full,,,,
+2155,11,dropped_full,,,,
+2156,12,dropped_full,,,,
+2157,14,dropped_full,,,,
+2158,15,dropped_full,,,,
+2159,16,dropped_full,,,,
+2160,17,dropped_full,,,,
+2161,18,dropped_full,,,,
+2162,19,dropped_full,,,,
+2066,12,dropped_deadline,1015.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1850532500538975)"
+2073,10,on_time,945.67,139.55,16445,
+2074,11,on_time,947.82,136.39,16446,
+2075,12,on_time,972.92,114.96,16498,
+2169,17,dropped_full,,,,
+2170,18,dropped_full,,,,
+2171,19,dropped_full,,,,
+2078,16,dropped_deadline,1005.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07179454201832414)"
+2079,17,dropped_deadline,1003.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04586570896208286)"
+2080,18,dropped_deadline,1003.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.04547362495213747)"
+2076,14,dropped_deadline,1018.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0859970839228481)"
+2077,15,dropped_deadline,1014.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08484133402816951)"
+2082,10,dropped_deadline,1004.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12497758399695158)"
+2085,14,dropped_deadline,1004.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08140466711483896)"
+2087,16,dropped_deadline,1004.9,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.072458750102669)"
+2177,16,dropped_full,,,,
+2178,17,dropped_full,,,,
+2179,18,dropped_full,,,,
+2180,19,dropped_full,,,,
+2083,11,dropped_deadline,1010.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08554258407093585)"
+2084,12,dropped_deadline,1008.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08272025012411177)"
+2086,15,dropped_deadline,1005.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0726592920254916)"
+2091,10,dropped_deadline,1004.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09486291697248816)"
+2094,14,dropped_deadline,1004.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08259658399038017)"
+2096,16,dropped_deadline,1004.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08201633393764496)"
+2187,17,dropped_full,,,,
+2188,18,dropped_full,,,,
+2189,19,dropped_full,,,,
+2092,11,dropped_deadline,1007.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09446583385579288)"
+2093,12,dropped_deadline,1008.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09422841691412032)"
+2095,15,dropped_deadline,1010.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08219941682182252)"
+2100,10,dropped_deadline,1006.69,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09473137487657368)"
+2101,11,dropped_deadline,1006.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09370958409272134)"
+2102,12,dropped_deadline,1004.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09283316694200039)"
+2103,14,dropped_deadline,1006.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08232891699299216)"
+2104,15,dropped_deadline,1006.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08188662491738796)"
+2105,16,dropped_deadline,1005.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08156595891341567)"
+2106,17,dropped_deadline,,,,
+2107,18,dropped_deadline,,,,
+2108,19,dropped_deadline,,,,
+2112,14,dropped_deadline,1002.36,,,Frame deadline expired at the server
+2115,17,dropped_deadline,,,,
+2206,18,dropped_full,,,,
+2207,19,dropped_full,,,,
+2109,10,dropped_deadline,1011.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07730737514793873)"
+2110,11,dropped_deadline,1011.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07564058410935104)"
+2111,12,dropped_deadline,1006.56,,,Frame deadline expired at the server
+2113,15,dropped_deadline,1009.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07442950014956295)"
+2114,16,dropped_deadline,1009.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07384550012648106)"
+2118,10,dropped_deadline,1003.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09486841689795256)"
+2119,11,dropped_deadline,1006.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08255299995653331)"
+2120,12,dropped_deadline,1005.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08196399989537895)"
+2121,14,dropped_deadline,1007.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08167108404450119)"
+2122,15,dropped_deadline,1005.69,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08145987498573959)"
+2123,16,dropped_deadline,1003.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0811496670357883)"
+2214,17,dropped_full,,,,
+2215,18,dropped_full,,,,
+2216,19,dropped_full,,,,
+2223,17,dropped_full,,,,
+2224,18,dropped_full,,,,
+2225,19,dropped_full,,,,
+2127,10,dropped_deadline,1004.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08967508398927748)"
+2128,11,dropped_deadline,1006.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08925670897588134)"
+2129,12,dropped_deadline,1007.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08875204203650355)"
+2136,10,on_time,958.33,100.85,16446,
+2145,10,on_time,896.25,130.17,16498,
+2230,15,dropped_full,,,,
+2231,16,dropped_full,,,,
+2232,17,dropped_full,,,,
+2233,18,dropped_full,,,,
+2234,19,dropped_full,,,,
+2137,11,dropped_deadline,1010.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18589550000615418)"
+2147,12,on_time,939.41,94.59,16361,
+2148,14,on_time,947.54,93.01,16445,
+2146,11,dropped_deadline,1004.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18395312502980232)"
+2149,15,dropped_deadline,1005.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.14042083406820893)"
+2150,16,dropped_deadline,1005.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09764641709625721)"
+2239,15,dropped_full,,,,
+2240,16,dropped_full,,,,
+2241,17,dropped_full,,,,
+2242,18,dropped_full,,,,
+2243,19,dropped_full,,,,
+2163,10,on_time,852.25,104.36,16498,
+2248,15,dropped_full,,,,
+2249,16,dropped_full,,,,
+2250,17,dropped_full,,,,
+2251,18,dropped_full,,,,
+2252,19,dropped_full,,,,
+2164,11,on_time,948.33,163.38,16361,
+2168,16,on_time,956.28,92.34,16448,
+2255,12,dropped_full,,,,
+2256,14,dropped_full,,,,
+2257,15,dropped_full,,,,
+2258,16,dropped_full,,,,
+2259,17,dropped_full,,,,
+2260,18,dropped_full,,,,
+2261,19,dropped_full,,,,
+2165,12,dropped_deadline,1006.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.25029274984262884)"
+2166,14,dropped_deadline,1008.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17574012489058077)"
+2167,15,dropped_deadline,1006.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17497862502932549)"
+2174,12,on_time,985.58,96.24,16498,
+2172,10,dropped_deadline,1003.59,,,Frame deadline expired at the server
+2173,11,on_time,995.83,112.73,16448,
+2176,15,dropped_deadline,1006.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08457383397035301)"
+2266,15,dropped_full,,,,
+2267,16,dropped_full,,,,
+2268,17,dropped_full,,,,
+2269,18,dropped_full,,,,
+2270,19,dropped_full,,,,
+2175,14,dropped_deadline,1008.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08564587496221066)"
+2181,10,on_time,954.32,98.89,16446,
+2182,11,dropped_deadline,1003.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10855783382430673)"
+2183,12,dropped_deadline,1006.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09194516693241894)"
+2184,14,dropped_deadline,1003.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09096045885235071)"
+2185,15,dropped_deadline,1004.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08996308385394514)"
+2186,16,dropped_deadline,1003.02,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07879212498664856)"
+2276,16,dropped_full,,,,
+2277,17,dropped_full,,,,
+2278,18,dropped_full,,,,
+2279,19,dropped_full,,,,
+2190,10,dropped_deadline,1005.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13898979197256267)"
+2191,11,dropped_deadline,1010.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0892839590087533)"
+2192,12,dropped_deadline,1009.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08879299997352064)"
+2193,14,dropped_deadline,1008.79,,,Frame deadline expired at the server
+2194,15,dropped_deadline,1007.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0855584170203656)"
+2195,16,dropped_deadline,1009.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08457070891745389)"
+2196,17,dropped_deadline,,,,
+2197,18,dropped_deadline,,,,
+2198,19,dropped_deadline,,,,
+2288,19,dropped_full,,,,
+2205,17,dropped_deadline,,,,
+2296,18,dropped_full,,,,
+2297,19,dropped_full,,,,
+2199,10,dropped_deadline,1011.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08168454212136567)"
+2200,11,dropped_deadline,1009.76,,,Frame deadline expired at the server
+2201,12,dropped_deadline,1009.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.080506875179708)"
+2202,14,dropped_deadline,1004.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07980258413590491)"
+2203,15,dropped_deadline,1006.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07687275018543005)"
+2204,16,dropped_deadline,1007.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07294304203242064)"
+2304,17,dropped_full,,,,
+2305,18,dropped_full,,,,
+2306,19,dropped_full,,,,
+2208,10,dropped_deadline,1008.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08280649990774691)"
+2209,11,dropped_deadline,1009.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08144704182632267)"
+2210,12,dropped_deadline,1008.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08025925001129508)"
+2211,14,dropped_deadline,1008.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0798879589419812)"
+2212,15,dropped_deadline,1008.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07941074995324016)"
+2213,16,dropped_deadline,1008.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07870499999262393)"
+2217,10,dropped_deadline,1010.91,,,Frame deadline expired at the server
+2221,15,dropped_deadline,1011.21,,,Frame deadline expired at the server
+2222,16,dropped_deadline,1010.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.06810975004918873)"
+2313,17,dropped_full,,,,
+2314,18,dropped_full,,,,
+2315,19,dropped_full,,,,
+2218,11,dropped_deadline,1016.21,,,Frame deadline expired at the server
+2219,12,dropped_deadline,1017.7,,,Frame deadline expired at the server
+2220,14,dropped_deadline,1016.52,,,Frame deadline expired at the server
+2229,14,dropped_deadline,1005.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07329320884309709)"
+2322,17,dropped_full,,,,
+2323,18,dropped_full,,,,
+2324,19,dropped_full,,,,
+2226,10,dropped_deadline,1013.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08617904200218618)"
+2227,11,dropped_deadline,1011.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08518304186873138)"
+2228,12,dropped_deadline,1009.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.083383833989501)"
+2235,10,on_time,993.0,96.28,16446,
+2236,11,on_time,998.16,97.57,16494,
+2237,12,dropped_deadline,1006.5,,,Frame deadline expired at the server
+2238,14,dropped_deadline,1007.78,,,Frame deadline expired at the server
+2331,17,dropped_full,,,,
+2332,18,dropped_full,,,,
+2333,19,dropped_full,,,,
+2244,10,dropped_deadline,1007.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18202504212968051)"
+2246,12,dropped_deadline,1004.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10111495899036527)"
+2247,14,dropped_deadline,1004.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10057379212230444)"
+2336,12,dropped_full,,,,
+2337,14,dropped_full,,,,
+2338,15,dropped_full,,,,
+2339,16,dropped_full,,,,
+2340,17,dropped_full,,,,
+2341,18,dropped_full,,,,
+2342,19,dropped_full,,,,
+2245,11,dropped_deadline,1010.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18133504199795425)"
+2253,10,on_time,984.18,95.1,16494,
+2254,11,dropped_deadline,1008.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17247020895592868)"
+2348,16,dropped_full,,,,
+2349,17,dropped_full,,,,
+2350,18,dropped_full,,,,
+2351,19,dropped_full,,,,
+2353,11,dropped_full,,,,
+2354,12,dropped_full,,,,
+2355,14,dropped_full,,,,
+2356,15,dropped_full,,,,
+2357,16,dropped_full,,,,
+2358,17,dropped_full,,,,
+2359,18,dropped_full,,,,
+2360,19,dropped_full,,,,
+2262,10,dropped_deadline,1005.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1897135421168059)"
+2263,11,dropped_deadline,1006.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18931295908987522)"
+2264,12,dropped_deadline,1004.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1889378339983523)"
+2265,14,dropped_deadline,1013.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1790647089947015)"
+2271,10,dropped_deadline,1005.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.21549999993294477)"
+2272,11,dropped_deadline,1006.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18648208398371935)"
+2365,15,dropped_full,,,,
+2366,16,dropped_full,,,,
+2367,17,dropped_full,,,,
+2368,18,dropped_full,,,,
+2369,19,dropped_full,,,,
+2273,12,dropped_deadline,1012.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08614854188635945)"
+2274,14,dropped_deadline,1013.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08494595880620182)"
+2275,15,dropped_deadline,1009.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08363383379764855)"
+2280,10,late,1005.43,99.77,16448,
+2281,11,dropped_deadline,1006.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09097170899622142)"
+2282,12,dropped_deadline,1006.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09051341703161597)"
+2283,14,dropped_deadline,1008.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07812458393163979)"
+2284,15,dropped_deadline,1006.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0765877088997513)"
+2285,16,dropped_deadline,1006.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07588637503795326)"
+2286,17,dropped_deadline,,,,
+2287,18,dropped_deadline,,,,
+2377,18,dropped_full,,,,
+2378,19,dropped_full,,,,
+2289,10,dropped_deadline,1005.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08351975004188716)"
+2290,11,dropped_deadline,1005.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08306829212233424)"
+2291,12,dropped_deadline,1004.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08257466717623174)"
+2292,14,dropped_deadline,1004.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08203020901419222)"
+2293,15,dropped_deadline,1004.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08158762496896088)"
+2294,16,dropped_deadline,1004.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08119037514552474)"
+2295,17,dropped_deadline,,,,
+2386,18,dropped_full,,,,
+2387,19,dropped_full,,,,
+2394,17,dropped_full,,,,
+2395,18,dropped_full,,,,
+2396,19,dropped_full,,,,
+2298,10,dropped_deadline,1008.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08888770896010101)"
+2299,11,dropped_deadline,1008.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08869312494061887)"
+2300,12,dropped_deadline,1008.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08792408392764628)"
+2301,14,dropped_deadline,1007.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08786624995991588)"
+2302,15,dropped_deadline,1008.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08733595884405077)"
+2303,16,dropped_deadline,1006.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08667162503115833)"
+2403,17,dropped_full,,,,
+2404,18,dropped_full,,,,
+2405,19,dropped_full,,,,
+2307,10,dropped_deadline,1006.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08301616692915559)"
+2308,11,dropped_deadline,1009.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08257304201833904)"
+2309,12,dropped_deadline,1006.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08171975007280707)"
+2310,14,dropped_deadline,1006.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0799045420717448)"
+2311,15,dropped_deadline,1006.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07943425001576543)"
+2312,16,dropped_deadline,1005.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07889975002035499)"
+2412,17,dropped_full,,,,
+2413,18,dropped_full,,,,
+2414,19,dropped_full,,,,
+2316,10,dropped_deadline,1007.4,,,Frame deadline expired at the server
+2317,11,dropped_deadline,1006.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08050712500698864)"
+2318,12,dropped_deadline,1008.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07936429185792804)"
+2319,14,dropped_deadline,1006.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0789238337893039)"
+2320,15,dropped_deadline,1007.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07809466682374477)"
+2321,16,dropped_deadline,1006.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07750187488272786)"
+2325,10,dropped_deadline,1009.6,,,Frame deadline expired at the server
+2326,11,dropped_deadline,1009.13,,,Frame deadline expired at the server
+2327,12,dropped_deadline,1008.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08564191707409918)"
+2328,14,dropped_deadline,1006.15,,,Frame deadline expired at the server
+2329,15,dropped_deadline,1006.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08394616702571511)"
+2330,16,dropped_deadline,1005.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08285324997268617)"
+2421,17,dropped_full,,,,
+2422,18,dropped_full,,,,
+2423,19,dropped_full,,,,
+2430,17,dropped_full,,,,
+2431,18,dropped_full,,,,
+2432,19,dropped_full,,,,
+2334,10,dropped_deadline,1009.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07317566708661616)"
+2335,11,dropped_deadline,1009.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07303125015459955)"
+2343,10,on_time,973.89,96.73,16445,
+2345,12,on_time,988.67,101.71,16446,
+2346,14,on_time,993.91,88.97,16361,
+2347,15,dropped_deadline,1003.96,,,Frame deadline expired at the server
+2437,15,dropped_full,,,,
+2438,16,dropped_full,,,,
+2439,17,dropped_full,,,,
+2440,18,dropped_full,,,,
+2441,19,dropped_full,,,,
+2344,11,dropped_deadline,1008.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17054229183122516)"
+2352,10,on_time,969.28,93.64,16494,
+2446,15,dropped_full,,,,
+2447,16,dropped_full,,,,
+2448,17,dropped_full,,,,
+2449,18,dropped_full,,,,
+2450,19,dropped_full,,,,
+2361,10,on_time,921.44,116.98,16445,
+2362,11,on_time,935.66,103.84,16446,
+2363,12,on_time,935.91,90.69,16448,
+2364,14,on_time,938.87,104.02,16361,
+2455,15,dropped_full,,,,
+2456,16,dropped_full,,,,
+2457,17,dropped_full,,,,
+2458,18,dropped_full,,,,
+2459,19,dropped_full,,,,
+2370,10,on_time,961.59,132.93,16498,
+2372,12,on_time,989.43,137.06,16445,
+2374,15,on_time,987.47,95.65,16446,
+2371,11,late,1002.57,182.72,16494,
+2373,14,on_time,998.84,109.11,16361,
+2375,16,late,1003.95,94.91,16448,
+2376,17,dropped_deadline,1004.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0330537089612335)"
+2463,14,dropped_full,,,,
+2464,15,dropped_full,,,,
+2465,16,dropped_full,,,,
+2466,17,dropped_full,,,,
+2467,18,dropped_full,,,,
+2468,19,dropped_full,,,,
+2385,17,dropped_deadline,,,,
+2474,16,dropped_full,,,,
+2475,17,dropped_full,,,,
+2476,18,dropped_full,,,,
+2477,19,dropped_full,,,,
+2379,10,dropped_deadline,1004.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10676916711963713)"
+2380,11,dropped_deadline,1004.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1063125841319561)"
+2381,12,dropped_deadline,1009.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07872966700233519)"
+2382,14,dropped_deadline,1009.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07792520918883383)"
+2383,15,dropped_deadline,1007.49,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07782162516377866)"
+2384,16,dropped_deadline,1006.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07713200012221932)"
+2390,12,dropped_deadline,1009.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08190041687339544)"
+2391,14,dropped_deadline,1006.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0816192920319736)"
+2393,16,dropped_deadline,1006.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07448883401229978)"
+2484,17,dropped_full,,,,
+2485,18,dropped_full,,,,
+2486,19,dropped_full,,,,
+2388,10,dropped_deadline,1016.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08370316703803837)"
+2389,11,dropped_deadline,1014.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08230029186233878)"
+2392,15,dropped_deadline,1015.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0809313750360161)"
+2493,17,dropped_full,,,,
+2494,18,dropped_full,,,,
+2495,19,dropped_full,,,,
+2397,10,dropped_deadline,1007.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08840383403003216)"
+2398,11,dropped_deadline,1006.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0867946669459343)"
+2399,12,dropped_deadline,1006.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08542424999177456)"
+2400,14,dropped_deadline,1008.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07564250007271767)"
+2401,15,dropped_deadline,1008.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07459583412855864)"
+2402,16,dropped_deadline,1005.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0744512090459466)"
+2406,10,dropped_deadline,1005.38,,,Frame deadline expired at the server
+2410,15,dropped_deadline,1009.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07666237489320338)"
+2411,16,dropped_deadline,1009.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07653629197739065)"
+2502,17,dropped_full,,,,
+2503,18,dropped_full,,,,
+2504,19,dropped_full,,,,
+2407,11,dropped_deadline,1014.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0796123337931931)"
+2408,12,dropped_deadline,1009.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07911783386953175)"
+2409,14,dropped_deadline,1009.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07876058388501406)"
+2415,10,dropped_deadline,1008.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09031925001181662)"
+2416,11,dropped_deadline,1008.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0901143338996917)"
+2417,12,dropped_deadline,1005.11,,,Frame deadline expired at the server
+2418,14,dropped_deadline,1005.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07721795910038054)"
+2419,15,dropped_deadline,1005.66,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0767774588894099)"
+2420,16,dropped_deadline,1005.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07644554204307497)"
+2511,17,dropped_full,,,,
+2512,18,dropped_full,,,,
+2513,19,dropped_full,,,,
+2520,17,dropped_full,,,,
+2521,18,dropped_full,,,,
+2522,19,dropped_full,,,,
+2424,10,dropped_deadline,1005.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0820588341448456)"
+2425,11,dropped_deadline,1008.56,,,Frame deadline expired at the server
+2426,12,dropped_deadline,1009.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0805550841614604)"
+2427,14,dropped_deadline,1006.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07970212516374886)"
+2428,15,dropped_deadline,1008.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07931983401067555)"
+2429,16,dropped_deadline,1009.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07924095913767815)"
+2529,17,dropped_full,,,,
+2530,18,dropped_full,,,,
+2531,19,dropped_full,,,,
+2433,10,dropped_deadline,1012.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08710274985060096)"
+2434,11,dropped_deadline,1007.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08668237505480647)"
+2435,12,dropped_deadline,1008.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08620787505060434)"
+2436,14,dropped_deadline,1010.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0848076669499278)"
+2442,10,on_time,979.1,99.45,16445,
+2537,16,dropped_full,,,,
+2538,17,dropped_full,,,,
+2539,18,dropped_full,,,,
+2540,19,dropped_full,,,,
+2443,11,late,1005.47,119.42,16494,
+2444,12,dropped_deadline,1004.44,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07885045907460153)"
+2445,14,dropped_deadline,1004.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07832491700537503)"
+2451,10,dropped_deadline,1004.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17764449981041253)"
+2452,11,on_time,994.84,92.97,16446,
+2453,12,dropped_deadline,1004.54,,,Frame deadline expired at the server
+2544,14,dropped_full,,,,
+2545,15,dropped_full,,,,
+2546,16,dropped_full,,,,
+2547,17,dropped_full,,,,
+2548,18,dropped_full,,,,
+2549,19,dropped_full,,,,
+2454,14,dropped_deadline,1007.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08673608396202326)"
+2460,10,on_time,958.45,106.84,16494,
+2461,11,dropped_deadline,1004.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18487358395941556)"
+2462,12,dropped_deadline,1005.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09493529191240668)"
+2555,16,dropped_full,,,,
+2556,17,dropped_full,,,,
+2557,18,dropped_full,,,,
+2558,19,dropped_full,,,,
+2469,10,dropped_deadline,1005.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19430454215034842)"
+2470,11,dropped_deadline,1007.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19359862501733005)"
+2472,14,dropped_deadline,1004.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1400324171409011)"
+2562,14,dropped_full,,,,
+2563,15,dropped_full,,,,
+2564,16,dropped_full,,,,
+2565,17,dropped_full,,,,
+2566,18,dropped_full,,,,
+2567,19,dropped_full,,,,
+2471,12,dropped_deadline,1008.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18008070904761553)"
+2473,15,dropped_deadline,1009.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08052354212850332)"
+2482,15,dropped_deadline,1002.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08796654199250042)"
+2573,16,dropped_full,,,,
+2574,17,dropped_full,,,,
+2575,18,dropped_full,,,,
+2576,19,dropped_full,,,,
+2478,10,dropped_deadline,1008.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17893349984660745)"
+2479,11,dropped_deadline,1006.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17733612493611872)"
+2480,12,dropped_deadline,1012.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09180212486535311)"
+2481,14,dropped_deadline,1013.21,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09025129186920822)"
+2483,16,dropped_deadline,1009.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07700879196636379)"
+2487,10,dropped_deadline,1005.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17515325010754168)"
+2488,11,dropped_deadline,1004.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0945298750884831)"
+2489,12,dropped_deadline,1005.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.0812443750910461)"
+2492,16,dropped_deadline,1006.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07777333399280906)"
+2583,17,dropped_full,,,,
+2584,18,dropped_full,,,,
+2585,19,dropped_full,,,,
+2490,14,dropped_deadline,1009.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08057212503626943)"
+2491,15,dropped_deadline,1008.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07914116699248552)"
+2592,17,dropped_full,,,,
+2593,18,dropped_full,,,,
+2594,19,dropped_full,,,,
+2496,10,dropped_deadline,1040.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17503304197452962)"
+2498,12,dropped_deadline,1034.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09143470879644156)"
+2499,14,dropped_deadline,1031.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09108304185792804)"
+2501,16,dropped_deadline,1041.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.07987270900048316)"
+2497,11,dropped_deadline,1062.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09157899999991059)"
+2500,15,dropped_deadline,1070.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09006037493236363)"
+2505,10,dropped_deadline,1024.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17943679192103446)"
+2506,11,dropped_deadline,1084.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05876962491311133)"
+2507,12,dropped_deadline,1076.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.05064720893278718)"
+2508,14,dropped_deadline,1061.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.037631416926160455)"
+2509,15,dropped_deadline,1054.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.029204499907791615)"
+2510,16,dropped_deadline,1051.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.02680250001139939)"
+2601,17,dropped_full,,,,
+2602,18,dropped_full,,,,
+2603,19,dropped_full,,,,
+2515,11,dropped_deadline,,,,
+2516,12,dropped_deadline,,,,
+2517,14,dropped_deadline,,,,
+2518,15,dropped_deadline,,,,
+2519,16,dropped_deadline,,,,
+2514,10,dropped_deadline,1045.15,,,Frame deadline expired at the server
+2524,11,dropped_deadline,1011.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08993641682900488)"
+2525,12,dropped_deadline,1009.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08987291692756116)"
+2619,17,dropped_full,,,,
+2620,18,dropped_full,,,,
+2621,19,dropped_full,,,,
+2523,10,dropped_deadline,1016.67,,,Frame deadline expired at the server
+2526,14,dropped_deadline,1014.82,,,Frame deadline expired at the server
+2527,15,dropped_deadline,1014.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08754595904611051)"
+2528,16,dropped_deadline,1012.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08621862484142184)"
+2532,10,on_time,994.89,120.89,16446,
+2628,17,dropped_full,,,,
+2629,18,dropped_full,,,,
+2630,19,dropped_full,,,,
+2533,11,dropped_deadline,1007.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1840194589458406)"
+2534,12,dropped_deadline,1007.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18310862500220537)"
+2535,14,dropped_deadline,1005.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1451560000423342)"
+2536,15,dropped_deadline,1009.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08798220893368125)"
+2541,10,on_time,993.24,109.65,16361,
+2637,17,dropped_full,,,,
+2638,18,dropped_full,,,,
+2639,19,dropped_full,,,,
+2543,12,dropped_deadline,1022.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17331729200668633)"
+2542,11,dropped_deadline,1023.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17478054179809988)"
+2550,10,on_time,987.87,174.52,16563,
+2553,14,on_time,980.59,101.85,16494,
+2551,11,on_time,999.74,102.43,16448,
+2552,12,dropped_deadline,1008.86,,,Frame deadline expired at the server
+2554,15,on_time,999.94,142.26,16566,
+2560,11,on_time,914.29,98.73,16565,
+2644,15,dropped_full,,,,
+2645,16,dropped_full,,,,
+2646,17,dropped_full,,,,
+2647,18,dropped_full,,,,
+2648,19,dropped_full,,,,
+2559,10,on_time,936.59,95.99,16564,
+2561,12,on_time,993.07,121.23,16446,
+2655,17,dropped_full,,,,
+2656,18,dropped_full,,,,
+2657,19,dropped_full,,,,
+2569,11,on_time,914.51,116.1,16361,
+2571,14,on_time,927.69,99.74,16448,
+2570,12,on_time,938.9,109.87,16566,
+2568,10,on_time,949.5,138.78,16445,
+2579,12,on_time,876.8,107.6,16498,
+2572,15,on_time,994.18,134.17,16494,
+2664,17,dropped_full,,,,
+2665,18,dropped_full,,,,
+2666,19,dropped_full,,,,
+2578,11,on_time,920.66,158.85,16565,
+2577,10,on_time,926.55,138.86,16564,
+2580,14,on_time,932.28,131.75,16563,
+2581,15,on_time,951.24,97.56,16361,
+2582,16,on_time,965.56,110.47,16566,
+2586,10,on_time,866.36,110.31,16446,
+2587,11,on_time,876.15,105.84,16445,
+2674,18,dropped_full,,,,
+2675,19,dropped_full,,,,
+2588,12,on_time,919.87,99.24,16448,
+2590,15,on_time,960.64,102.86,16564,
+2595,10,on_time,876.11,102.42,16498,
+2589,14,on_time,988.62,158.71,16494,
+2591,16,dropped_deadline,1004.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17905191681347787)"
+2680,15,dropped_full,,,,
+2681,16,dropped_full,,,,
+2682,17,dropped_full,,,,
+2683,18,dropped_full,,,,
+2684,19,dropped_full,,,,
+2596,11,on_time,920.49,119.73,16445,
+2597,12,on_time,920.32,97.69,16566,
+2598,14,on_time,920.89,95.74,16446,
+2599,15,on_time,971.18,153.34,16361,
+2600,16,dropped_deadline,1006.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.21833762503229082)"
+2690,16,dropped_full,,,,
+2691,17,dropped_full,,,,
+2692,18,dropped_full,,,,
+2693,19,dropped_full,,,,
+2604,10,on_time,918.23,109.1,16564,
+2605,11,on_time,919.82,99.95,16448,
+2607,14,on_time,927.67,87.05,16498,
+2606,12,on_time,945.25,119.68,16494,
+2609,16,on_time,966.4,105.72,16566,
+2608,15,dropped_deadline,1005.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19316333415918052)"
+2610,17,dropped_deadline,1007.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1675692091230303)"
+2611,18,dropped_deadline,1006.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1662772090639919)"
+2612,19,dropped_deadline,1004.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1254859589971602)"
+2700,17,dropped_full,,,,
+2701,18,dropped_full,,,,
+2702,19,dropped_full,,,,
+2613,10,on_time,954.36,94.72,16564,
+2614,11,dropped_deadline,1007.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16638162499293685)"
+2615,12,dropped_deadline,1007.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1661824588663876)"
+2616,14,dropped_deadline,1007.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.16605208395048976)"
+2617,15,late,1001.01,92.74,16448,
+2618,16,dropped_deadline,1005.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12490966683253646)"
+2708,16,dropped_full,,,,
+2709,17,dropped_full,,,,
+2710,18,dropped_full,,,,
+2711,19,dropped_full,,,,
+2623,11,on_time,988.64,105.08,16361,
+2624,12,on_time,991.07,114.37,16564,
+2625,14,on_time,988.32,96.61,16445,
+2626,15,dropped_deadline,1002.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.14294708403758705)"
+2627,16,dropped_deadline,1008.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09086033399216831)"
+2720,19,dropped_full,,,,
+2622,10,dropped_deadline,1017.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1861735840793699)"
+2631,10,on_time,975.78,96.35,16498,
+2632,11,on_time,972.3,92.06,16566,
+2634,14,on_time,977.49,100.29,16494,
+2635,15,dropped_deadline,1006.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10361104179173708)"
+2636,16,dropped_deadline,1007.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10261433385312557)"
+2727,17,dropped_full,,,,
+2728,18,dropped_full,,,,
+2729,19,dropped_full,,,,
+2633,12,dropped_deadline,1008.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18888887483626604)"
+2640,10,on_time,995.82,89.43,16563,
+2641,11,dropped_deadline,1005.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19102729205042124)"
+2642,12,dropped_deadline,1005.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19057354191318154)"
+2643,14,dropped_deadline,1005.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17483933409675956)"
+2734,15,dropped_full,,,,
+2735,16,dropped_full,,,,
+2736,17,dropped_full,,,,
+2737,18,dropped_full,,,,
+2738,19,dropped_full,,,,
+2649,10,on_time,956.95,95.35,16445,
+2651,12,on_time,957.38,90.79,16448,
+2650,11,dropped_deadline,1005.94,,,Frame deadline expired at the server
+2652,14,dropped_deadline,1005.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1927647499833256)"
+2653,15,dropped_deadline,1002.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.191792625002563)"
+2654,16,dropped_deadline,1004.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17841295897960663)"
+2744,16,dropped_full,,,,
+2745,17,dropped_full,,,,
+2746,18,dropped_full,,,,
+2747,19,dropped_full,,,,
+2660,12,on_time,968.9,102.77,16494,
+2659,11,on_time,988.39,112.92,16566,
+2662,15,on_time,980.6,93.29,16445,
+2658,10,dropped_deadline,1005.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.20269833388738334)"
+2661,14,dropped_deadline,1005.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1659252499230206)"
+2663,16,dropped_deadline,1005.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13053058390505612)"
+2755,18,dropped_full,,,,
+2756,19,dropped_full,,,,
+2668,11,on_time,991.74,110.77,16361,
+2670,14,late,1002.07,131.05,16564,
+2761,15,dropped_full,,,,
+2762,16,dropped_full,,,,
+2763,17,dropped_full,,,,
+2764,18,dropped_full,,,,
+2765,19,dropped_full,,,,
+2667,10,dropped_deadline,1009.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1890624170191586)"
+2669,12,dropped_deadline,1008.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.18709745910018682)"
+2671,15,dropped_deadline,1003.91,,,Frame deadline expired at the server
+2672,16,dropped_deadline,1006.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10699262493290007)"
+2673,17,dropped_deadline,1004.59,,,Frame deadline expired at the server
+2676,10,on_time,962.93,110.94,16498,
+2677,11,on_time,967.29,103.77,16446,
+2678,12,dropped_deadline,1005.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19244483392685652)"
+2679,14,dropped_deadline,1003.99,,,Frame deadline expired at the server
+2774,19,dropped_full,,,,
+2685,10,on_time,964.56,120.35,16565,
+2687,12,on_time,960.76,104.0,16361,
+2686,11,on_time,980.32,120.77,16564,
+2688,14,on_time,977.72,114.88,16563,
+2689,15,on_time,974.03,99.43,16448,
+2694,10,on_time,892.75,129.83,16494,
+2783,19,dropped_full,,,,
+2698,15,on_time,958.41,108.03,16445,
+2696,12,on_time,974.33,138.04,16498,
+2703,10,on_time,883.83,90.33,16448,
+2695,11,dropped_deadline,1004.47,,,Frame deadline expired at the server
+2697,14,dropped_deadline,1004.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1908561249729246)"
+2699,16,dropped_deadline,1006.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.128853167174384)"
+2787,14,dropped_full,,,,
+2788,15,dropped_full,,,,
+2789,16,dropped_full,,,,
+2790,17,dropped_full,,,,
+2791,18,dropped_full,,,,
+2792,19,dropped_full,,,,
+2705,12,on_time,922.85,104.86,16494,
+2704,11,on_time,939.16,123.96,16564,
+2706,14,on_time,930.64,99.86,16563,
+2707,15,dropped_deadline,1004.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2018749590497464)"
+2712,10,on_time,901.64,96.29,16445,
+2713,11,on_time,897.37,90.96,16498,
+2799,17,dropped_full,,,,
+2800,18,dropped_full,,,,
+2801,19,dropped_full,,,,
+2717,16,on_time,939.81,89.94,16446,
+2714,12,on_time,950.04,107.7,16565,
+2715,14,on_time,962.73,113.98,16448,
+2718,17,on_time,966.94,96.34,16566,
+2716,15,on_time,975.54,122.43,16494,
+2721,10,on_time,877.52,102.03,16564,
+2719,18,dropped_deadline,1005.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.15882225008681417)"
+2722,11,on_time,942.2,95.05,16361,
+2724,14,on_time,964.26,106.5,16498,
+2723,12,on_time,978.15,142.47,16445,
+2725,15,dropped_deadline,1009.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1532079589087516)"
+2726,16,on_time,999.75,111.07,16446,
+2730,10,on_time,899.37,93.63,16494,
+2815,15,dropped_full,,,,
+2816,16,dropped_full,,,,
+2817,17,dropped_full,,,,
+2818,18,dropped_full,,,,
+2819,19,dropped_full,,,,
+2731,11,on_time,926.59,114.12,16564,
+2732,12,on_time,926.85,99.2,16448,
+2739,10,on_time,883.15,107.62,16566,
+2733,14,dropped_deadline,1004.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.21412424999289215)"
+2740,11,on_time,917.69,142.25,16361,
+2741,12,on_time,913.49,117.64,16498,
+2826,17,dropped_full,,,,
+2827,18,dropped_full,,,,
+2828,19,dropped_full,,,,
+2742,14,on_time,932.08,112.68,16445,
+2748,10,on_time,866.25,117.15,16564,
+2749,11,on_time,865.99,116.41,16565,
+2750,12,on_time,857.67,89.77,16446,
+2743,15,on_time,970.72,105.63,16494,
+2751,14,on_time,869.15,100.91,16448,
+2752,15,on_time,937.89,117.2,16566,
+2753,16,on_time,990.47,125.64,16445,
+2754,17,on_time,997.73,132.95,16498,
+2757,10,on_time,891.64,115.12,16446,
+2839,11,dropped_full,,,,
+2840,12,dropped_full,,,,
+2841,14,dropped_full,,,,
+2842,15,dropped_full,,,,
+2843,16,dropped_full,,,,
+2844,17,dropped_full,,,,
+2845,18,dropped_full,,,,
+2846,19,dropped_full,,,,
+2758,11,on_time,901.9,134.96,16361,
+2759,12,on_time,907.16,105.54,16494,
+2766,10,on_time,820.62,124.51,16448,
+2767,11,on_time,822.22,102.32,16564,
+2768,12,on_time,817.75,99.16,16563,
+2760,14,on_time,925.97,136.31,16565,
+2769,14,on_time,932.65,144.75,16566,
+2770,15,on_time,956.39,125.64,16498,
+2771,16,on_time,955.97,126.5,16446,
+2772,17,on_time,964.92,136.64,16361,
+2775,10,on_time,861.05,116.64,16563,
+2778,14,on_time,865.77,121.69,16564,
+2773,18,on_time,979.7,139.49,16448,
+2777,12,on_time,885.28,123.08,16565,
+2776,11,on_time,899.4,89.37,16494,
+2779,15,on_time,909.39,89.7,16445,
+2780,16,on_time,984.51,119.4,16566,
+2781,17,dropped_deadline,1007.99,,,Frame deadline expired at the server
+2782,18,dropped_deadline,1007.56,,,Frame deadline expired at the server
+2867,12,dropped_full,,,,
+2868,14,dropped_full,,,,
+2869,15,dropped_full,,,,
+2870,16,dropped_full,,,,
+2871,17,dropped_full,,,,
+2872,18,dropped_full,,,,
+2873,19,dropped_full,,,,
+2784,10,on_time,930.94,123.66,16563,
+2794,11,on_time,844.18,95.48,16498,
+2793,10,on_time,852.89,100.83,16494,
+2786,12,dropped_deadline,1007.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.2310915000271052)"
+2879,16,dropped_full,,,,
+2880,17,dropped_full,,,,
+2881,18,dropped_full,,,,
+2882,19,dropped_full,,,,
+2785,11,dropped_deadline,1007.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.23134554200805724)"
+2795,12,on_time,948.59,95.73,16566,
+2796,14,on_time,951.08,124.83,16361,
+2798,16,on_time,977.94,112.62,16563,
+2802,10,on_time,874.53,101.36,16445,
+2805,14,on_time,888.54,91.48,16446,
+2889,17,dropped_full,,,,
+2890,18,dropped_full,,,,
+2891,19,dropped_full,,,,
+2797,15,dropped_deadline,1003.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.20968083385378122)"
+2803,11,on_time,992.55,213.8,16498,
+2804,12,on_time,994.91,211.17,16494,
+2806,15,dropped_deadline,1005.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19263695902191103)"
+2807,16,dropped_deadline,1005.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.17920854198746383)"
+2808,17,dropped_deadline,1005.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13797308411449194)"
+2809,18,dropped_deadline,1006.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.13742029201239347)"
+2810,19,dropped_deadline,1004.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.11265179212205112)"
+2896,15,dropped_full,,,,
+2897,16,dropped_full,,,,
+2898,17,dropped_full,,,,
+2899,18,dropped_full,,,,
+2900,19,dropped_full,,,,
+2811,10,on_time,926.53,108.37,16445,
+2907,17,dropped_full,,,,
+2908,18,dropped_full,,,,
+2909,19,dropped_full,,,,
+2812,11,dropped_deadline,1003.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1979652917943895)"
+2813,12,dropped_deadline,1005.31,,,Frame deadline expired at the server
+2814,14,dropped_deadline,1004.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.10065624979324639)"
+2820,10,on_time,934.53,96.5,16563,
+2824,15,on_time,959.76,100.8,16448,
+2821,11,on_time,994.88,129.64,16445,
+2822,12,on_time,989.46,148.56,16566,
+2823,14,on_time,995.43,110.52,16565,
+2825,16,on_time,995.25,152.77,16446,
+2915,16,dropped_full,,,,
+2916,17,dropped_full,,,,
+2917,18,dropped_full,,,,
+2918,19,dropped_full,,,,
+2831,12,on_time,931.41,87.8,16361,
+2830,11,on_time,963.88,111.82,16498,
+2832,14,late,1003.67,121.07,16494,
+2833,15,on_time,994.6,125.69,16563,
+2834,16,dropped_deadline,1004.38,,,Frame deadline expired at the server
+2837,19,dropped_deadline,1005.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.08980879210866988)"
+2925,17,dropped_full,,,,
+2926,18,dropped_full,,,,
+2927,19,dropped_full,,,,
+2829,10,dropped_deadline,1005.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.266418042127043)"
+2835,17,dropped_deadline,1009.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09071516711264849)"
+2836,18,dropped_deadline,1010.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09039870905689895)"
+2838,10,on_time,968.4,118.42,16445,
+2936,19,dropped_full,,,,
+2847,10,on_time,920.35,120.51,16361,
+2851,15,on_time,936.99,89.13,16498,
+2850,14,on_time,944.47,95.95,16494,
+2848,11,on_time,964.88,120.47,16448,
+2853,17,on_time,974.58,108.66,16564,
+2854,18,on_time,976.7,104.06,16563,
+2849,12,on_time,997.81,136.74,16565,
+2852,16,on_time,999.97,132.27,16446,
+2943,17,dropped_full,,,,
+2944,18,dropped_full,,,,
+2945,19,dropped_full,,,,
+2855,19,dropped_deadline,1008.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.1811605419497937)"
+2856,10,on_time,953.67,108.3,16566,
+2857,11,on_time,982.94,112.89,16494,
+2858,12,on_time,973.11,101.28,16361,
+2859,14,on_time,980.59,96.86,16498,
+2860,15,dropped_deadline,1007.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12302824994549155)"
+2861,16,dropped_deadline,1005.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12225641682744026)"
+2862,17,dropped_deadline,1006.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.12163654179312289)"
+2863,18,dropped_deadline,1006.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09578137495554984)"
+2864,19,dropped_deadline,1005.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.09486516681499779)"
+2953,18,dropped_full,,,,
+2954,19,dropped_full,,,,
+2865,10,late,1002.45,110.45,16563,
+2866,11,dropped_deadline,1004.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.14000354195013642)"
+2960,16,dropped_full,,,,
+2961,17,dropped_full,,,,
+2962,18,dropped_full,,,,
+2963,19,dropped_full,,,,
+2874,10,on_time,931.46,95.18,16498,
+2875,11,on_time,931.66,95.99,16566,
+2877,14,on_time,944.05,89.04,16494,
+2876,12,on_time,964.07,108.11,16448,
+2883,10,on_time,873.3,115.28,16565,
+2885,12,on_time,872.57,91.72,16445,
+2972,19,dropped_full,,,,
+2878,15,dropped_deadline,1013.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.19053562497720122)"
+2884,11,on_time,960.92,109.91,16498,
+2886,14,on_time,958.19,100.96,16563,
+2887,15,on_time,957.49,99.47,16361,
+2888,16,on_time,974.85,101.0,16564,
+2893,11,on_time,876.81,95.23,16446,
+2892,10,on_time,883.52,99.36,16448,
+2980,18,dropped_full,,,,
+2981,19,dropped_full,,,,
+2894,12,on_time,968.21,97.62,16445,
+2901,10,on_time,864.78,89.69,16361,
+2895,14,on_time,978.37,105.18,16566,
+2902,11,on_time,877.9,98.8,16563,
+2904,14,on_time,902.58,101.88,16498,
+2905,15,on_time,902.3,100.71,16494,
+2986,15,dropped_full,,,,
+2987,16,dropped_full,,,,
+2988,17,dropped_full,,,,
+2989,18,dropped_full,,,,
+2990,19,dropped_full,,,,
+2903,12,on_time,911.32,110.7,16565,
+2906,16,on_time,940.89,117.01,16448,
+2995,15,dropped_full,,,,
+2996,16,dropped_full,,,,
+2997,17,dropped_full,,,,
+2998,18,dropped_full,,,,
+2999,19,dropped_full,,,,
+2910,10,on_time,901.9,129.04,16446,
+2913,14,on_time,907.22,102.77,16564,
+2911,11,on_time,927.09,124.14,16445,
+2912,12,on_time,943.83,126.81,16563,
+2914,15,on_time,942.96,119.83,16566,
+2919,10,on_time,848.06,103.92,16565,
+2920,11,on_time,852.73,105.75,16361,
+2921,12,on_time,866.35,110.23,16498,
+2922,14,on_time,869.29,109.27,16494,
+2923,15,on_time,884.92,95.76,16448,
+2928,10,on_time,858.75,109.09,16446,
+2924,16,on_time,971.21,127.12,16564,
+2929,11,on_time,890.79,123.0,16445,
+2931,14,on_time,906.2,122.5,16566,
+2932,15,on_time,908.42,125.72,16361,
+2930,12,on_time,920.18,127.82,16563,
+2933,16,on_time,924.36,126.58,16498,
+2934,17,on_time,924.81,118.67,16448,
+2935,18,on_time,921.51,102.94,16565,
+2937,10,on_time,821.22,97.93,16494,
+2938,11,on_time,946.47,152.74,16564,
+2940,14,on_time,947.03,109.91,16566,
+2939,12,on_time,960.47,135.61,16445,
+2941,15,on_time,953.55,115.03,16446,
+2942,16,on_time,971.04,136.96,16494,
+2947,11,on_time,870.0,97.59,16448,
+2948,12,on_time,868.38,97.12,16563,
+2946,10,on_time,874.6,108.76,16498,
+2949,14,on_time,880.6,111.31,16565,
+2950,15,on_time,884.3,103.2,16361,
+2952,17,on_time,986.37,104.8,16564,
+2951,16,dropped_deadline,1005.42,,,Frame deadline expired at the server
+2955,10,on_time,903.23,114.63,16446,
+2956,11,on_time,903.75,113.2,16445,
+2958,14,on_time,905.2,109.87,16494,
+2957,12,on_time,919.78,120.86,16563,
+2959,15,on_time,918.51,98.16,16565,
+2964,10,on_time,827.62,99.74,16448,
+2966,12,on_time,834.83,100.33,16361,
+2965,11,on_time,942.35,119.22,16564,
+2968,15,on_time,945.42,105.42,16446,
+2969,16,on_time,963.52,120.68,16565,
+2967,14,on_time,972.19,143.69,16445,
+2970,17,on_time,970.25,122.32,16498,
+2973,10,on_time,870.41,115.64,16566,
+2974,11,on_time,872.42,118.16,16448,
+2975,12,on_time,874.43,97.15,16563,
+2971,18,on_time,996.44,143.15,16494,
+2976,14,on_time,905.67,86.58,16361,
+2977,15,on_time,982.18,91.6,16565,
+2978,16,on_time,994.69,101.69,16498,
+2983,11,on_time,898.33,94.6,16448,
+2979,17,late,1001.42,115.53,16566,
+2984,12,on_time,905.87,96.01,16445,
+2991,10,on_time,818.07,102.74,16446,
+2982,10,on_time,928.75,96.5,16494,
+2985,14,on_time,920.7,103.38,16564,
+2992,11,on_time,869.86,79.92,16361,
+2993,12,on_time,892.41,76.28,16563,
+2994,14,on_time,914.22,74.98,16494,

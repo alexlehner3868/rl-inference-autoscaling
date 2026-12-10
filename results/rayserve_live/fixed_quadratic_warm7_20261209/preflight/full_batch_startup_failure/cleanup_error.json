@@ -1,0 +1,3 @@
+{
+  "error": "HTTPConnectionPool(host='127.0.0.1', port=8265): Max retries exceeded with url: /api/serve/applications/ (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=8265): Failed to establish a new connection: [Errno 61] Connection refused\"))"
+}

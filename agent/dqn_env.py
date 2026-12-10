@@ -8,7 +8,6 @@ from gymnasium import spaces
 
 from Simulator.Simulator_queue import Simulator, SimulatorConfig, calculate_reward
 from agent.observation import normalize_observation
-from agent.startup_observation import startup_time_slots
 
 
 class InferenceScalingEnv(gym.Env):
@@ -40,7 +39,7 @@ class InferenceScalingEnv(gym.Env):
         target_actions: bool = False,
         service_time_std_seconds: float | None = None,
         startup_time_std_seconds: float | None = None,
-        startup_progress: bool = False,
+        scaling_cooldown_seconds: float = 0.0,
     ):
         super().__init__()
 
@@ -60,9 +59,11 @@ class InferenceScalingEnv(gym.Env):
         self.scaling_penalty = scaling_penalty
         self.normalized_observation = normalized_observation
         self.target_actions = target_actions
-        self.startup_progress = startup_progress
-        if startup_progress and max_workers is None:
-            raise ValueError("Startup slots require a maximum worker count")
+        if not np.isfinite(scaling_cooldown_seconds) or scaling_cooldown_seconds < 0:
+            raise ValueError("Scaling cooldown must be finite and nonnegative")
+        self.scaling_cooldown_seconds = scaling_cooldown_seconds
+        # Allow an immediate first decision; later changes start the cooldown timer.
+        self.last_scaling_seconds = -float('inf')
         self.service_time_std_seconds = (SimulatorConfig.service_time_std_seconds if service_time_std_seconds is None
                                          else service_time_std_seconds)
         self.startup_time_std_seconds = (SimulatorConfig.startup_time_std_seconds if startup_time_std_seconds is None
@@ -73,12 +74,12 @@ class InferenceScalingEnv(gym.Env):
 
         self.action_space = spaces.Discrete(max_workers if target_actions else 3)
         if target_actions:
+            # Target-action models choose a total worker count, not just add/remove/hold.
             self.ACTIONS = {i: ("target", i + 1) for i in range(max_workers)}
 
-        observation_size = 5 + (max_workers if startup_progress else 0)
         self.observation_space = spaces.Box(
-            low=np.zeros(observation_size, dtype=np.float32),
-            high=np.full(observation_size, np.inf, dtype=np.float32),
+            low=np.zeros(5, dtype=np.float32),
+            high=np.full(5, np.inf, dtype=np.float32),
             dtype=np.float32,
         )
 
@@ -94,6 +95,7 @@ class InferenceScalingEnv(gym.Env):
         options: dict | None = None,
     ):
         super().reset(seed=seed)
+        self.last_scaling_seconds = -float('inf')
 
         if options is not None and "workload_index" in options:
             workload_index = int(options["workload_index"])
@@ -149,7 +151,23 @@ class InferenceScalingEnv(gym.Env):
         camera_ids = self._current_camera_ids()
         before = self._counters()
 
-        result = self.simulator.step(self.ACTIONS[action], camera_ids)
+        requested_action = self.ACTIONS[action]
+        now = self.simulator.tick * self.simulator.config.tick_seconds
+        # Enforce the same cooldown used when the quadratic policy runs on Ray Serve.
+        cooling_down = now - self.last_scaling_seconds < self.scaling_cooldown_seconds - 1e-9
+        if isinstance(requested_action, tuple):
+            # Starting workers count toward the target; workers being retired do not.
+            current_target = sum(not w['retiring'] for w in self.simulator.workers)
+            requests_change = requested_action[1] != current_target
+        else:
+            requests_change = requested_action != 'hold'
+        cooldown_blocked = cooling_down and requests_change
+        result = self.simulator.step('hold' if cooldown_blocked else requested_action, camera_ids)
+        if cooldown_blocked:
+            self.simulator.action_counts['blocked'] += 1
+        if result['applied_scaling_changes']:
+            # Only an applied capacity change restarts the timer.
+            self.last_scaling_seconds = now
 
         after = self._counters()
 
@@ -181,6 +199,7 @@ class InferenceScalingEnv(gym.Env):
             >= self.workload["duration_seconds"] - 1e-9
         )
 
+        # Charge frames still queued or processing at the end as failures too.
         terminal_unfinished = result["waiting"] + result["processing"] if terminated else 0
         reward = calculate_reward(
             on_time_frames, late_frames + dropped_frames + terminal_unfinished,
@@ -208,6 +227,7 @@ class InferenceScalingEnv(gym.Env):
             total_reward=self.total_reward,
             terminal_unfinished_frames=terminal_unfinished,
             terminal_unfinished_penalty=self.failed_frame_penalty * terminal_unfinished,
+            cooldown_blocked=cooldown_blocked,
         )
 
         return (
@@ -287,16 +307,6 @@ class InferenceScalingEnv(gym.Env):
         )
         if self.normalized_observation:
             observation = normalize_observation(observation)
-        if self.startup_progress:
-            seconds_per_tick = self.simulator.config.tick_seconds
-            launches = [w["launched_at"] * seconds_per_tick
-                        for w in self.simulator.workers
-                        if w["ready_at"] > self.simulator.tick and not w["retiring"]]
-            slots = startup_time_slots(launches, self.simulator.tick * seconds_per_tick,
-                                       self.simulator.config.startup_seconds, self.max_workers)
-            if self.normalized_observation:
-                slots /= self.simulator.config.startup_seconds
-            observation = np.concatenate((observation, slots))
         return observation
 
     def _counters(self):
