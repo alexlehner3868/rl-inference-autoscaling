@@ -1,0 +1,14 @@
+Controller: ppo Duration: 300 Frames: 8560
+
+Validation Summary
+On-time: 86.64 %
+On-time frames: 7416 / 8560
+Completed late: 29
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.51
+Total reward: 2866.06
+Average ready workers: 6.98
+Dropped (full/deadline): 0 / 1115
+Scaling changes: 36
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/ppo_mixed_churn_01

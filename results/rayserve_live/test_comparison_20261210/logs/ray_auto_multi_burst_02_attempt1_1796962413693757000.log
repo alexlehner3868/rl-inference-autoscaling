@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 10030
+
+Validation Summary
+On-time: 68.46 %
+On-time frames: 6867 / 10030
+Completed late: 51
+Failed requests: 45
+Unfinished at cutoff: 0
+Average workers: 9.7
+Total reward: -2373.71
+Average ready workers: 9.47
+Dropped (full/deadline): 1185 / 1882
+Scaling changes: 15
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/ray_auto_multi_burst_02

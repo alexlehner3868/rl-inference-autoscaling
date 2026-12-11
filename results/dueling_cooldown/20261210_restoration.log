@@ -1,0 +1,25 @@
+Seed 0: 5000/30000
+Seed 0: 10000/30000
+Seed 0: 15000/30000
+Seed 0: 20000/30000
+Seed 0: 25000/30000
+Seed 0: 30000/30000
+Validated seed 0, initial workers 1
+Validated seed 0, initial workers 9
+Seed 1: 5000/30000
+Seed 1: 10000/30000
+Seed 1: 15000/30000
+Seed 1: 20000/30000
+Seed 1: 25000/30000
+Seed 1: 30000/30000
+Validated seed 1, initial workers 1
+Validated seed 1, initial workers 9
+Seed 2: 5000/30000
+Seed 2: 10000/30000
+Seed 2: 15000/30000
+Seed 2: 20000/30000
+Seed 2: 25000/30000
+Seed 2: 30000/30000
+Validated seed 2, initial workers 1
+Validated seed 2, initial workers 9
+COMPLETE: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/dueling_cooldown/20261210_restored/best_model.zip

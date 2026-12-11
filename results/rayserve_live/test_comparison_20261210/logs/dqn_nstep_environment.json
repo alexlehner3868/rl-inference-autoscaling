@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 46.9,
+  "available_memory_bytes": 6074368000,
+  "busiest_processes": [
+    {
+      "pid": 70165,
+      "name": "contactsd",
+      "cpu_percent": 61.7
+    },
+    {
+      "pid": 24264,
+      "name": "Python",
+      "cpu_percent": 17.8
+    },
+    {
+      "pid": 70490,
+      "name": "knowledge-agent",
+      "cpu_percent": 16.6
+    },
+    {
+      "pid": 981,
+      "name": "accountsd",
+      "cpu_percent": 15.9
+    },
+    {
+      "pid": 34796,
+      "name": "Notes",
+      "cpu_percent": 12.8
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 33.2,
+  "available_memory_bytes": 3441098752,
+  "busiest_processes": [
+    {
+      "pid": 45243,
+      "name": "suggestd",
+      "cpu_percent": 40.5
+    },
+    {
+      "pid": 54813,
+      "name": "maild",
+      "cpu_percent": 27.1
+    },
+    {
+      "pid": 96878,
+      "name": "WhatsApp",
+      "cpu_percent": 22.9
+    },
+    {
+      "pid": 19803,
+      "name": "Google Chrome",
+      "cpu_percent": 15.4
+    },
+    {
+      "pid": 19815,
+      "name": "Google Chrome Helper (Aperitif)",
+      "cpu_percent": 9.9
+    }
+  ]
+}

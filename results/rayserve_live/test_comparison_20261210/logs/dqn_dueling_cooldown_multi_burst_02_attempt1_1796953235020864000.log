@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 10030
+
+Validation Summary
+On-time: 75.97 %
+On-time frames: 7620 / 10030
+Completed late: 60
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.78
+Total reward: 145.52
+Average ready workers: 7.9
+Dropped (full/deadline): 1369 / 981
+Scaling changes: 86
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/dqn_dueling_cooldown_multi_burst_02

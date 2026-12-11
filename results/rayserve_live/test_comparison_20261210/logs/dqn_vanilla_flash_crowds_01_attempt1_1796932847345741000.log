@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 6700
+
+Validation Summary
+On-time: 5.04 %
+On-time frames: 338 / 6700
+Completed late: 15
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 15.27
+Total reward: -17192.54
+Average ready workers: 1.99
+Dropped (full/deadline): 0 / 6347
+Scaling changes: 897
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/dqn_vanilla_flash_crowds_01

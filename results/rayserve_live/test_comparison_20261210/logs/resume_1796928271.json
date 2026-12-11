@@ -1,0 +1,6 @@
+{
+  "reason": "Batch and launcher exited without recording an exception; original Ray runtime remains healthy.",
+  "retained_completed_runs": 15,
+  "resume_workload": "predictive_mixed_churn_02",
+  "unix_seconds": 1796928271.344088
+}

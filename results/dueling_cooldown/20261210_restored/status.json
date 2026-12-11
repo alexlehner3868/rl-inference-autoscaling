@@ -1,0 +1,6 @@
+{
+  "stage": "complete",
+  "historical_results_matched": true,
+  "selected_seed": 0,
+  "selected_model": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/dueling_cooldown/20261210_restored/best_model.zip"
+}

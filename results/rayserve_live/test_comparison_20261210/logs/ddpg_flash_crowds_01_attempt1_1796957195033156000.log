@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 6700
+
+Validation Summary
+On-time: 88.85 %
+On-time frames: 5953 / 6700
+Completed late: 15
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 6.47
+Total reward: 2493.03
+Average ready workers: 5.29
+Dropped (full/deadline): 0 / 732
+Scaling changes: 100
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/ddpg_flash_crowds_01

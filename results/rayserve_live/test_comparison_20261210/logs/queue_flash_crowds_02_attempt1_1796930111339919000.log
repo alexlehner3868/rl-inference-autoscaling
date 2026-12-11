@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 19260
+
+Validation Summary
+On-time: 40.78 %
+On-time frames: 7855 / 19260
+Completed late: 206
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.36
+Total reward: -17768.21
+Average ready workers: 9.1
+Dropped (full/deadline): 8317 / 2882
+Scaling changes: 19
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/queue_flash_crowds_02

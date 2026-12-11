@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 10030
+
+Validation Summary
+On-time: 72.37 %
+On-time frames: 7259 / 10030
+Completed late: 49
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.0
+Total reward: -383.0
+Average ready workers: 7.0
+Dropped (full/deadline): 1505 / 1217
+Scaling changes: 0
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/fixed_multi_burst_02

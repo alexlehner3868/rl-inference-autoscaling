@@ -1,0 +1,65 @@
+[
+  {
+    "method": "dqn_vanilla",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/models/updated_dqn/vanilla_seed1.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 0
+  },
+  {
+    "method": "two_dqn",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed1.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 0
+  },
+  {
+    "method": "ppo",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/models/ppo_target10_cost2_seed1.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 0
+  },
+  {
+    "method": "dqn_dueling",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/models/updated_dqn/dueling_seed2.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 0
+  },
+  {
+    "method": "dqn_nstep",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/models/updated_dqn/nstep_seed1.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 0
+  },
+  {
+    "method": "dqn_dueling_nstep",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/models/updated_dqn/dueling_nstep_seed1.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 0
+  },
+  {
+    "method": "dqn_dueling_cooldown",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/dueling_cooldown/20261210_restored/best_model.zip",
+    "input_features": 5,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 3
+  },
+  {
+    "method": "quadratic_dqn",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/quadratic_dqn/20261207/best_model.zip",
+    "input_features": 8,
+    "action_space": "Discrete(10)",
+    "cooldown_seconds": 3
+  },
+  {
+    "method": "ddpg",
+    "path": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/models/ddpg_cost1_seed1.zip",
+    "input_features": 5,
+    "action_space": "Box(-1.0, 1.0, (1,), float32)",
+    "cooldown_seconds": 0
+  }
+]

@@ -1,0 +1,274 @@
+Starting fixed_flash_crowds_01 (attempt 1)
+Completed fixed_flash_crowds_01: 100.00% on time, reward 4600.00
+Starting fixed_flash_crowds_02 (attempt 1)
+Completed fixed_flash_crowds_02: 28.51% on time, reward -24147.00
+Starting fixed_mass_dropoff_01 (attempt 1)
+Completed fixed_mass_dropoff_01: 92.08% on time, reward 5210.00
+Starting fixed_mass_dropoff_02 (attempt 1)
+Completed fixed_mass_dropoff_02: 63.23% on time, reward -3813.00
+Starting fixed_mixed_churn_01 (attempt 1)
+Completed fixed_mixed_churn_01: 99.16% on time, reward 6244.00
+Starting fixed_mixed_churn_02 (attempt 1)
+Completed fixed_mixed_churn_02: 42.25% on time, reward -13168.00
+Starting fixed_multi_burst_01 (attempt 1)
+Completed fixed_multi_burst_01: 100.00% on time, reward 1460.00
+Starting fixed_multi_burst_02 (attempt 1)
+Completed fixed_multi_burst_02: 72.37% on time, reward -383.00
+Starting fixed_ramp_with_spikes_01 (attempt 1)
+Completed fixed_ramp_with_spikes_01: 100.00% on time, reward 5910.00
+Starting fixed_ramp_with_spikes_02 (attempt 1)
+Completed fixed_ramp_with_spikes_02: 68.93% on time, reward -1277.00
+METHOD COMPLETE: {"controller": "fixed", "completed_workloads": 10, "complete": true, "initial_workers": 7, "on_time_percentage": 67.16436980925435, "total_reward": -19364.0, "worker_seconds": 21000.0, "ready_worker_seconds": 21000.0, "unfinished_frames": 0, "dropped_frames": 35490, "failed_requests": 0, "late_frames": 488, "scaling_changes": 0}
+Starting predictive_flash_crowds_01 (attempt 1)
+Completed predictive_flash_crowds_01: 86.16% on time, reward 2357.72
+Starting predictive_flash_crowds_02 (attempt 1)
+Completed predictive_flash_crowds_02: 28.76% on time, reward -24632.71
+Starting predictive_mass_dropoff_01 (attempt 1)
+Completed predictive_mass_dropoff_01: 76.12% on time, reward 1188.03
+Starting predictive_mass_dropoff_02 (attempt 1)
+Completed predictive_mass_dropoff_02: 29.27% on time, reward -21110.24
+Starting predictive_mixed_churn_01 (attempt 1)
+Completed predictive_mixed_churn_01: 68.88% on time, reward -1585.99
+Starting predictive_mixed_churn_02 (attempt 1)
+Starting predictive_mixed_churn_02 (attempt 1)
+Completed predictive_mixed_churn_02: 43.02% on time, reward -12854.68
+Starting predictive_multi_burst_01 (attempt 1)
+Completed predictive_multi_burst_01: 65.51% on time, reward -1818.74
+Starting predictive_multi_burst_02 (attempt 1)
+Completed predictive_multi_burst_02: 67.49% on time, reward -2454.19
+Starting predictive_ramp_with_spikes_01 (attempt 1)
+Completed predictive_ramp_with_spikes_01: 95.19% on time, reward 5575.24
+Starting predictive_ramp_with_spikes_02 (attempt 1)
+Completed predictive_ramp_with_spikes_02: 81.79% on time, reward 3327.06
+METHOD COMPLETE: {"controller": "predictive", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 57.05941407319522, "total_reward": -52008.50178095931, "worker_seconds": 20303.251780959312, "ready_worker_seconds": 18600.67387628369, "unfinished_frames": 0, "dropped_frames": 46335, "failed_requests": 0, "late_frames": 715, "scaling_changes": 501}
+Starting queue_flash_crowds_01 (attempt 1)
+Completed queue_flash_crowds_01: 97.76% on time, reward 4030.80
+Starting queue_flash_crowds_02 (attempt 1)
+Completed queue_flash_crowds_02: 40.78% on time, reward -17768.21
+Starting queue_mass_dropoff_01 (attempt 1)
+Completed queue_mass_dropoff_01: 91.05% on time, reward 4394.25
+Starting queue_mass_dropoff_02 (attempt 1)
+Completed queue_mass_dropoff_02: 57.33% on time, reward -7444.66
+Starting queue_mixed_churn_01 (attempt 1)
+Completed queue_mixed_churn_01: 91.04% on time, reward 3832.27
+Starting queue_mixed_churn_02 (attempt 1)
+Completed queue_mixed_churn_02: 48.58% on time, reward -10873.72
+Starting queue_multi_burst_01 (attempt 1)
+Completed queue_multi_burst_01: 75.96% on time, reward -1038.49
+Starting queue_multi_burst_02 (attempt 1)
+Completed queue_multi_burst_02: 76.66% on time, reward 157.77
+Starting queue_ramp_with_spikes_01 (attempt 1)
+Completed queue_ramp_with_spikes_01: 96.09% on time, reward 4949.08
+Starting queue_ramp_with_spikes_02 (attempt 1)
+Completed queue_ramp_with_spikes_02: 86.83% on time, reward 4711.03
+METHOD COMPLETE: {"controller": "queue", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 69.7462809163092, "total_reward": -15049.876746904105, "worker_seconds": 25079.626746904105, "ready_worker_seconds": 23780.046252993867, "unfinished_frames": 0, "dropped_frames": 32496, "failed_requests": 0, "late_frames": 653, "scaling_changes": 373}
+Starting dqn_vanilla_flash_crowds_01 (attempt 1)
+Completed dqn_vanilla_flash_crowds_01: 5.04% on time, reward -17192.54
+Starting dqn_vanilla_flash_crowds_02 (attempt 1)
+Completed dqn_vanilla_flash_crowds_02: 39.53% on time, reward -17807.33
+Starting dqn_vanilla_mass_dropoff_01 (attempt 1)
+Completed dqn_vanilla_mass_dropoff_01: 92.90% on time, reward 4852.05
+Starting dqn_vanilla_mass_dropoff_02 (attempt 1)
+Completed dqn_vanilla_mass_dropoff_02: 66.50% on time, reward -2624.97
+Starting dqn_vanilla_mixed_churn_01 (attempt 1)
+Completed dqn_vanilla_mixed_churn_01: 21.55% on time, reward -19418.24
+Starting dqn_vanilla_mixed_churn_02 (attempt 1)
+Completed dqn_vanilla_mixed_churn_02: 51.32% on time, reward -9045.54
+Starting dqn_vanilla_multi_burst_01 (attempt 1)
+Completed dqn_vanilla_multi_burst_01: 18.26% on time, reward -7168.63
+Starting dqn_vanilla_multi_burst_02 (attempt 1)
+Completed dqn_vanilla_multi_burst_02: 82.38% on time, reward 2031.03
+Starting dqn_vanilla_ramp_with_spikes_01 (attempt 1)
+Completed dqn_vanilla_ramp_with_spikes_01: 99.19% on time, reward 5210.65
+Starting dqn_vanilla_ramp_with_spikes_02 (attempt 1)
+Completed dqn_vanilla_ramp_with_spikes_02: 89.61% on time, reward 5787.56
+METHOD COMPLETE: {"controller": "dqn_vanilla", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 59.541845395637495, "total_reward": -55375.95797086274, "worker_seconds": 31272.707970862743, "ready_worker_seconds": 17704.331584956497, "unfinished_frames": 0, "dropped_frames": 43985, "failed_requests": 0, "late_frames": 345, "scaling_changes": 2733}
+Starting two_dqn_flash_crowds_01 (attempt 1)
+Completed two_dqn_flash_crowds_01: 100.00% on time, reward 4171.59
+Starting two_dqn_flash_crowds_02 (attempt 1)
+Completed two_dqn_flash_crowds_02: 41.38% on time, reward -17114.42
+Starting two_dqn_mass_dropoff_01 (attempt 1)
+Completed two_dqn_mass_dropoff_01: 97.17% on time, reward 6134.99
+Starting two_dqn_mass_dropoff_02 (attempt 1)
+Completed two_dqn_mass_dropoff_02: 65.02% on time, reward -3464.50
+Starting two_dqn_mixed_churn_01 (attempt 1)
+Completed two_dqn_mixed_churn_01: 100.00% on time, reward 5990.56
+Starting two_dqn_mixed_churn_02 (attempt 1)
+Completed two_dqn_mixed_churn_02: 55.10% on time, reward -7747.99
+Starting two_dqn_multi_burst_01 (attempt 1)
+Completed two_dqn_multi_burst_01: 84.02% on time, reward -485.47
+Starting two_dqn_multi_burst_02 (attempt 1)
+Completed two_dqn_multi_burst_02: 69.76% on time, reward -1778.36
+Starting two_dqn_ramp_with_spikes_01 (attempt 1)
+Completed two_dqn_ramp_with_spikes_01: 100.00% on time, reward 5343.54
+Starting two_dqn_ramp_with_spikes_02 (attempt 1)
+Completed two_dqn_ramp_with_spikes_02: 62.94% on time, reward -3993.44
+METHOD COMPLETE: {"controller": "two_dqn", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 70.56128502327279, "total_reward": -12943.499163323082, "worker_seconds": 25650.999163323082, "ready_worker_seconds": 24409.99718569033, "unfinished_frames": 0, "dropped_frames": 31598, "failed_requests": 0, "late_frames": 658, "scaling_changes": 378}
+Starting ppo_flash_crowds_01 (attempt 1)
+Completed ppo_flash_crowds_01: 98.94% on time, reward 4353.53
+Starting ppo_flash_crowds_02 (attempt 1)
+Completed ppo_flash_crowds_02: 17.99% on time, reward -30844.39
+Starting ppo_mass_dropoff_01 (attempt 1)
+Completed ppo_mass_dropoff_01: 93.63% on time, reward 5609.00
+Starting ppo_mass_dropoff_02 (attempt 1)
+Completed ppo_mass_dropoff_02: 37.12% on time, reward -17341.54
+Starting ppo_mixed_churn_01 (attempt 1)
+Completed ppo_mixed_churn_01: 86.64% on time, reward 2866.06
+Starting ppo_mixed_churn_02 (attempt 1)
+Completed ppo_mixed_churn_02: 24.43% on time, reward -21647.68
+Starting ppo_multi_burst_01 (attempt 1)
+Completed ppo_multi_burst_01: 87.19% on time, reward 30.51
+Starting ppo_multi_burst_02 (attempt 1)
+Completed ppo_multi_burst_02: 57.76% on time, reward -5106.48
+Starting ppo_ramp_with_spikes_01 (attempt 1)
+Completed ppo_ramp_with_spikes_01: 100.00% on time, reward 5891.07
+Starting ppo_ramp_with_spikes_02 (attempt 1)
+Completed ppo_ramp_with_spikes_02: 67.37% on time, reward -2334.60
+METHOD COMPLETE: {"controller": "ppo", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 56.06370356849503, "total_reward": -58524.512002300005, "worker_seconds": 23571.762002300005, "ready_worker_seconds": 21901.54624162847, "unfinished_frames": 0, "dropped_frames": 47340, "failed_requests": 0, "late_frames": 801, "scaling_changes": 399}
+Starting dqn_dueling_flash_crowds_01 (attempt 1)
+Completed dqn_dueling_flash_crowds_01: 100.00% on time, reward 4359.03
+Starting dqn_dueling_flash_crowds_02 (attempt 1)
+Completed dqn_dueling_flash_crowds_02: 31.80% on time, reward -22469.02
+Starting dqn_dueling_mass_dropoff_01 (attempt 1)
+Completed dqn_dueling_mass_dropoff_01: 96.96% on time, reward 6124.02
+Starting dqn_dueling_mass_dropoff_02 (attempt 1)
+Completed dqn_dueling_mass_dropoff_02: 51.73% on time, reward -10039.83
+Starting dqn_dueling_mixed_churn_01 (attempt 1)
+Completed dqn_dueling_mixed_churn_01: 63.82% on time, reward -3164.01
+Starting dqn_dueling_mixed_churn_02 (attempt 1)
+Completed dqn_dueling_mixed_churn_02: 46.49% on time, reward -11472.04
+Starting dqn_dueling_multi_burst_01 (attempt 1)
+Completed dqn_dueling_multi_burst_01: 70.65% on time, reward -1591.51
+Starting dqn_dueling_multi_burst_02 (attempt 1)
+Completed dqn_dueling_multi_burst_02: 79.23% on time, reward 1083.08
+Starting dqn_dueling_ramp_with_spikes_01 (attempt 1)
+Completed dqn_dueling_ramp_with_spikes_01: 99.96% on time, reward 5373.13
+Starting dqn_dueling_ramp_with_spikes_02 (attempt 1)
+Completed dqn_dueling_ramp_with_spikes_02: 86.78% on time, reward 4710.99
+METHOD COMPLETE: {"controller": "dqn_dueling", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 65.89668704937483, "total_reward": -27086.16214634059, "worker_seconds": 24423.16214634059, "ready_worker_seconds": 22475.144514509942, "unfinished_frames": 0, "dropped_frames": 36755, "failed_requests": 0, "late_frames": 612, "scaling_changes": 528}
+Starting dqn_nstep_flash_crowds_01 (attempt 1)
+Completed dqn_nstep_flash_crowds_01: 98.18% on time, reward 3935.70
+Starting dqn_nstep_flash_crowds_02 (attempt 1)
+Completed dqn_nstep_flash_crowds_02: 34.67% on time, reward -20849.22
+Starting dqn_nstep_mass_dropoff_01 (attempt 1)
+Completed dqn_nstep_mass_dropoff_01: 97.00% on time, reward 6109.09
+Starting dqn_nstep_mass_dropoff_02 (attempt 1)
+Completed dqn_nstep_mass_dropoff_02: 61.56% on time, reward -5166.88
+Starting dqn_nstep_mixed_churn_01 (attempt 1)
+Completed dqn_nstep_mixed_churn_01: 89.40% on time, reward 3372.26
+Starting dqn_nstep_mixed_churn_02 (attempt 1)
+Completed dqn_nstep_mixed_churn_02: 48.96% on time, reward -10381.45
+Starting dqn_nstep_multi_burst_01 (attempt 1)
+Completed dqn_nstep_multi_burst_01: 85.20% on time, reward -172.74
+Starting dqn_nstep_multi_burst_02 (attempt 1)
+Completed dqn_nstep_multi_burst_02: 80.16% on time, reward 1362.10
+Starting dqn_nstep_ramp_with_spikes_01 (attempt 1)
+Completed dqn_nstep_ramp_with_spikes_01: 100.00% on time, reward 5384.58
+Starting dqn_nstep_ramp_with_spikes_02 (attempt 1)
+Completed dqn_nstep_ramp_with_spikes_02: 80.61% on time, reward 2470.04
+METHOD COMPLETE: {"controller": "dqn_nstep", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 70.00182531714886, "total_reward": -13936.510596344247, "worker_seconds": 24795.510596344247, "ready_worker_seconds": 23301.54390371777, "unfinished_frames": 0, "dropped_frames": 32277, "failed_requests": 0, "late_frames": 592, "scaling_changes": 416}
+Starting dqn_dueling_nstep_flash_crowds_01 (attempt 1)
+Completed dqn_dueling_nstep_flash_crowds_01: 100.00% on time, reward 4269.83
+Starting dqn_dueling_nstep_flash_crowds_02 (attempt 1)
+Completed dqn_dueling_nstep_flash_crowds_02: 31.46% on time, reward -22758.18
+Starting dqn_dueling_nstep_mass_dropoff_01 (attempt 1)
+Completed dqn_dueling_nstep_mass_dropoff_01: 96.88% on time, reward 6075.99
+Starting dqn_dueling_nstep_mass_dropoff_02 (attempt 1)
+Completed dqn_dueling_nstep_mass_dropoff_02: 59.68% on time, reward -6105.93
+Starting dqn_dueling_nstep_mixed_churn_01 (attempt 1)
+Completed dqn_dueling_nstep_mixed_churn_01: 91.06% on time, reward 3761.86
+Starting dqn_dueling_nstep_mixed_churn_02 (attempt 1)
+Completed dqn_dueling_nstep_mixed_churn_02: 43.90% on time, reward -12738.45
+Starting dqn_dueling_nstep_multi_burst_01 (attempt 1)
+Completed dqn_dueling_nstep_multi_burst_01: 87.36% on time, reward 30.33
+Starting dqn_dueling_nstep_multi_burst_02 (attempt 1)
+Completed dqn_dueling_nstep_multi_burst_02: 78.69% on time, reward 921.02
+Starting dqn_dueling_nstep_ramp_with_spikes_01 (attempt 1)
+Completed dqn_dueling_nstep_ramp_with_spikes_01: 100.00% on time, reward 5364.56
+Starting dqn_dueling_nstep_ramp_with_spikes_02 (attempt 1)
+Completed dqn_dueling_nstep_ramp_with_spikes_02: 79.59% on time, reward 2070.06
+METHOD COMPLETE: {"controller": "dqn_dueling_nstep", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 68.50689057223693, "total_reward": -19108.906123005785, "worker_seconds": 25053.906123005785, "ready_worker_seconds": 23588.75441732956, "unfinished_frames": 0, "dropped_frames": 33855, "failed_requests": 0, "late_frames": 652, "scaling_changes": 416}
+Starting dqn_dueling_cooldown_flash_crowds_01 (attempt 1)
+Completed dqn_dueling_cooldown_flash_crowds_01: 100.00% on time, reward 4269.80
+Starting dqn_dueling_cooldown_flash_crowds_02 (attempt 1)
+Completed dqn_dueling_cooldown_flash_crowds_02: 33.48% on time, reward -21570.17
+Starting dqn_dueling_cooldown_mass_dropoff_01 (attempt 1)
+Completed dqn_dueling_cooldown_mass_dropoff_01: 94.64% on time, reward 5435.48
+Starting dqn_dueling_cooldown_mass_dropoff_02 (attempt 1)
+Completed dqn_dueling_cooldown_mass_dropoff_02: 63.56% on time, reward -4152.87
+Starting dqn_dueling_cooldown_mixed_churn_01 (attempt 1)
+Completed dqn_dueling_cooldown_mixed_churn_01: 91.32% on time, reward 3853.27
+Starting dqn_dueling_cooldown_mixed_churn_02 (attempt 1)
+Completed dqn_dueling_cooldown_mixed_churn_02: 49.38% on time, reward -10235.03
+Starting dqn_dueling_cooldown_multi_burst_01 (attempt 1)
+Completed dqn_dueling_cooldown_multi_burst_01: 89.55% on time, reward 245.81
+Starting dqn_dueling_cooldown_multi_burst_02 (attempt 1)
+Completed dqn_dueling_cooldown_multi_burst_02: 75.97% on time, reward 145.52
+Starting dqn_dueling_cooldown_ramp_with_spikes_01 (attempt 1)
+Completed dqn_dueling_cooldown_ramp_with_spikes_01: 100.00% on time, reward 5364.52
+Starting dqn_dueling_cooldown_ramp_with_spikes_02 (attempt 1)
+Completed dqn_dueling_cooldown_ramp_with_spikes_02: 79.11% on time, reward 1905.99
+METHOD COMPLETE: {"controller": "dqn_dueling_cooldown", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 69.80104043077485, "total_reward": -14737.67451123381, "worker_seconds": 24909.67451123381, "ready_worker_seconds": 23161.566825789865, "unfinished_frames": 0, "dropped_frames": 32495, "failed_requests": 0, "late_frames": 594, "scaling_changes": 524}
+Starting quadratic_dqn_flash_crowds_01 (attempt 1)
+Completed quadratic_dqn_flash_crowds_01: 100.00% on time, reward 4578.99
+Starting quadratic_dqn_flash_crowds_02 (attempt 1)
+Completed quadratic_dqn_flash_crowds_02: 24.62% on time, reward -26976.90
+Starting quadratic_dqn_mass_dropoff_01 (attempt 1)
+Completed quadratic_dqn_mass_dropoff_01: 77.55% on time, reward 751.33
+Starting quadratic_dqn_mass_dropoff_02 (attempt 1)
+Completed quadratic_dqn_mass_dropoff_02: 31.80% on time, reward -20104.71
+Starting quadratic_dqn_mixed_churn_01 (attempt 1)
+Completed quadratic_dqn_mixed_churn_01: 71.24% on time, reward -1119.44
+Starting quadratic_dqn_mixed_churn_02 (attempt 1)
+Completed quadratic_dqn_mixed_churn_02: 38.79% on time, reward -15202.69
+Starting quadratic_dqn_multi_burst_01 (attempt 1)
+Completed quadratic_dqn_multi_burst_01: 67.95% on time, reward -1837.57
+Starting quadratic_dqn_multi_burst_02 (attempt 1)
+Completed quadratic_dqn_multi_burst_02: 52.55% on time, reward -6832.97
+Starting quadratic_dqn_ramp_with_spikes_01 (attempt 1)
+Completed quadratic_dqn_ramp_with_spikes_01: 100.00% on time, reward 5804.79
+Starting quadratic_dqn_ramp_with_spikes_02 (attempt 1)
+Completed quadratic_dqn_ramp_with_spikes_02: 64.06% on time, reward -3546.71
+METHOD COMPLETE: {"controller": "quadratic_dqn", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 54.38897508442092, "total_reward": -64485.89307861077, "worker_seconds": 23961.143078610767, "ready_worker_seconds": 21641.543700406794, "unfinished_frames": 0, "dropped_frames": 49124, "failed_requests": 0, "late_frames": 852, "scaling_changes": 667}
+Starting ddpg_flash_crowds_01 (attempt 1)
+Completed ddpg_flash_crowds_01: 88.85% on time, reward 2493.03
+Starting ddpg_flash_crowds_02 (attempt 1)
+Completed ddpg_flash_crowds_02: 11.76% on time, reward -34266.11
+Starting ddpg_mass_dropoff_01 (attempt 1)
+Completed ddpg_mass_dropoff_01: 54.53% on time, reward -5835.43
+Starting ddpg_mass_dropoff_02 (attempt 1)
+Completed ddpg_mass_dropoff_02: 27.86% on time, reward -21821.17
+Starting ddpg_mixed_churn_01 (attempt 1)
+Completed ddpg_mixed_churn_01: 45.09% on time, reward -7961.43
+Starting ddpg_mixed_churn_02 (attempt 1)
+Completed ddpg_mixed_churn_02: 19.91% on time, reward -23516.22
+Starting ddpg_multi_burst_01 (attempt 1)
+Completed ddpg_multi_burst_01: 59.75% on time, reward -2608.51
+Starting ddpg_multi_burst_02 (attempt 1)
+Completed ddpg_multi_burst_02: 35.94% on time, reward -11617.59
+Starting ddpg_ramp_with_spikes_01 (attempt 1)
+Completed ddpg_ramp_with_spikes_01: 86.78% on time, reward 2764.56
+Starting ddpg_ramp_with_spikes_02 (attempt 1)
+Completed ddpg_ramp_with_spikes_02: 70.48% on time, reward -1003.46
+METHOD COMPLETE: {"controller": "ddpg", "completed_workloads": 10, "complete": true, "initial_workers": 1, "on_time_percentage": 42.14474764990417, "total_reward": -103372.32426739251, "worker_seconds": 22504.824267392512, "ready_worker_seconds": 18318.3520665681, "unfinished_frames": 0, "dropped_frames": 62528, "failed_requests": 0, "late_frames": 864, "scaling_changes": 1046}
+Starting ray_auto_flash_crowds_01 (attempt 1)
+Completed ray_auto_flash_crowds_01: 100.00% on time, reward 4577.00
+Starting ray_auto_flash_crowds_02 (attempt 1)
+Completed ray_auto_flash_crowds_02: 29.04% on time, reward -24699.74
+Starting ray_auto_mass_dropoff_01 (attempt 1)
+Completed ray_auto_mass_dropoff_01: 92.06% on time, reward 4611.76
+Starting ray_auto_mass_dropoff_02 (attempt 1)
+Completed ray_auto_mass_dropoff_02: 46.29% on time, reward -13036.52
+Starting ray_auto_mixed_churn_01 (attempt 1)
+Completed ray_auto_mixed_churn_01: 95.15% on time, reward 4733.00
+Starting ray_auto_mixed_churn_02 (attempt 1)
+Completed ray_auto_mixed_churn_02: 33.92% on time, reward -17712.18
+Starting ray_auto_multi_burst_01 (attempt 1)
+Completed ray_auto_multi_burst_01: 94.13% on time, reward 435.94
+Starting ray_auto_multi_burst_02 (attempt 1)
+Completed ray_auto_multi_burst_02: 68.46% on time, reward -2373.71
+Starting ray_auto_ramp_with_spikes_01 (attempt 1)
+Completed ray_auto_ramp_with_spikes_01: 97.53% on time, reward 5017.01
+Starting ray_auto_ramp_with_spikes_02 (attempt 1)
+Completed ray_auto_ramp_with_spikes_02: 66.87% on time, reward -2745.26
+METHOD COMPLETE: {"controller": "ray_auto", "completed_workloads": 10, "complete": true, "initial_workers": 7, "on_time_percentage": 62.26886921602628, "total_reward": -41192.68648795877, "worker_seconds": 26690.936487958767, "ready_worker_seconds": 25800.01345963031, "unfinished_frames": 0, "dropped_frames": 39940, "failed_requests": 694, "late_frames": 708, "scaling_changes": 183}

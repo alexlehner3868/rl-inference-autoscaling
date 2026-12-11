@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 19260
+
+Validation Summary
+On-time: 28.51 %
+On-time frames: 5491 / 19260
+Completed late: 172
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.0
+Total reward: -24147.0
+Average ready workers: 7.0
+Dropped (full/deadline): 9136 / 4461
+Scaling changes: 0
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/fixed_flash_crowds_02

@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 19260
+
+Validation Summary
+On-time: 31.8 %
+On-time frames: 6124 / 19260
+Completed late: 178
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.69
+Total reward: -22469.02
+Average ready workers: 6.85
+Dropped (full/deadline): 8877 / 4081
+Scaling changes: 60
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/dqn_dueling_flash_crowds_02

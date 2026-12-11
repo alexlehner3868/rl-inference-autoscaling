@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 27.0,
+  "available_memory_bytes": 4519051264,
+  "busiest_processes": [
+    {
+      "pid": 91232,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 49.3
+    },
+    {
+      "pid": 38563,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 14.4
+    },
+    {
+      "pid": 88386,
+      "name": "com.apple.MapKit.SnapshotService",
+      "cpu_percent": 14.1
+    },
+    {
+      "pid": 38596,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 8.4
+    },
+    {
+      "pid": 24262,
+      "name": "Python",
+      "cpu_percent": 5.7
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 37.4,
+  "available_memory_bytes": 5585977344,
+  "busiest_processes": [
+    {
+      "pid": 56426,
+      "name": "mobileassetd",
+      "cpu_percent": 13.9
+    },
+    {
+      "pid": 70586,
+      "name": "suggestd",
+      "cpu_percent": 13.9
+    },
+    {
+      "pid": 70595,
+      "name": "pairedsyncd",
+      "cpu_percent": 13.6
+    },
+    {
+      "pid": 24264,
+      "name": "Python",
+      "cpu_percent": 8.9
+    },
+    {
+      "pid": 70358,
+      "name": "maild",
+      "cpu_percent": 7.0
+    }
+  ]
+}

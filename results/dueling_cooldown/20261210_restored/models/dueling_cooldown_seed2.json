@@ -1,0 +1,20 @@
+{
+  "algorithm": "DQN",
+  "variant": "dueling_cooldown",
+  "seed": 2,
+  "timesteps": 30000,
+  "n_steps": 1,
+  "action_mode": "target_1_to_10",
+  "normalized_observation": true,
+  "max_workers": 10,
+  "observation_size": 5,
+  "scaling_cooldown_seconds": 3,
+  "training_cooldown_seconds": 0,
+  "reward_cutoff_policy": "unfinished_are_failed_at_cutoff_v1",
+  "service_noise_std_ms": 10.4635,
+  "startup_noise_std_seconds": 0.7,
+  "on_time_reward": 1,
+  "failed_frame_penalty": 2,
+  "worker_cost": 1,
+  "scaling_penalty": 0.25
+}

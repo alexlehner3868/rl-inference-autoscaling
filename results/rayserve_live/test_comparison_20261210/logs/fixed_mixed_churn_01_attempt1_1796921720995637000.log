@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 8560
+
+Validation Summary
+On-time: 99.16 %
+On-time frames: 8488 / 8560
+Completed late: 1
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.0
+Total reward: 6244.0
+Average ready workers: 7.0
+Dropped (full/deadline): 0 / 71
+Scaling changes: 0
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/test_comparison_20261210/fixed_mixed_churn_01
