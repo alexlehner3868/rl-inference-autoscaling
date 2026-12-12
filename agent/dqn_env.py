@@ -40,6 +40,7 @@ class InferenceScalingEnv(gym.Env):
         service_time_std_seconds: float | None = None,
         startup_time_std_seconds: float | None = None,
         scaling_cooldown_seconds: float = 0.0,
+        min_workers: int = 1,
     ):
         super().__init__()
 
@@ -50,6 +51,9 @@ class InferenceScalingEnv(gym.Env):
         self.calibration = calibration
         self.initial_workers = initial_workers
         self.max_workers = max_workers
+        self.min_workers = min_workers
+        if min_workers < 0 or initial_workers < min_workers or (max_workers is not None and initial_workers > max_workers):
+            raise ValueError("Invalid worker range")
         self.deadline_seconds = deadline_seconds
         self.queue_capacity_frames = queue_capacity_frames
 
@@ -72,10 +76,10 @@ class InferenceScalingEnv(gym.Env):
         if target_actions and max_workers is None:
             raise ValueError("Target actions require a maximum worker count")
 
-        self.action_space = spaces.Discrete(max_workers if target_actions else 3)
+        self.action_space = spaces.Discrete(max_workers - min_workers + 1 if target_actions else 3)
         if target_actions:
             # Target-action models choose a total worker count, not just add/remove/hold.
-            self.ACTIONS = {i: ("target", i + 1) for i in range(max_workers)}
+            self.ACTIONS = {i: ("target", i + min_workers) for i in range(max_workers - min_workers + 1)}
 
         self.observation_space = spaces.Box(
             low=np.zeros(5, dtype=np.float32),
@@ -124,7 +128,7 @@ class InferenceScalingEnv(gym.Env):
             deadline_seconds=self.deadline_seconds,
             decision_seconds=self.workload["decision_seconds"],
             initial_workers=self.initial_workers,
-            min_serving_workers=1,
+            min_serving_workers=self.min_workers,
             max_workers=self.max_workers,
             queue_capacity_frames=self.queue_capacity_frames,
         )

@@ -19,7 +19,7 @@ from agent.train_dqn import ROOT, create_dqn, load_calibration, load_workloads
 SEEDS = (0, 1, 2)
 TRAINING_STEPS = 30_000
 COOLDOWN_SECONDS = 3
-REFERENCE = ROOT / 'results/quadratic_dqn/20261207'
+REFERENCE = ROOT / 'archive/old_workloads_20261211/results/quadratic_dqn/20261207'
 
 
 def write_json(path, value):

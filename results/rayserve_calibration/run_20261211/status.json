@@ -1,0 +1,4 @@
+{
+  "stage": "failed_before_measurement",
+  "reason": "Initial background Ray process did not remain alive; replaced by attached instance. No timing data collected."
+}

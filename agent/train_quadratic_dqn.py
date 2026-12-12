@@ -17,7 +17,7 @@ from agent.evaluate_dqn import evaluate_workload
 from agent.scaling_memory_env import ScalingMemoryEnv
 from agent.train_dqn import ROOT, create_dqn, load_calibration, load_workloads
 
-RETAINED_RESULTS = ROOT / 'results/quadratic_dqn/20261207'
+RETAINED_RESULTS = ROOT / 'archive/old_workloads_20261211/results/quadratic_dqn/20261207'
 
 CHECKPOINTS = (0, 10_000, 30_000) # Save checkpoints 
 

@@ -1,0 +1,17 @@
+{
+  "variant": "nstep_recalibrated",
+  "n_steps": 3,
+  "timesteps": 61440,
+  "seed": 1,
+  "max_workers": 10,
+  "action_mode": "target_1_to_10",
+  "normalized_observation": true,
+  "on_time_reward": 1,
+  "failed_frame_penalty": 2,
+  "worker_cost": 1,
+  "scaling_penalty": 0.25,
+  "service_noise_std_ms": 2.1660678439104237,
+  "startup_noise_std_seconds": 1.1107194102667326,
+  "calibration_file": "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/recalibrated_nstep/run_20261211/simulator_parameters.json",
+  "simulator_class": "agent.recalibrate_nstep.MeasuredScalingEnv"
+}

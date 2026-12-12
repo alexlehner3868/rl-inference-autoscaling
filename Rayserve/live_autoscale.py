@@ -204,6 +204,7 @@ def save_results(folder, summary, records, history, scaling):
 # Run the live workload with the selected controller.
 def run_experiment(args, workload, images, model=None):
     args.model_observation = getattr(args, 'model_observation', None)
+    args.min_workers = getattr(args, 'min_workers', 1)
     args.scaling_cooldown_seconds = getattr(args, 'scaling_cooldown_seconds', 0.0)
     normalize_observation = None
     if args.controller in ('dqn', 'ppo', 'ddpg') and args.normalize_observation:
@@ -462,7 +463,7 @@ def run_experiment(args, workload, images, model=None):
                         action = 'set_target'
                     elif args.target_actions:
                         # Convert the selected action index into the desired total worker count.
-                        desired_target = int(selected) + 1
+                        desired_target = int(selected) + args.min_workers
                         action = 'set_target'
                     else:
                         action = ['remove', 'hold', 'add'][int(selected)]
@@ -572,7 +573,7 @@ def run_experiment(args, workload, images, model=None):
         'queue_capacity_frames': args.queue_size,
         'max_workers': args.max_workers, 'initial_replicas': initial_workers,
         'action_mode': ('continuous_target_1_to_max' if args.controller == 'ddpg' else
-                        ('target_1_to_10' if args.target_actions else 'delta_3')
+                        (('target_0_to_max' if args.min_workers == 0 else 'target_1_to_10') if args.target_actions else 'delta_3')
                         if args.controller in ('dqn', 'ppo') else None),
         'normalized_observation': args.normalize_observation if args.controller in ('dqn', 'ppo', 'ddpg') else None,
         'demand_history_steps': args.demand_history_steps if args.controller == 'ppo' else None,
@@ -597,6 +598,7 @@ def main():
     parser.add_argument('--initial-workers', type=int, default=None,
                         help='Initially ready workers for an adaptive controller (default: 1)')
     parser.add_argument('--max-workers', type=int, default=max_workers)
+    parser.add_argument('--min-workers', type=int, default=1)
     parser.add_argument('--add-threshold', type=int, default=add_threshold)
     parser.add_argument('--remove-threshold', type=int, default=remove_threshold)
     parser.add_argument('--patience', type=int, default=scale_down_patience)
@@ -627,10 +629,10 @@ def main():
         args.target_actions |= args.ppo_target_actions
         args.normalize_observation |= args.normalize_ppo_observation
 
-    if args.max_workers < 1 or not 1 <= args.workers <= args.max_workers:
+    if args.max_workers < 1 or not 0 <= args.min_workers <= args.workers <= args.max_workers:
         parser.error('Invalid worker limits')
     if args.initial_workers is not None:
-        if not 1 <= args.initial_workers <= args.max_workers:
+        if not args.min_workers <= args.initial_workers <= args.max_workers:
             parser.error('Initial workers must be between 1 and --max-workers')
         if args.controller == 'fixed' and args.initial_workers != args.workers:
             parser.error('Fixed initial workers must equal --workers')
@@ -675,12 +677,15 @@ def main():
                 if metadata.get('max_workers') != args.max_workers:
                     parser.error(f'DDPG checkpoint requires --max-workers {metadata.get("max_workers")}')
             else:
-                if action_mode not in (None, 'delta_3', 'target_1_to_10'):
+                if action_mode not in (None, 'delta_3', 'target_1_to_10', 'target_0_to_max'):
                     parser.error(f'Unknown model action mode: {action_mode}')
                 if action_mode == 'delta_3' and args.target_actions:
                     parser.error('Model metadata says this is a three-action checkpoint')
-                if action_mode == 'target_1_to_10':
+                if action_mode in ('target_1_to_10', 'target_0_to_max'):
                     args.target_actions = True
+                    expected_min = 0 if action_mode == 'target_0_to_max' else 1
+                    if args.min_workers != expected_min or metadata.get('max_workers', 10) != args.max_workers:
+                        parser.error('Worker range must match the target-action checkpoint metadata')
             normalized = metadata.get('normalized_observation')
             if normalized is False and args.normalize_observation:
                 parser.error('Model metadata says this checkpoint uses raw observations')
@@ -695,7 +700,7 @@ def main():
             args.model_training_service_noise_std_ms = metadata.get('service_noise_std_ms')
             args.model_training_startup_noise_std_seconds = metadata.get('startup_noise_std_seconds')
     if args.target_actions:
-        if args.max_workers != 10:
+        if args.min_workers != 0 and args.max_workers != 10:
             parser.error('Target actions require --max-workers 10')
         args.normalize_observation = True
     if args.demand_history_steps and not args.target_actions:
@@ -724,7 +729,7 @@ def main():
             if model.observation_space.shape != (5,):
                 parser.error('DDPG model must have five observation inputs')
         else:
-            expected_actions = 10 if args.target_actions else 3
+            expected_actions = args.max_workers - args.min_workers + 1 if args.target_actions else 3
             if model.action_space.n != expected_actions:
                 parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
         if args.controller in ('dqn', 'ppo'):
@@ -735,9 +740,9 @@ def main():
     try:
         summary, records, history, scaling = run_experiment(args, workload, images, model)
     finally:
-        # External controllers return to one worker; Ray's autoscaler controls itself.
+        # External controllers return to their configured minimum.
         if args.controller != 'ray_auto':
-            set_workers(1, args.dashboard)
+            set_workers(args.min_workers, args.dashboard)
 
     folder = args.output or (root / 'results/rayserve_live' / datetime.now().strftime('%Y%m%d_%H%M%S_%f') / (args.controller + '_' + args.workload.stem))
     save_results(folder, summary, records, history, scaling)

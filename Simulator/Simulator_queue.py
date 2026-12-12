@@ -45,7 +45,7 @@ class Simulator:
         self.startup_random = random.Random(f"{seed}:startup" if seed is not None else None)
 
 
-        if not (1 <= self.config.min_serving_workers <= self.config.initial_workers):
+        if not (0 <= self.config.min_serving_workers <= self.config.initial_workers):
             raise ValueError("Invalid worker limits")
 
         if self.config.max_workers is not None and self.config.initial_workers > self.config.max_workers:
@@ -113,6 +113,10 @@ class Simulator:
             return self.startup_ticks
         seconds = self.startup_random.gauss(self.config.startup_seconds, self.config.startup_time_std_seconds)
         return max(1, round(seconds / self.config.tick_seconds))
+
+    def _service_ticks_for_dispatch(self, frame):
+        """Default timing is sampled on arrival; experimental models may override."""
+        return frame[2]
     
     # Defines what happens with each action: hold, add, or remove workers. Returns True if the action was applied, False otherwise.
     def _scale(self, action):
@@ -155,7 +159,7 @@ class Simulator:
         raise ValueError("Action must be 'add', 'hold', or 'remove'")
 
     def _scale_to_target(self, target):
-        if self.max_workers is None or not 1 <= target <= self.max_workers:
+        if self.max_workers is None or not self.min_serving_workers <= target <= self.max_workers:
             raise ValueError("Invalid target worker count")
 
         # Retiring workers are already scheduled to leave.
@@ -236,7 +240,7 @@ class Simulator:
         for worker in self.workers:
             if (self.queue and worker["ready_at"] <= now and worker["finish_at"] is None and not worker["retiring"]):
                 worker["frame"] = self.queue.popleft()
-                worker["finish_at"] = now + worker["frame"][2]
+                worker["finish_at"] = now + self._service_ticks_for_dispatch(worker["frame"])
 
         # Record capacity changes 
         capacity = self._serving_workers() / (self.service_ticks * self.config.tick_seconds)

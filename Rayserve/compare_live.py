@@ -1,8 +1,7 @@
-"""Compare one complete batch of Ray Serve validation runs."""
-
 import argparse
 import csv
 import json
+import math
 from collections import Counter
 from pathlib import Path
 
@@ -10,7 +9,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 DEFAULT_CONTROLLERS = ('fixed', 'queue', 'predictive')
 COLUMNS = (
-    'controller', 'workload', 'duration_seconds', 'frame_deadline_seconds',
+    'controller', 'workload', 'duration_seconds', 'initial_replicas', 'max_workers', 'frame_deadline_seconds',
     'request_timeout_seconds', 'arrived', 'on_time', 'late', 'dropped_full',
     'dropped_deadline', 'failed', 'unfinished_frames', 'not_on_time_frames',
     'on_time_percentage', 'http_concurrency_limit',
@@ -25,15 +24,19 @@ MATCHING_SETTINGS = (
 )
 
 
-def compare_batch(batch_dir, controllers=DEFAULT_CONTROLLERS):
+def compare_batch(batch_dir, controllers=DEFAULT_CONTROLLERS, split='validation'):
     if not batch_dir.is_dir():
         raise ValueError(f'Batch directory does not exist: {batch_dir}')
     if len(controllers) != len(set(controllers)):
         raise ValueError('List each controller only once')
 
-    validation_workloads = {path.stem for path in (root / 'workloads/validation').glob('*.json')}
-    if len(validation_workloads) != 20:
-        raise ValueError(f'Expected 20 validation workloads; found {len(validation_workloads)}')
+    if split not in ('validation', 'test'):
+        raise ValueError('Split must be validation or test')
+    # Match the requested split exactly; test evaluation must not load validation cases.
+    workloads = {path.stem for path in (root / 'workloads' / split).glob('*.json')}
+    expected_count = 20 if split == 'validation' else 10
+    if len(workloads) != expected_count:
+        raise ValueError(f'Expected {expected_count} {split} workloads; found {len(workloads)}')
 
     summary_paths = sorted(batch_dir.glob('*/summary.json'))
     if not summary_paths:
@@ -53,9 +56,14 @@ def compare_batch(batch_dir, controllers=DEFAULT_CONTROLLERS):
         ))
         if row['arrived'] != accounted:
             raise ValueError(f'{path} has inconsistent frame counts')
+        # All controllers use the same evaluation reward, including unfinished frames.
+        expected_reward = (row['on_time'] - 2 * (row['arrived'] - row['on_time'])
+                           - row['worker_seconds'] - .25 * row['scaling_changes'])
+        if not math.isclose(row['total_reward'], expected_reward, rel_tol=0, abs_tol=1e-6):
+            raise ValueError(f'{path} does not use the shared evaluation reward')
         rows.append(row)
 
-    expected = {(controller, workload) for controller in controllers for workload in validation_workloads}
+    expected = {(controller, workload) for controller in controllers for workload in workloads}
     observed = Counter((row['controller'], row['workload']) for row in rows)
     missing = sorted(expected - observed.keys())
     unexpected = sorted(observed.keys() - expected)
@@ -66,7 +74,7 @@ def compare_batch(batch_dir, controllers=DEFAULT_CONTROLLERS):
             f'missing={missing}, unexpected={unexpected}, duplicates={duplicates}'
         )
 
-    for workload in validation_workloads:
+    for workload in workloads:
         settings = {tuple(row[field] for field in MATCHING_SETTINGS) for row in rows if row['workload'] == workload}
         if len(settings) != 1:
             raise ValueError(f'Run settings differ across controllers for {workload}')
@@ -86,9 +94,10 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('batch_dir', type=Path, help='Directory containing all run folders')
     parser.add_argument('--controllers', nargs='+', default=DEFAULT_CONTROLLERS)
+    parser.add_argument('--split', choices=('validation', 'test'), default='validation')
     args = parser.parse_args()
     try:
-        output_file = compare_batch(args.batch_dir, args.controllers)
+        output_file = compare_batch(args.batch_dir, args.controllers, args.split)
     except ValueError as error:
         parser.error(str(error))
     print('Results saved in:', output_file)

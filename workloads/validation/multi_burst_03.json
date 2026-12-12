@@ -1,19 +1,22 @@
 {
-  "generator_version": 2,
+  "generator_version": 3,
   "pattern": "multi_burst",
   "seed": 2002,
-  "load_level": "standard",
-  "camera_fps": 10.0,
+  "load_level": "regular",
+  "camera_fps": 8.133333333333333,
   "duration_seconds": 300,
   "decision_seconds": 1.0,
   "generation_settings": {
     "min_cameras": 0,
-    "max_cameras": 5
+    "max_cameras": 6,
+    "demand_units": 6,
+    "capacity_reference_workers": 6,
+    "peak_demand_fps": 48.8
   },
-  "peak_demand_fps": 50.0,
+  "peak_demand_fps": 48.8,
   "demand_changes": 46,
   "camera_session_changes": 46,
-  "total_camera_sessions": 94,
+  "total_camera_sessions": 117,
   "intervals": [
     {
       "start_seconds": 0.0,
@@ -28,7 +31,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ]
     },
     {
@@ -40,11 +44,12 @@
       "start_seconds": 19.0,
       "end_seconds": 24.0,
       "camera_ids": [
-        5,
         6,
         7,
         8,
-        9
+        9,
+        10,
+        11
       ]
     },
     {
@@ -56,9 +61,10 @@
       "start_seconds": 39.0,
       "end_seconds": 40.0,
       "camera_ids": [
-        10,
-        11,
-        12
+        12,
+        13,
+        14,
+        15
       ]
     },
     {
@@ -70,9 +76,10 @@
       "start_seconds": 47.0,
       "end_seconds": 52.0,
       "camera_ids": [
-        13,
-        14,
-        15
+        16,
+        17,
+        18,
+        19
       ]
     },
     {
@@ -84,10 +91,11 @@
       "start_seconds": 55.0,
       "end_seconds": 61.0,
       "camera_ids": [
-        16,
-        17,
-        18,
-        19
+        20,
+        21,
+        22,
+        23,
+        24
       ]
     },
     {
@@ -99,10 +107,11 @@
       "start_seconds": 69.0,
       "end_seconds": 70.0,
       "camera_ids": [
-        20,
-        21,
-        22,
-        23
+        25,
+        26,
+        27,
+        28,
+        29
       ]
     },
     {
@@ -114,11 +123,12 @@
       "start_seconds": 73.0,
       "end_seconds": 76.0,
       "camera_ids": [
-        24,
-        25,
-        26,
-        27,
-        28
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
       ]
     },
     {
@@ -130,11 +140,12 @@
       "start_seconds": 85.0,
       "end_seconds": 91.0,
       "camera_ids": [
-        29,
-        30,
-        31,
-        32,
-        33
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
       ]
     },
     {
@@ -146,11 +157,12 @@
       "start_seconds": 102.0,
       "end_seconds": 109.0,
       "camera_ids": [
-        34,
-        35,
-        36,
-        37,
-        38
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
       ]
     },
     {
@@ -162,11 +174,12 @@
       "start_seconds": 112.0,
       "end_seconds": 120.0,
       "camera_ids": [
-        39,
-        40,
-        41,
-        42,
-        43
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
       ]
     },
     {
@@ -178,10 +191,11 @@
       "start_seconds": 123.0,
       "end_seconds": 128.0,
       "camera_ids": [
-        44,
-        45,
-        46,
-        47
+        54,
+        55,
+        56,
+        57,
+        58
       ]
     },
     {
@@ -193,11 +207,12 @@
       "start_seconds": 142.0,
       "end_seconds": 150.0,
       "camera_ids": [
-        48,
-        49,
-        50,
-        51,
-        52
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
       ]
     },
     {
@@ -209,10 +224,11 @@
       "start_seconds": 153.0,
       "end_seconds": 159.0,
       "camera_ids": [
-        53,
-        54,
-        55,
-        56
+        65,
+        66,
+        67,
+        68,
+        69
       ]
     },
     {
@@ -224,10 +240,11 @@
       "start_seconds": 168.0,
       "end_seconds": 174.0,
       "camera_ids": [
-        57,
-        58,
-        59,
-        60
+        70,
+        71,
+        72,
+        73,
+        74
       ]
     },
     {
@@ -239,9 +256,10 @@
       "start_seconds": 186.0,
       "end_seconds": 187.0,
       "camera_ids": [
-        61,
-        62,
-        63
+        75,
+        76,
+        77,
+        78
       ]
     },
     {
@@ -253,10 +271,11 @@
       "start_seconds": 194.0,
       "end_seconds": 201.0,
       "camera_ids": [
-        64,
-        65,
-        66,
-        67
+        79,
+        80,
+        81,
+        82,
+        83
       ]
     },
     {
@@ -268,9 +287,10 @@
       "start_seconds": 211.0,
       "end_seconds": 218.0,
       "camera_ids": [
-        68,
-        69,
-        70
+        84,
+        85,
+        86,
+        87
       ]
     },
     {
@@ -282,9 +302,10 @@
       "start_seconds": 229.0,
       "end_seconds": 232.0,
       "camera_ids": [
-        71,
-        72,
-        73
+        88,
+        89,
+        90,
+        91
       ]
     },
     {
@@ -296,11 +317,12 @@
       "start_seconds": 237.0,
       "end_seconds": 238.0,
       "camera_ids": [
-        74,
-        75,
-        76,
-        77,
-        78
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
       ]
     },
     {
@@ -312,9 +334,10 @@
       "start_seconds": 251.0,
       "end_seconds": 256.0,
       "camera_ids": [
-        79,
-        80,
-        81
+        98,
+        99,
+        100,
+        101
       ]
     },
     {
@@ -326,11 +349,12 @@
       "start_seconds": 261.0,
       "end_seconds": 265.0,
       "camera_ids": [
-        82,
-        83,
-        84,
-        85,
-        86
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
       ]
     },
     {
@@ -342,10 +366,11 @@
       "start_seconds": 276.0,
       "end_seconds": 282.0,
       "camera_ids": [
-        87,
-        88,
-        89,
-        90
+        108,
+        109,
+        110,
+        111,
+        112
       ]
     },
     {
@@ -357,9 +382,10 @@
       "start_seconds": 285.0,
       "end_seconds": 289.0,
       "camera_ids": [
-        91,
-        92,
-        93
+        113,
+        114,
+        115,
+        116
       ]
     },
     {

@@ -1,19 +1,22 @@
 {
-  "generator_version": 2,
+  "generator_version": 3,
   "pattern": "mixed_churn",
   "seed": 41002,
-  "load_level": "standard",
-  "camera_fps": 10.0,
+  "load_level": "regular",
+  "camera_fps": 8.133333333333333,
   "duration_seconds": 300,
   "decision_seconds": 1.0,
   "generation_settings": {
     "min_cameras": 0,
-    "max_cameras": 5
+    "max_cameras": 6,
+    "demand_units": 6,
+    "capacity_reference_workers": 6,
+    "peak_demand_fps": 48.8
   },
-  "peak_demand_fps": 50.0,
+  "peak_demand_fps": 48.8,
   "demand_changes": 25,
-  "camera_session_changes": 41,
-  "total_camera_sessions": 61,
+  "camera_session_changes": 25,
+  "total_camera_sessions": 46,
   "intervals": [
     {
       "start_seconds": 0.0,
@@ -28,7 +31,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ]
     },
     {
@@ -36,21 +40,23 @@
       "end_seconds": 11.0,
       "camera_ids": [
         0,
+        1,
         2,
         3,
-        5,
-        6
+        4,
+        5
       ]
     },
     {
       "start_seconds": 11.0,
       "end_seconds": 15.0,
       "camera_ids": [
+        0,
+        1,
         2,
-        5,
-        6,
-        7,
-        8
+        3,
+        4,
+        5
       ]
     },
     {
@@ -62,29 +68,32 @@
       "start_seconds": 17.0,
       "end_seconds": 27.0,
       "camera_ids": [
-        9,
-        10,
-        11
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
       "start_seconds": 27.0,
       "end_seconds": 31.0,
       "camera_ids": [
+        6,
+        7,
+        8,
         9,
-        10,
-        11,
-        12
+        10
       ]
     },
     {
       "start_seconds": 31.0,
       "end_seconds": 39.0,
       "camera_ids": [
+        6,
+        7,
+        8,
         9,
-        11,
-        13,
-        14
+        10
       ]
     },
     {
@@ -96,51 +105,56 @@
       "start_seconds": 51.0,
       "end_seconds": 53.0,
       "camera_ids": [
-        15,
-        16,
-        17
+        11,
+        12,
+        13,
+        14
       ]
     },
     {
       "start_seconds": 53.0,
       "end_seconds": 61.0,
       "camera_ids": [
-        16,
-        17,
-        18
+        11,
+        12,
+        13,
+        14
       ]
     },
     {
       "start_seconds": 61.0,
       "end_seconds": 63.0,
       "camera_ids": [
-        16,
-        17,
-        18,
-        19,
-        20
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
       ]
     },
     {
       "start_seconds": 63.0,
       "end_seconds": 65.0,
       "camera_ids": [
-        18,
-        19,
-        20,
-        21,
-        22
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
       ]
     },
     {
       "start_seconds": 65.0,
       "end_seconds": 72.0,
       "camera_ids": [
-        18,
-        20,
-        22,
-        23,
-        24
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
       ]
     },
     {
@@ -152,82 +166,90 @@
       "start_seconds": 89.0,
       "end_seconds": 92.0,
       "camera_ids": [
-        25,
-        26,
-        27
+        17,
+        18,
+        19,
+        20
       ]
     },
     {
       "start_seconds": 92.0,
       "end_seconds": 95.0,
       "camera_ids": [
-        25,
-        26,
-        28
+        17,
+        18,
+        19,
+        20
       ]
     },
     {
       "start_seconds": 95.0,
       "end_seconds": 96.0,
       "camera_ids": [
-        25,
-        26,
-        28,
-        29,
-        30
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
       ]
     },
     {
       "start_seconds": 96.0,
       "end_seconds": 98.0,
       "camera_ids": [
-        25,
-        26,
-        28,
-        30,
-        31
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
       ]
     },
     {
       "start_seconds": 98.0,
       "end_seconds": 99.0,
       "camera_ids": [
-        25,
-        28,
-        30,
-        31,
-        32
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
       ]
     },
     {
       "start_seconds": 99.0,
       "end_seconds": 113.0,
       "camera_ids": [
-        25,
-        28,
-        31,
-        33,
-        34
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
       ]
     },
     {
       "start_seconds": 113.0,
       "end_seconds": 114.0,
       "camera_ids": [
-        25,
-        28,
-        31,
-        34,
-        35
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
       ]
     },
     {
       "start_seconds": 114.0,
       "end_seconds": 123.0,
       "camera_ids": [
-        31,
-        34,
-        35
+        17,
+        18,
+        19,
+        20
       ]
     },
     {
@@ -239,38 +261,40 @@
       "start_seconds": 131.0,
       "end_seconds": 135.0,
       "camera_ids": [
-        36,
-        37,
-        38,
-        39,
-        40
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
       ]
     },
     {
       "start_seconds": 135.0,
       "end_seconds": 136.0,
       "camera_ids": [
-        36,
-        37,
-        40,
-        41,
-        42
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
       ]
     },
     {
       "start_seconds": 136.0,
       "end_seconds": 138.0,
       "camera_ids": [
-        40,
-        42
+        23,
+        24
       ]
     },
     {
       "start_seconds": 138.0,
       "end_seconds": 145.0,
       "camera_ids": [
-        40,
-        43
+        23,
+        24
       ]
     },
     {
@@ -282,11 +306,12 @@
       "start_seconds": 174.0,
       "end_seconds": 178.0,
       "camera_ids": [
-        44,
-        45,
-        46,
-        47,
-        48
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
       ]
     },
     {
@@ -298,25 +323,26 @@
       "start_seconds": 207.0,
       "end_seconds": 212.0,
       "camera_ids": [
-        49,
-        50,
-        51
+        35,
+        36,
+        37,
+        38
       ]
     },
     {
       "start_seconds": 212.0,
       "end_seconds": 213.0,
       "camera_ids": [
-        49,
-        51
+        35,
+        36
       ]
     },
     {
       "start_seconds": 213.0,
       "end_seconds": 220.0,
       "camera_ids": [
-        49,
-        52
+        35,
+        36
       ]
     },
     {
@@ -328,7 +354,7 @@
       "start_seconds": 244.0,
       "end_seconds": 247.0,
       "camera_ids": [
-        53
+        39
       ]
     },
     {
@@ -340,38 +366,40 @@
       "start_seconds": 258.0,
       "end_seconds": 260.0,
       "camera_ids": [
-        54,
-        55
+        40,
+        41
       ]
     },
     {
       "start_seconds": 260.0,
       "end_seconds": 266.0,
       "camera_ids": [
-        54,
-        56
+        40,
+        41
       ]
     },
     {
       "start_seconds": 266.0,
       "end_seconds": 271.0,
       "camera_ids": [
-        54,
-        56,
-        57,
-        58,
-        59
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
       ]
     },
     {
       "start_seconds": 271.0,
       "end_seconds": 273.0,
       "camera_ids": [
-        56,
-        57,
-        58,
-        59,
-        60
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
       ]
     },
     {

@@ -21,12 +21,15 @@ def evaluate_workload(model, workload, calibration, output=None, controller="dqn
                       action_selector=None, initial_workers=1, normalize_observation=False,
                       target_actions=False, service_noise_std_ms=None,
                       evaluation_seed=0,
-                      scaling_cooldown_seconds=0.0, env_class=InferenceScalingEnv):
+                      scaling_cooldown_seconds=0.0, env_class=InferenceScalingEnv,
+                      min_workers=1, max_workers=SimulatorConfig.max_workers):
     # Use the checkpoint's environment so inference gets the same features as training.
     env = env_class(
         workloads=[workload],
         calibration=calibration,
         initial_workers=initial_workers,
+        min_workers=min_workers,
+        max_workers=max_workers,
         normalized_observation=normalize_observation or target_actions,
         target_actions=target_actions,
         scaling_cooldown_seconds=scaling_cooldown_seconds,
@@ -112,20 +115,26 @@ def main():
     model = DQN.load(args.model)
     metadata_path = args.model.with_suffix('.json')
     metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
-    target_actions = metadata.get('action_mode') == 'target_1_to_10'
+    target_actions = metadata.get('action_mode') in ('target_1_to_10', 'target_0_to_max')
     normalized_observation = metadata.get('normalized_observation', False)
     service_noise_std_ms = metadata.get('service_noise_std_ms', SimulatorConfig.service_time_std_seconds * 1000)
     env_class = InferenceScalingEnv
+    if metadata.get('simulator_class') == 'agent.recalibrate_nstep.MeasuredScalingEnv':
+        from agent.recalibrate_nstep import MeasuredScalingEnv
+        env_class = MeasuredScalingEnv
     if metadata.get('observation') == 'scaling_memory_8_v1':
         # Quadratic checkpoints require demand memory and cooldown as three extra features.
         from agent.scaling_memory_env import ScalingMemoryEnv
         env_class = ScalingMemoryEnv
-    expected_actions = SimulatorConfig.max_workers if target_actions else 3
+    min_workers = metadata.get('min_workers', 1)
+    max_workers = metadata.get('max_workers', SimulatorConfig.max_workers)
+    expected_actions = max_workers - min_workers + 1 if target_actions else 3
     if model.action_space.n != expected_actions:
         raise ValueError(f'Model has {model.action_space.n} actions but metadata expects {expected_actions}')
 
     workloads = load_workloads("validation")
-    calibration = load_calibration()
+    calibration = (json.loads((ROOT / Path(metadata['calibration_file'])).read_text())
+                   if metadata.get('calibration_file') else load_calibration())
     output = ROOT / "results" / "dqn_validation" / f"{args.model.stem}_{datetime.now().strftime('%Y%m%d_%H%M%S_%f')}"
     output.mkdir(parents=True)
 
@@ -144,6 +153,8 @@ def main():
             service_noise_std_ms=service_noise_std_ms,
             scaling_cooldown_seconds=metadata.get('scaling_cooldown_seconds', 0),
             env_class=env_class,
+            initial_workers=metadata.get('initial_workers', 1),
+            min_workers=min_workers, max_workers=max_workers,
         )
 
         all_latencies.extend(result.pop("latencies"))

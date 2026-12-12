@@ -10,8 +10,8 @@ root = Path(__file__).resolve().parent.parent
 # Settings
 controllers = ['fixed', 'queue', 'dqn', 'ppo']
 workload_folder = root / 'workloads/validation'
-dqn_model = root / 'results/models/nstep_seed2_30k.zip'
-ppo_model = root / 'results/models/ppo_autoscaler.zip'
+dqn_model = root / 'archive/old_workloads_20261211/results/models/nstep_seed2_30k.zip'
+ppo_model = root / 'archive/old_workloads_20261211/results/models/ppo_autoscaler.zip'
 output_folder = root / 'results/rayserve_live' / datetime.now().strftime('overnight_%Y%m%d_%H%M%S')
 output_folder.mkdir(parents=True, exist_ok=True)
 workload_files = sorted(workload_folder.glob('*.json'))

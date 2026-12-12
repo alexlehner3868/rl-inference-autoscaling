@@ -25,13 +25,15 @@ METHODS = {
     'fixed': ('fixed', None),
     'queue': ('queue', None),
     'predictive': ('predictive', None),
-    'dqn_vanilla': ('dqn', 'results/models/updated_dqn/vanilla_seed1.zip'),
-    'dqn_dueling': ('dqn', 'results/models/updated_dqn/dueling_seed2.zip'),
-    'dqn_nstep': ('dqn', 'results/models/updated_dqn/nstep_seed1.zip'),
-    'dqn_dueling_nstep': ('dqn', 'results/models/updated_dqn/dueling_nstep_seed1.zip'),
-    'two_dqn': ('dqn', 'results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed1.zip'),
-    'ppo': ('ppo', 'results/models/ppo_target10_cost2_seed1.zip'),
-    'ddpg': ('ddpg', 'results/models/ddpg_cost1_seed1.zip'),
+    'dqn_vanilla': ('dqn', 'archive/old_workloads_20261211/results/models/updated_dqn/vanilla_seed1.zip'),
+    'dqn_dueling': ('dqn', 'archive/old_workloads_20261211/results/models/updated_dqn/dueling_seed2.zip'),
+    'dqn_nstep': ('dqn', 'archive/old_workloads_20261211/results/models/updated_dqn/nstep_seed1.zip'),
+    'dqn_dueling_nstep': ('dqn', 'archive/old_workloads_20261211/results/models/updated_dqn/dueling_nstep_seed1.zip'),
+    'two_dqn': ('dqn', 'archive/old_workloads_20261211/results/two_dqn_tuning/run_20261128_231426_206642/models/two_dqn_seed1.zip'),
+    'ppo': ('ppo', 'archive/old_workloads_20261211/results/models/ppo_target10_cost2_seed1.zip'),
+    'ddpg': ('ddpg', 'archive/old_workloads_20261211/results/models/ddpg_cost1_seed1.zip'),
+    'dqn_dueling_cooldown': ('dqn', 'archive/old_workloads_20261211/results/dueling_cooldown/20261210_restored/best_model.zip'),
+    'quadratic_dqn': ('dqn', 'archive/old_workloads_20261211/results/quadratic_dqn/20261207/best_model.zip'),
 }
 SETTINGS = ['--duration', '0', '--workers', '7', '--max-workers', '10',
             '--queue-size', '50', '--deadline', '1', '--request-timeout', '4',
@@ -139,9 +141,12 @@ def reports(output, workloads):
         overall.append({
             'controller': name, 'completed_workloads': len(selected),
             'complete': len(selected) == len(workloads),
+            'initial_workers': selected[0]['initial_replicas'],
             'on_time_percentage': 100 * sum(r['on_time'] for r in selected) / arrivals,
             'total_reward': sum(r['total_reward'] for r in selected),
             'worker_seconds': sum(r['worker_seconds'] for r in selected),
+            'ready_worker_seconds': sum(r['ready_worker_seconds'] for r in selected),
+            'unfinished_frames': sum(r['unfinished_frames'] for r in selected),
             'dropped_frames': sum(r['dropped_full'] + r['dropped_deadline'] for r in selected),
             'failed_requests': sum(r['failed'] for r in selected),
             'late_frames': sum(r['late'] for r in selected),
@@ -152,29 +157,60 @@ def reports(output, workloads):
             writer = csv.DictWriter(file, fieldnames=overall[0])
             writer.writeheader()
             writer.writerows(overall)
+        # Report standard and stress separately, without tuning on either test group.
+        levels = {p.stem: json.loads(p.read_text())['load_level'] for p in workloads}
+        breakdown = []
+        for total in overall:
+            for level in ('standard', 'stress'):
+                group = [r for r in rows if r['controller'] == total['controller']
+                         and levels[r['workload']] == level]
+                if not group:
+                    continue
+                breakdown.append(dict(controller=total['controller'], load_level=level,
+                    completed_workloads=len(group), expected_workloads=sum(v == level for v in levels.values()),
+                    on_time_percentage=100 * sum(r['on_time'] for r in group) / sum(r['arrived'] for r in group),
+                    **{k: sum(r[k] for r in group) for k in ('worker_seconds', 'ready_worker_seconds',
+                        'total_reward', 'scaling_changes', 'failed', 'unfinished_frames')}))
+        with (output / 'breakdown.csv').open('w', newline='') as file:
+            writer = csv.DictWriter(file, fieldnames=list(breakdown[0]), lineterminator='\n')
+            writer.writeheader(); writer.writerows(breakdown)
     return rows, overall
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--split', choices=('validation', 'test'), default='validation')
+    parser.add_argument('--methods', nargs='+', choices=METHODS, default=list(METHODS))
+    parser.add_argument('--initial-workers', type=int, default=None)
     args = parser.parse_args()
+    if len(set(args.methods)) != len(args.methods):
+        parser.error('List each method only once')
+    if args.initial_workers is not None and not 1 <= args.initial_workers <= 10:
+        parser.error('Initial workers must be between one and ten')
+    methods = {name: METHODS[name] for name in args.methods}
+    # Fixed keeps its selected seven workers; adaptive controllers normally start at one.
+    # Native Ray uses the minimum in its separately tuned autoscaling configuration.
+    initial_workers = {name: (7 if controller == 'fixed' else args.initial_workers or 1)
+                       for name, (controller, _) in methods.items() if controller != 'ray_auto'}
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     (output / 'logs').mkdir(exist_ok=True)
     status_file = output / 'status.json'
     if status_file.exists() and json.loads(status_file.read_text()).get('reuse_completed_runs_for_final_comparison') is False:
         raise ValueError('This batch was invalidated by an environment change; use a new output directory')
-    workloads = sorted((ROOT / 'workloads/validation').glob('*.json'))
-    if len(workloads) != 20:
-        raise ValueError('Expected exactly 20 validation workloads')
+    workloads = sorted((ROOT / 'workloads' / args.split).glob('*.json'))
+    expected_count = 20 if args.split == 'validation' else 10
+    if len(workloads) != expected_count:
+        raise ValueError(f'Expected exactly {expected_count} {args.split} workloads')
     models = {}
-    for name, (controller, model) in METHODS.items():
+    for name, (controller, model) in methods.items():
         if model:
             path = ROOT / model
             models[name] = {'path': model, 'sha256': fingerprint(path),
                             'metadata': json.loads(path.with_suffix('.json').read_text())}
-    plan = {'methods': METHODS, 'models': models, 'settings': SETTINGS,
+    plan = {'methods': methods, 'models': models, 'settings': SETTINGS,
+            'split': args.split, 'initial_workers': initial_workers,
             'workloads': {p.name: fingerprint(p) for p in workloads},
             'video_sha256': fingerprint(ROOT / 'TrafficCamData/Dataset_A/cam_1.mp4'),
             'weights_sha256': fingerprint(ROOT / 'yolo11n.pt'),
@@ -197,7 +233,7 @@ def main():
                                   'versions': {p: importlib.metadata.version(p) for p in
                                                ('ray', 'torch', 'ultralytics', 'stable-baselines3')},
                                   'ppo_note': 'Selected existing 10-worker PPO trained with cost 2; live evaluation uses cost 1.'})
-    state = {'pid': os.getpid(), 'total_runs': len(METHODS) * len(workloads)}
+    state = {'pid': os.getpid(), 'total_runs': len(methods) * len(workloads), 'split': args.split}
 
     def progress(status, current):
         state.update(status=status, current=current, updated=datetime.now().isoformat(),
@@ -205,7 +241,7 @@ def main():
         write_json(output / 'status.json', state)
 
     try:
-        for name, (controller, model) in METHODS.items():
+        for name, (controller, model) in methods.items():
             remaining = [p for p in workloads if checked_summary(output / f'{name}_{p.stem}') is None]
             if not remaining:
                 continue
@@ -220,6 +256,8 @@ def main():
                     command = [sys.executable, '-m', 'Rayserve.live_autoscale',
                                '--controller', controller, '--workload', str(workload),
                                '--output', str(folder), *SETTINGS]
+                    if controller != 'ray_auto':
+                        command += ['--initial-workers', str(initial_workers[name])]
                     if model:
                         command += ['--model', str(ROOT / model)]
                     print(f'Starting {case} (attempt {attempt + 1})', flush=True)
@@ -239,6 +277,8 @@ def main():
                             row = checked_summary(folder)
                             if row is None:
                                 raise RuntimeError(f'{case} did not save results')
+                            if controller != 'ray_auto' and row['initial_replicas'] != initial_workers[name]:
+                                raise ValueError(f'{case} started with the wrong worker count')
                         except BaseException as error:
                             process.terminate()
                             try:
@@ -265,7 +305,7 @@ def main():
             _, overall = reports(output, workloads)
             result = next(r for r in overall if r['controller'] == name)
             print('METHOD COMPLETE: ' + json.dumps(result), flush=True)
-        compare_batch(output, controllers=list(METHODS))
+        compare_batch(output, controllers=list(methods), split=args.split)
         progress('complete', None)
         # Release YOLO replicas after all runs; preserve any unrelated apps.
         response = requests.get(DASHBOARD + '/api/serve/applications/',

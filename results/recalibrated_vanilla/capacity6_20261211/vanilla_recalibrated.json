@@ -1,0 +1,19 @@
+{
+  "variant": "vanilla_recalibrated",
+  "n_steps": 1,
+  "timesteps": 61440,
+  "seed": 1,
+  "max_workers": 6,
+  "min_workers": 0,
+  "initial_workers": 0,
+  "action_mode": "target_0_to_max",
+  "normalized_observation": true,
+  "on_time_reward": 1,
+  "failed_frame_penalty": 2,
+  "worker_cost": 1,
+  "scaling_penalty": 0.25,
+  "service_noise_std_ms": 2.1660678439104237,
+  "startup_noise_std_seconds": 1.1107194102667326,
+  "calibration_file": "results/recalibrated_vanilla/capacity6_20261211/simulator_parameters.json",
+  "simulator_class": "agent.recalibrate_nstep.MeasuredScalingEnv"
+}

@@ -1,0 +1,95 @@
+{
+  "service_curve": [
+    {
+      "workers": 1,
+      "throughput_fps": 12.133333333333333,
+      "throughput_std": 0.15275252316519508,
+      "effective_service_seconds": 0.08241758241758242,
+      "model_seconds_mean": 0.07353749131379174,
+      "http_seconds_mean": 0.08210379292353363
+    },
+    {
+      "workers": 2,
+      "throughput_fps": 23.566666666666666,
+      "throughput_std": 0.5131601439446883,
+      "effective_service_seconds": 0.08486562942008487,
+      "model_seconds_mean": 0.07514149184921182,
+      "http_seconds_mean": 0.08455413553345457
+    },
+    {
+      "workers": 3,
+      "throughput_fps": 32.2,
+      "throughput_std": 0.6928203230275526,
+      "effective_service_seconds": 0.09316770186335403,
+      "model_seconds_mean": 0.08139808254948398,
+      "http_seconds_mean": 0.09280179633278675
+    },
+    {
+      "workers": 4,
+      "throughput_fps": 40.6,
+      "throughput_std": 0.1732050807568861,
+      "effective_service_seconds": 0.09852216748768472,
+      "model_seconds_mean": 0.08353138284235764,
+      "http_seconds_mean": 0.09800556055200331
+    },
+    {
+      "workers": 5,
+      "throughput_fps": 44.9,
+      "throughput_std": 1.3076696830622019,
+      "effective_service_seconds": 0.111358574610245,
+      "model_seconds_mean": 0.0906496430750042,
+      "http_seconds_mean": 0.11063034000641524
+    },
+    {
+      "workers": 6,
+      "throughput_fps": 48.8,
+      "throughput_std": 2.1000000000000028,
+      "effective_service_seconds": 0.12295081967213116,
+      "model_seconds_mean": 0.09779858511344781,
+      "http_seconds_mean": 0.12207865736007752
+    },
+    {
+      "workers": 7,
+      "throughput_fps": 51.46666666666667,
+      "throughput_std": 0.757187779440035,
+      "effective_service_seconds": 0.1360103626943005,
+      "model_seconds_mean": 0.10296093143358079,
+      "http_seconds_mean": 0.1349671311885199
+    },
+    {
+      "workers": 8,
+      "throughput_fps": 51.733333333333334,
+      "throughput_std": 2.454248017893328,
+      "effective_service_seconds": 0.15463917525773196,
+      "model_seconds_mean": 0.11457848573172544,
+      "http_seconds_mean": 0.1535945191775382
+    },
+    {
+      "workers": 9,
+      "throughput_fps": 51.46666666666667,
+      "throughput_std": 2.100793500878499,
+      "effective_service_seconds": 0.1748704663212435,
+      "model_seconds_mean": 0.1292414124903429,
+      "http_seconds_mean": 0.17322626589876916
+    },
+    {
+      "workers": 10,
+      "throughput_fps": 51.96666666666667,
+      "throughput_std": 1.5044378795195679,
+      "effective_service_seconds": 0.1924310455420141,
+      "model_seconds_mean": 0.1419028780189641,
+      "http_seconds_mean": 0.19151977272425638
+    }
+  ],
+  "startup_seconds": {
+    "count": 135,
+    "mean": 5.437895070309578,
+    "std": 1.1107194102667326,
+    "median": 5.619053291622549,
+    "p95": 6.852724750060588,
+    "minimum": 3.1672865408472717,
+    "maximum": 7.873820125125349
+  },
+  "trials": 30,
+  "caution": "Effective service includes serving overhead under closed-loop load; it is not identical to pure model execution time."
+}

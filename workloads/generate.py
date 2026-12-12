@@ -293,4 +293,7 @@ def generate(output_dir=OUTPUT_DIR):
 
 
 if __name__ == "__main__":
-    generate()
+    # The active dataset uses measured capacity. Legacy functions above retain
+    # the original template generator for historical reproducibility.
+    from workloads.rescale import main
+    main()

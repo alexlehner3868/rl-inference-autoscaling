@@ -1,0 +1,1188 @@
+{
+  "trials": [
+    {
+      "workers": 1,
+      "seconds": 10.0,
+      "throughput_fps": 12.3,
+      "effective_service_seconds": 0.08130081300813008,
+      "http_seconds": {
+        "count": 124,
+        "mean": 0.08065072083545308,
+        "std": 0.0013149566516083547,
+        "median": 0.08053322904743254,
+        "p95": 0.08344345819205046,
+        "minimum": 0.07797308405861259,
+        "maximum": 0.08436266705393791
+      },
+      "model_seconds": {
+        "count": 124,
+        "mean": 0.0721783870967742,
+        "std": 0.0011314084948731726,
+        "median": 0.07205500000000001,
+        "p95": 0.07467,
+        "minimum": 0.06977,
+        "maximum": 0.07507
+      },
+      "replica_count_seen": 1,
+      "repeat": 0,
+      "cpu_percent_after": 11.7
+    },
+    {
+      "workers": 2,
+      "seconds": 10.0,
+      "throughput_fps": 24.0,
+      "effective_service_seconds": 0.08333333333333333,
+      "http_seconds": {
+        "count": 242,
+        "mean": 0.08271869461144482,
+        "std": 0.0024650387246454787,
+        "median": 0.08218895853497088,
+        "p95": 0.08680479181930423,
+        "minimum": 0.07904008403420448,
+        "maximum": 0.09134129201993346
+      },
+      "model_seconds": {
+        "count": 242,
+        "mean": 0.07335933884297521,
+        "std": 0.002139329299456727,
+        "median": 0.072895,
+        "p95": 0.07715000000000001,
+        "minimum": 0.07016,
+        "maximum": 0.08006999999999999
+      },
+      "replica_count_seen": 2,
+      "repeat": 0,
+      "cpu_percent_after": 13.8
+    },
+    {
+      "workers": 3,
+      "seconds": 10.0,
+      "throughput_fps": 32.6,
+      "effective_service_seconds": 0.09202453987730061,
+      "http_seconds": {
+        "count": 329,
+        "mean": 0.09161605474774055,
+        "std": 0.009884985910222839,
+        "median": 0.09011999983340502,
+        "p95": 0.09996558306738734,
+        "minimum": 0.08131633279845119,
+        "maximum": 0.18140795780345798
+      },
+      "model_seconds": {
+        "count": 329,
+        "mean": 0.08045142857142858,
+        "std": 0.009107051782013691,
+        "median": 0.0793,
+        "p95": 0.08637,
+        "minimum": 0.07171,
+        "maximum": 0.1721
+      },
+      "replica_count_seen": 3,
+      "repeat": 0,
+      "cpu_percent_after": 15.5
+    },
+    {
+      "workers": 4,
+      "seconds": 10.0,
+      "throughput_fps": 40.5,
+      "effective_service_seconds": 0.09876543209876543,
+      "http_seconds": {
+        "count": 409,
+        "mean": 0.09799012902231481,
+        "std": 0.0088427954252589,
+        "median": 0.09610508289188147,
+        "p95": 0.11031658295542002,
+        "minimum": 0.087654875125736,
+        "maximum": 0.17353604221716523
+      },
+      "model_seconds": {
+        "count": 409,
+        "mean": 0.08403647921760392,
+        "std": 0.003988185410412464,
+        "median": 0.08326,
+        "p95": 0.09148999999999999,
+        "minimum": 0.0773,
+        "maximum": 0.09865
+      },
+      "replica_count_seen": 4,
+      "repeat": 0,
+      "cpu_percent_after": 23.1
+    },
+    {
+      "workers": 5,
+      "seconds": 10.0,
+      "throughput_fps": 46.4,
+      "effective_service_seconds": 0.10775862068965518,
+      "http_seconds": {
+        "count": 469,
+        "mean": 0.10713041357116214,
+        "std": 0.014302817257535586,
+        "median": 0.10291024995967746,
+        "p95": 0.13781358301639557,
+        "minimum": 0.08861708268523216,
+        "maximum": 0.2065122090280056
+      },
+      "model_seconds": {
+        "count": 469,
+        "mean": 0.0886268656716418,
+        "std": 0.005296203343514008,
+        "median": 0.08785,
+        "p95": 0.09827,
+        "minimum": 0.07656,
+        "maximum": 0.11648
+      },
+      "replica_count_seen": 5,
+      "repeat": 0,
+      "cpu_percent_after": 17.0
+    },
+    {
+      "workers": 6,
+      "seconds": 10.0,
+      "throughput_fps": 51.2,
+      "effective_service_seconds": 0.1171875,
+      "http_seconds": {
+        "count": 518,
+        "mean": 0.1163242767235933,
+        "std": 0.017787785754138828,
+        "median": 0.11086566699668765,
+        "p95": 0.1491774581372738,
+        "minimum": 0.09584500035271049,
+        "maximum": 0.22045566700398922
+      },
+      "model_seconds": {
+        "count": 518,
+        "mean": 0.09334351351351351,
+        "std": 0.008637427979406264,
+        "median": 0.09171499999999999,
+        "p95": 0.10646,
+        "minimum": 0.08064,
+        "maximum": 0.1669
+      },
+      "replica_count_seen": 6,
+      "repeat": 0,
+      "cpu_percent_after": 9.9
+    },
+    {
+      "workers": 7,
+      "seconds": 10.0,
+      "throughput_fps": 51.8,
+      "effective_service_seconds": 0.13513513513513514,
+      "http_seconds": {
+        "count": 525,
+        "mean": 0.13411792847283538,
+        "std": 0.02411447233660883,
+        "median": 0.1276859170757234,
+        "p95": 0.17769516725093126,
+        "minimum": 0.10282324999570847,
+        "maximum": 0.27768933307379484
+      },
+      "model_seconds": {
+        "count": 525,
+        "mean": 0.10339533333333334,
+        "std": 0.01384384090645573,
+        "median": 0.10066,
+        "p95": 0.13066999999999998,
+        "minimum": 0.08289,
+        "maximum": 0.22283
+      },
+      "replica_count_seen": 7,
+      "repeat": 0,
+      "cpu_percent_after": 18.8
+    },
+    {
+      "workers": 8,
+      "seconds": 10.0,
+      "throughput_fps": 54.1,
+      "effective_service_seconds": 0.14787430683918668,
+      "http_seconds": {
+        "count": 549,
+        "mean": 0.1463072473939868,
+        "std": 0.0245196735654216,
+        "median": 0.14179225033149123,
+        "p95": 0.18883191607892513,
+        "minimum": 0.11004087515175343,
+        "maximum": 0.3109496249817312
+      },
+      "model_seconds": {
+        "count": 549,
+        "mean": 0.10907945355191256,
+        "std": 0.015411377363999433,
+        "median": 0.10556,
+        "p95": 0.13698,
+        "minimum": 0.07318999999999999,
+        "maximum": 0.21547999999999998
+      },
+      "replica_count_seen": 8,
+      "repeat": 0,
+      "cpu_percent_after": 21.7
+    },
+    {
+      "workers": 9,
+      "seconds": 10.0,
+      "throughput_fps": 53.6,
+      "effective_service_seconds": 0.16791044776119401,
+      "http_seconds": {
+        "count": 545,
+        "mean": 0.16623590878475833,
+        "std": 0.03843325597458837,
+        "median": 0.15576791623607278,
+        "p95": 0.22975208284333348,
+        "minimum": 0.1123224999755621,
+        "maximum": 0.3882604157552123
+      },
+      "model_seconds": {
+        "count": 545,
+        "mean": 0.12364429357798165,
+        "std": 0.03046633544589649,
+        "median": 0.11754,
+        "p95": 0.16582,
+        "minimum": 0.08127,
+        "maximum": 0.31973
+      },
+      "replica_count_seen": 9,
+      "repeat": 0,
+      "cpu_percent_after": 26.7
+    },
+    {
+      "workers": 10,
+      "seconds": 10.0,
+      "throughput_fps": 52.1,
+      "effective_service_seconds": 0.19193857965451055,
+      "http_seconds": {
+        "count": 531,
+        "mean": 0.18927077063501385,
+        "std": 0.041215264993356975,
+        "median": 0.18443012470379472,
+        "p95": 0.26222891733050346,
+        "minimum": 0.11483325017616153,
+        "maximum": 0.38249483285471797
+      },
+      "model_seconds": {
+        "count": 531,
+        "mean": 0.13977180790960453,
+        "std": 0.034161597049197086,
+        "median": 0.13505,
+        "p95": 0.19811,
+        "minimum": 0.07278,
+        "maximum": 0.28495
+      },
+      "replica_count_seen": 10,
+      "repeat": 0,
+      "cpu_percent_after": 31.9
+    },
+    {
+      "workers": 10,
+      "seconds": 10.0,
+      "throughput_fps": 53.4,
+      "effective_service_seconds": 0.18726591760299627,
+      "http_seconds": {
+        "count": 544,
+        "mean": 0.18890856892668287,
+        "std": 0.04980861444272628,
+        "median": 0.176659666467458,
+        "p95": 0.2795061250217259,
+        "minimum": 0.11823750007897615,
+        "maximum": 0.4210566249676049
+      },
+      "model_seconds": {
+        "count": 544,
+        "mean": 0.13872637867647059,
+        "std": 0.045487536883455706,
+        "median": 0.12756,
+        "p95": 0.22141,
+        "minimum": 0.08831,
+        "maximum": 0.38093
+      },
+      "replica_count_seen": 10,
+      "repeat": 1,
+      "cpu_percent_after": 42.8
+    },
+    {
+      "workers": 9,
+      "seconds": 10.0,
+      "throughput_fps": 49.4,
+      "effective_service_seconds": 0.18218623481781376,
+      "http_seconds": {
+        "count": 503,
+        "mean": 0.18060162623466602,
+        "std": 0.04008653434512081,
+        "median": 0.17147616716101766,
+        "p95": 0.2595361671410501,
+        "minimum": 0.11761074978858232,
+        "maximum": 0.38730475027114153
+      },
+      "model_seconds": {
+        "count": 503,
+        "mean": 0.1344045328031809,
+        "std": 0.032055865349685214,
+        "median": 0.1272,
+        "p95": 0.19447,
+        "minimum": 0.08093,
+        "maximum": 0.3245
+      },
+      "replica_count_seen": 9,
+      "repeat": 1,
+      "cpu_percent_after": 34.8
+    },
+    {
+      "workers": 8,
+      "seconds": 10.0,
+      "throughput_fps": 51.9,
+      "effective_service_seconds": 0.15414258188824664,
+      "http_seconds": {
+        "count": 527,
+        "mean": 0.1532337263012676,
+        "std": 0.028500621288236234,
+        "median": 0.14588516717776656,
+        "p95": 0.20266675017774105,
+        "minimum": 0.1092580002732575,
+        "maximum": 0.30820554215461016
+      },
+      "model_seconds": {
+        "count": 527,
+        "mean": 0.11423104364326375,
+        "std": 0.01976618111393524,
+        "median": 0.11067,
+        "p95": 0.14493999999999999,
+        "minimum": 0.08442,
+        "maximum": 0.2752
+      },
+      "replica_count_seen": 8,
+      "repeat": 1,
+      "cpu_percent_after": 22.6
+    },
+    {
+      "workers": 7,
+      "seconds": 10.0,
+      "throughput_fps": 50.6,
+      "effective_service_seconds": 0.1383399209486166,
+      "http_seconds": {
+        "count": 513,
+        "mean": 0.13725239429150873,
+        "std": 0.02449813994103045,
+        "median": 0.13020783383399248,
+        "p95": 0.1892220419831574,
+        "minimum": 0.10344662517309189,
+        "maximum": 0.28052354184910655
+      },
+      "model_seconds": {
+        "count": 513,
+        "mean": 0.10319228070175439,
+        "std": 0.013780579251787736,
+        "median": 0.09962,
+        "p95": 0.12897999999999998,
+        "minimum": 0.08295999999999999,
+        "maximum": 0.21746000000000001
+      },
+      "replica_count_seen": 7,
+      "repeat": 1,
+      "cpu_percent_after": 46.3
+    },
+    {
+      "workers": 6,
+      "seconds": 10.0,
+      "throughput_fps": 47.9,
+      "effective_service_seconds": 0.12526096033402923,
+      "http_seconds": {
+        "count": 485,
+        "mean": 0.12405191055335796,
+        "std": 0.023925935680120917,
+        "median": 0.11584883369505405,
+        "p95": 0.1683768332004547,
+        "minimum": 0.09855483379215002,
+        "maximum": 0.27231158316135406
+      },
+      "model_seconds": {
+        "count": 485,
+        "mean": 0.09885936082474227,
+        "std": 0.014365128223866697,
+        "median": 0.09594,
+        "p95": 0.11936,
+        "minimum": 0.07818000000000001,
+        "maximum": 0.23533
+      },
+      "replica_count_seen": 6,
+      "repeat": 1,
+      "cpu_percent_after": 13.9
+    },
+    {
+      "workers": 5,
+      "seconds": 10.0,
+      "throughput_fps": 44.3,
+      "effective_service_seconds": 0.11286681715575622,
+      "http_seconds": {
+        "count": 448,
+        "mean": 0.11204650214079136,
+        "std": 0.019109445974645787,
+        "median": 0.10621641646139324,
+        "p95": 0.14843041682615876,
+        "minimum": 0.09034775011241436,
+        "maximum": 0.22553587518632412
+      },
+      "model_seconds": {
+        "count": 448,
+        "mean": 0.09087390625,
+        "std": 0.009795428402728538,
+        "median": 0.08952500000000001,
+        "p95": 0.10085,
+        "minimum": 0.07893,
+        "maximum": 0.21078
+      },
+      "replica_count_seen": 5,
+      "repeat": 1,
+      "cpu_percent_after": 12.9
+    },
+    {
+      "workers": 4,
+      "seconds": 10.0,
+      "throughput_fps": 40.8,
+      "effective_service_seconds": 0.09803921568627452,
+      "http_seconds": {
+        "count": 412,
+        "mean": 0.09775991007364672,
+        "std": 0.009681312695685612,
+        "median": 0.0951367705129087,
+        "p95": 0.12158770766109228,
+        "minimum": 0.08408008376136422,
+        "maximum": 0.1520497496239841
+      },
+      "model_seconds": {
+        "count": 412,
+        "mean": 0.08329441747572816,
+        "std": 0.0044832044935387535,
+        "median": 0.08257,
+        "p95": 0.08941,
+        "minimum": 0.0731,
+        "maximum": 0.1119
+      },
+      "replica_count_seen": 4,
+      "repeat": 1,
+      "cpu_percent_after": 9.6
+    },
+    {
+      "workers": 3,
+      "seconds": 10.0,
+      "throughput_fps": 32.6,
+      "effective_service_seconds": 0.09202453987730061,
+      "http_seconds": {
+        "count": 329,
+        "mean": 0.09164325470291644,
+        "std": 0.006104789816964309,
+        "median": 0.09031820902600884,
+        "p95": 0.1010340410284698,
+        "minimum": 0.08104558335617185,
+        "maximum": 0.12911141710355878
+      },
+      "model_seconds": {
+        "count": 329,
+        "mean": 0.08038969604863222,
+        "std": 0.004012128247958134,
+        "median": 0.08017,
+        "p95": 0.08718000000000001,
+        "minimum": 0.07229000000000001,
+        "maximum": 0.09820999999999999
+      },
+      "replica_count_seen": 3,
+      "repeat": 1,
+      "cpu_percent_after": 59.9
+    },
+    {
+      "workers": 2,
+      "seconds": 10.0,
+      "throughput_fps": 23.7,
+      "effective_service_seconds": 0.08438818565400844,
+      "http_seconds": {
+        "count": 239,
+        "mean": 0.08411989260511668,
+        "std": 0.003044958548230694,
+        "median": 0.08357670810073614,
+        "p95": 0.08948420872911811,
+        "minimum": 0.0789310410618782,
+        "maximum": 0.10429729102179408
+      },
+      "model_seconds": {
+        "count": 239,
+        "mean": 0.07499832635983264,
+        "std": 0.0027658775641312148,
+        "median": 0.0745,
+        "p95": 0.07972,
+        "minimum": 0.07049,
+        "maximum": 0.09372
+      },
+      "replica_count_seen": 2,
+      "repeat": 1,
+      "cpu_percent_after": 18.9
+    },
+    {
+      "workers": 1,
+      "seconds": 10.0,
+      "throughput_fps": 12.0,
+      "effective_service_seconds": 0.08333333333333333,
+      "http_seconds": {
+        "count": 121,
+        "mean": 0.08312910328780816,
+        "std": 0.0030364055107000567,
+        "median": 0.08284891722723842,
+        "p95": 0.08649183297529817,
+        "minimum": 0.07893804227933288,
+        "maximum": 0.10749729163944721
+      },
+      "model_seconds": {
+        "count": 121,
+        "mean": 0.07447859504132232,
+        "std": 0.002918585646560425,
+        "median": 0.07417,
+        "p95": 0.07733,
+        "minimum": 0.07098,
+        "maximum": 0.09924
+      },
+      "replica_count_seen": 1,
+      "repeat": 1,
+      "cpu_percent_after": 50.3
+    },
+    {
+      "workers": 1,
+      "seconds": 10.0,
+      "throughput_fps": 12.1,
+      "effective_service_seconds": 0.08264462809917356,
+      "http_seconds": {
+        "count": 122,
+        "mean": 0.08253155464733966,
+        "std": 0.001768242147515301,
+        "median": 0.08262652042321861,
+        "p95": 0.0848194588907063,
+        "minimum": 0.07900300016626716,
+        "maximum": 0.09012337494641542
+      },
+      "model_seconds": {
+        "count": 122,
+        "mean": 0.07395549180327869,
+        "std": 0.0015928902482303872,
+        "median": 0.07395,
+        "p95": 0.07603,
+        "minimum": 0.07117,
+        "maximum": 0.08153
+      },
+      "replica_count_seen": 1,
+      "repeat": 2,
+      "cpu_percent_after": 8.1
+    },
+    {
+      "workers": 2,
+      "seconds": 10.0,
+      "throughput_fps": 23.0,
+      "effective_service_seconds": 0.08695652173913043,
+      "http_seconds": {
+        "count": 232,
+        "mean": 0.08682381938380221,
+        "std": 0.007596642141326315,
+        "median": 0.08426258387044072,
+        "p95": 0.09871495934203267,
+        "minimum": 0.07925879210233688,
+        "maximum": 0.14438683399930596
+      },
+      "model_seconds": {
+        "count": 232,
+        "mean": 0.07706681034482758,
+        "std": 0.006544438384211514,
+        "median": 0.07513,
+        "p95": 0.08647,
+        "minimum": 0.07025,
+        "maximum": 0.13212000000000002
+      },
+      "replica_count_seen": 2,
+      "repeat": 2,
+      "cpu_percent_after": 10.9
+    },
+    {
+      "workers": 3,
+      "seconds": 10.0,
+      "throughput_fps": 31.4,
+      "effective_service_seconds": 0.09554140127388536,
+      "http_seconds": {
+        "count": 317,
+        "mean": 0.09514607954770327,
+        "std": 0.01101645814216177,
+        "median": 0.09256291715428233,
+        "p95": 0.11939254216849804,
+        "minimum": 0.08289562491700053,
+        "maximum": 0.1603487078100443
+      },
+      "model_seconds": {
+        "count": 317,
+        "mean": 0.08335312302839117,
+        "std": 0.009053127022566007,
+        "median": 0.08127,
+        "p95": 0.09445999999999999,
+        "minimum": 0.07246999999999999,
+        "maximum": 0.14789
+      },
+      "replica_count_seen": 3,
+      "repeat": 2,
+      "cpu_percent_after": 7.5
+    },
+    {
+      "workers": 4,
+      "seconds": 10.0,
+      "throughput_fps": 40.5,
+      "effective_service_seconds": 0.09876543209876543,
+      "http_seconds": {
+        "count": 409,
+        "mean": 0.0982666425600484,
+        "std": 0.011303858077348848,
+        "median": 0.09488033317029476,
+        "p95": 0.11976633314043283,
+        "minimum": 0.08711295807734132,
+        "maximum": 0.18154975026845932
+      },
+      "model_seconds": {
+        "count": 409,
+        "mean": 0.08326325183374084,
+        "std": 0.004558060350035043,
+        "median": 0.08209999999999999,
+        "p95": 0.09215000000000001,
+        "minimum": 0.07381,
+        "maximum": 0.10623
+      },
+      "replica_count_seen": 4,
+      "repeat": 2,
+      "cpu_percent_after": 6.1
+    },
+    {
+      "workers": 5,
+      "seconds": 10.0,
+      "throughput_fps": 44.0,
+      "effective_service_seconds": 0.11363636363636363,
+      "http_seconds": {
+        "count": 445,
+        "mean": 0.11271410430729221,
+        "std": 0.019996045359011314,
+        "median": 0.10701183276250958,
+        "p95": 0.14509458374232054,
+        "minimum": 0.09082625014707446,
+        "maximum": 0.274359583389014
+      },
+      "model_seconds": {
+        "count": 445,
+        "mean": 0.09244815730337079,
+        "std": 0.01112169492245552,
+        "median": 0.09015000000000001,
+        "p95": 0.10987000000000001,
+        "minimum": 0.07929,
+        "maximum": 0.17367
+      },
+      "replica_count_seen": 5,
+      "repeat": 2,
+      "cpu_percent_after": 12.3
+    },
+    {
+      "workers": 6,
+      "seconds": 10.0,
+      "throughput_fps": 47.3,
+      "effective_service_seconds": 0.12684989429175478,
+      "http_seconds": {
+        "count": 479,
+        "mean": 0.1258597848032813,
+        "std": 0.02508743583140252,
+        "median": 0.11737708421424031,
+        "p95": 0.1812868332490325,
+        "minimum": 0.09786516707390547,
+        "maximum": 0.24464183300733566
+      },
+      "model_seconds": {
+        "count": 479,
+        "mean": 0.10119288100208768,
+        "std": 0.01883941213050578,
+        "median": 0.09608,
+        "p95": 0.13419999999999999,
+        "minimum": 0.08193,
+        "maximum": 0.21858000000000002
+      },
+      "replica_count_seen": 6,
+      "repeat": 2,
+      "cpu_percent_after": 20.5
+    },
+    {
+      "workers": 7,
+      "seconds": 10.0,
+      "throughput_fps": 52.0,
+      "effective_service_seconds": 0.1346153846153846,
+      "http_seconds": {
+        "count": 527,
+        "mean": 0.13353107080121562,
+        "std": 0.023022330552551432,
+        "median": 0.12667062506079674,
+        "p95": 0.1796036660671234,
+        "minimum": 0.10459124995395541,
+        "maximum": 0.28804741706699133
+      },
+      "model_seconds": {
+        "count": 527,
+        "mean": 0.10229518026565465,
+        "std": 0.013332908367917722,
+        "median": 0.09939,
+        "p95": 0.12504,
+        "minimum": 0.08617,
+        "maximum": 0.22403
+      },
+      "replica_count_seen": 7,
+      "repeat": 2,
+      "cpu_percent_after": 41.0
+    },
+    {
+      "workers": 8,
+      "seconds": 10.0,
+      "throughput_fps": 49.2,
+      "effective_service_seconds": 0.16260162601626016,
+      "http_seconds": {
+        "count": 500,
+        "mean": 0.16124258383736015,
+        "std": 0.03803878728186617,
+        "median": 0.14992008404806256,
+        "p95": 0.23521554097533226,
+        "minimum": 0.10954858316108584,
+        "maximum": 0.38936395896598697
+      },
+      "model_seconds": {
+        "count": 500,
+        "mean": 0.12042496,
+        "std": 0.026304623781056552,
+        "median": 0.11404500000000001,
+        "p95": 0.16891,
+        "minimum": 0.08608,
+        "maximum": 0.29137
+      },
+      "replica_count_seen": 8,
+      "repeat": 2,
+      "cpu_percent_after": 9.6
+    },
+    {
+      "workers": 9,
+      "seconds": 10.0,
+      "throughput_fps": 51.4,
+      "effective_service_seconds": 0.17509727626459146,
+      "http_seconds": {
+        "count": 523,
+        "mean": 0.1728412626768831,
+        "std": 0.041748413978218234,
+        "median": 0.1628157920204103,
+        "p95": 0.2640239577740431,
+        "minimum": 0.11155191715806723,
+        "maximum": 0.3617197498679161
+      },
+      "model_seconds": {
+        "count": 523,
+        "mean": 0.12967541108986616,
+        "std": 0.0347288616373428,
+        "median": 0.12246,
+        "p95": 0.20102,
+        "minimum": 0.07532,
+        "maximum": 0.30568
+      },
+      "replica_count_seen": 9,
+      "repeat": 2,
+      "cpu_percent_after": 38.5
+    },
+    {
+      "workers": 10,
+      "seconds": 10.0,
+      "throughput_fps": 50.4,
+      "effective_service_seconds": 0.19841269841269843,
+      "http_seconds": {
+        "count": 514,
+        "mean": 0.1963799786110724,
+        "std": 0.04931098562474602,
+        "median": 0.18619245826266706,
+        "p95": 0.29819229198619723,
+        "minimum": 0.1167939999140799,
+        "maximum": 0.4151631249114871
+      },
+      "model_seconds": {
+        "count": 514,
+        "mean": 0.14721044747081713,
+        "std": 0.04396020890812251,
+        "median": 0.139185,
+        "p95": 0.23821,
+        "minimum": 0.07722,
+        "maximum": 0.34934
+      },
+      "replica_count_seen": 10,
+      "repeat": 2,
+      "cpu_percent_after": 29.4
+    }
+  ],
+  "startups": [
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 1,
+      "settle_seconds": 0.01257358305156231,
+      "replica_ready_seconds": []
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 2,
+      "settle_seconds": 3.8229162911884487,
+      "replica_ready_seconds": [
+        3.8229162911884487
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 3,
+      "settle_seconds": 3.827955916058272,
+      "replica_ready_seconds": [
+        3.827955916058272,
+        3.827955916058272
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 4,
+      "settle_seconds": 4.369198750238866,
+      "replica_ready_seconds": [
+        4.369198750238866,
+        4.369198750238866,
+        4.369198750238866
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 5,
+      "settle_seconds": 4.878517915960401,
+      "replica_ready_seconds": [
+        4.878517915960401,
+        4.878517915960401,
+        4.878517915960401,
+        4.878517915960401
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 6,
+      "settle_seconds": 4.798555292189121,
+      "replica_ready_seconds": [
+        4.798555292189121,
+        4.798555292189121,
+        4.798555292189121,
+        4.798555292189121,
+        4.798555292189121
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 7,
+      "settle_seconds": 5.009625083301216,
+      "replica_ready_seconds": [
+        4.5550995003432035,
+        4.899556250311434,
+        4.899556250311434,
+        4.899556250311434,
+        4.899556250311434,
+        5.009625083301216
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 8,
+      "settle_seconds": 5.771441499702632,
+      "replica_ready_seconds": [
+        5.771441499702632,
+        5.771441499702632,
+        5.771441499702632,
+        5.771441499702632,
+        5.771441499702632,
+        5.771441499702632,
+        5.771441499702632
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 9,
+      "settle_seconds": 6.385890957899392,
+      "replica_ready_seconds": [
+        6.385890957899392,
+        6.385890957899392,
+        6.385890957899392,
+        6.385890957899392,
+        6.385890957899392,
+        6.385890957899392,
+        6.385890957899392,
+        6.385890957899392
+      ]
+    },
+    {
+      "repeat": 0,
+      "from_workers": 1,
+      "to_workers": 10,
+      "settle_seconds": 7.873820125125349,
+      "replica_ready_seconds": [
+        6.828945249784738,
+        6.828945249784738,
+        6.828945249784738,
+        6.828945249784738,
+        6.828945249784738,
+        6.828945249784738,
+        6.828945249784738,
+        6.828945249784738,
+        7.873820125125349
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 10,
+      "settle_seconds": 7.061524999793619,
+      "replica_ready_seconds": [
+        6.614375749602914,
+        6.614375749602914,
+        6.614375749602914,
+        6.614375749602914,
+        6.614375749602914,
+        6.614375749602914,
+        6.614375749602914,
+        6.614375749602914,
+        7.061524999793619
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 9,
+      "settle_seconds": 6.024463417008519,
+      "replica_ready_seconds": [
+        5.914398542139679,
+        5.914398542139679,
+        5.914398542139679,
+        5.914398542139679,
+        5.914398542139679,
+        5.914398542139679,
+        5.914398542139679,
+        6.024463417008519
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 8,
+      "settle_seconds": 5.8412565416656435,
+      "replica_ready_seconds": [
+        5.619053291622549,
+        5.7274292088113725,
+        5.8412565416656435,
+        5.8412565416656435,
+        5.8412565416656435,
+        5.8412565416656435,
+        5.8412565416656435
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 7,
+      "settle_seconds": 4.8347922917455435,
+      "replica_ready_seconds": [
+        4.723649916704744,
+        4.723649916704744,
+        4.8347922917455435,
+        4.8347922917455435,
+        4.8347922917455435,
+        4.8347922917455435
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 6,
+      "settle_seconds": 3.9263771250844,
+      "replica_ready_seconds": [
+        3.703556042164564,
+        3.9263771250844,
+        3.9263771250844,
+        3.9263771250844,
+        3.9263771250844
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 5,
+      "settle_seconds": 3.9939163750968874,
+      "replica_ready_seconds": [
+        3.9939163750968874,
+        3.9939163750968874,
+        3.9939163750968874,
+        3.9939163750968874
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 4,
+      "settle_seconds": 3.751497665885836,
+      "replica_ready_seconds": [
+        3.534785082563758,
+        3.751497665885836,
+        3.751497665885836
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 3,
+      "settle_seconds": 3.517490291967988,
+      "replica_ready_seconds": [
+        3.517490291967988,
+        3.517490291967988
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 2,
+      "settle_seconds": 3.286257542204112,
+      "replica_ready_seconds": [
+        3.286257542204112
+      ]
+    },
+    {
+      "repeat": 1,
+      "from_workers": 1,
+      "to_workers": 1,
+      "settle_seconds": 0.01297462498769164,
+      "replica_ready_seconds": []
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 1,
+      "settle_seconds": 0.007676916196942329,
+      "replica_ready_seconds": []
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 2,
+      "settle_seconds": 3.1672865408472717,
+      "replica_ready_seconds": [
+        3.1672865408472717
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 3,
+      "settle_seconds": 3.295987249817699,
+      "replica_ready_seconds": [
+        3.295987249817699,
+        3.295987249817699
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 4,
+      "settle_seconds": 3.868954250123352,
+      "replica_ready_seconds": [
+        3.868954250123352,
+        3.868954250123352,
+        3.868954250123352
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 5,
+      "settle_seconds": 4.102570250164717,
+      "replica_ready_seconds": [
+        4.102570250164717,
+        4.102570250164717,
+        4.102570250164717,
+        4.102570250164717
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 6,
+      "settle_seconds": 5.178880915977061,
+      "replica_ready_seconds": [
+        5.068313124589622,
+        5.068313124589622,
+        5.068313124589622,
+        5.068313124589622,
+        5.178880915977061
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 7,
+      "settle_seconds": 5.398590791970491,
+      "replica_ready_seconds": [
+        5.398590791970491,
+        5.398590791970491,
+        5.398590791970491,
+        5.398590791970491,
+        5.398590791970491,
+        5.398590791970491
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 8,
+      "settle_seconds": 5.687815499957651,
+      "replica_ready_seconds": [
+        5.576776624657214,
+        5.576776624657214,
+        5.576776624657214,
+        5.576776624657214,
+        5.687815499957651,
+        5.687815499957651,
+        5.687815499957651
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 9,
+      "settle_seconds": 6.603158874902874,
+      "replica_ready_seconds": [
+        6.493845499586314,
+        6.603158874902874,
+        6.603158874902874,
+        6.603158874902874,
+        6.603158874902874,
+        6.603158874902874,
+        6.603158874902874,
+        6.603158874902874
+      ]
+    },
+    {
+      "repeat": 2,
+      "from_workers": 1,
+      "to_workers": 10,
+      "settle_seconds": 7.074084791820496,
+      "replica_ready_seconds": [
+        6.742609125096351,
+        6.742609125096351,
+        6.852724750060588,
+        6.852724750060588,
+        6.852724750060588,
+        6.852724750060588,
+        6.852724750060588,
+        6.852724750060588,
+        7.074084791820496
+      ]
+    }
+  ]
+}
