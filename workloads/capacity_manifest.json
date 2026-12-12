@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_directory": "archive/old_workloads_20261211/workloads",
+  "source_directory": "workloads/archive/old_workloads_20261211",
   "profile_directory": "results/rayserve_calibration/run_20261211_attached",
   "capacity_reference_workers": 6,
   "peak_demand_fps": 48.8,

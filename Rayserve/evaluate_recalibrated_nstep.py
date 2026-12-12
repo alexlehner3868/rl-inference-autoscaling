@@ -23,7 +23,7 @@ def main():
     parser.add_argument("--pilot", action="store_true")
     args = parser.parse_args()
     args.model = args.model.resolve()
-    workloads = sorted((ROOT / "workloads/test").glob("*.json"))
+    workloads = sorted((ROOT / "workloads/archive/old_workloads_20261211/test").glob("*.json"))
     if args.pilot:
         workloads = [p for p in workloads if p.stem in ("ramp_with_spikes_01", "ramp_with_spikes_02")]
     args.output.mkdir(parents=True, exist_ok=False)
@@ -37,7 +37,7 @@ def main():
                comparison="Original 3-step DQN is from the saved historical batch, not a same-day rerun. "
                           "This single-seed recalibration experiment is exploratory."))
     historical = {r["workload"]: r for r in csv.DictReader(
-        (ROOT / "archive/old_workloads_20261211/results/rayserve_live/test_comparison_20261210/comparison.csv").open())
+        (ROOT / "results/archive/old_workloads_20261211/rayserve_live/test_comparison_20261210/comparison.csv").open())
                   if r["controller"] == "dqn_nstep"}
     rows = []
     deploy(False)

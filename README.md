@@ -10,7 +10,7 @@ training and Ray Serve test commands. Training uses the measured service curve
 and startup distribution in the simulator; the held-out test runs on Ray Serve.
 
 Previous checkpoints, result sets and original workloads are preserved under
-[archive/old_workloads_20261211](archive/old_workloads_20261211). Their results use
+[results/archive/old_workloads_20261211](results/archive/old_workloads_20261211) and [workloads/archive/old_workloads_20261211](workloads/archive/old_workloads_20261211). Their results use
 the earlier workloads and should be kept separate from the new experiments.
 
 The current measured-timing training entry point supports vanilla and 3-step DQN.

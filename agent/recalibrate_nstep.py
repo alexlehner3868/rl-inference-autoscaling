@@ -121,7 +121,7 @@ def main():
                              normalized_observation=True, target_actions=True,
                              min_workers=args.min_workers, max_workers=args.max_workers,
                              initial_workers=args.initial_workers)
-    source_checkpoint = f"archive/old_workloads_20261211/results/models/updated_dqn/{args.variant}_seed1.zip"
+    source_checkpoint = f"results/archive/old_workloads_20261211/models/updated_dqn/{args.variant}_seed1.zip"
     original = DQN.load(ROOT / source_checkpoint, device="cpu")
     # Start fresh with the original optimizer/network hyperparameters. Workloads,
     # timings and the requested action range are recorded as experimental changes.

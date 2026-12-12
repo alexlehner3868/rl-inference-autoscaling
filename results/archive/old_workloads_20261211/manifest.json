@@ -3,337 +3,337 @@
   "moves": [
     {
       "source": "results/fixed_baseline",
-      "destination": "archive/old_workloads_20261211/results/fixed_baseline",
+      "destination": "results/archive/old_workloads_20261211/fixed_baseline",
       "files": 1203,
       "bytes": 42561508
     },
     {
       "source": "results/two_dqn_tuning",
-      "destination": "archive/old_workloads_20261211/results/two_dqn_tuning",
+      "destination": "results/archive/old_workloads_20261211/two_dqn_tuning",
       "files": 417,
       "bytes": 15777845
     },
     {
       "source": "results/analysis",
-      "destination": "archive/old_workloads_20261211/results/analysis",
+      "destination": "results/archive/old_workloads_20261211/analysis",
       "files": 23,
       "bytes": 4942934
     },
     {
       "source": "results/predictive_baseline",
-      "destination": "archive/old_workloads_20261211/results/predictive_baseline",
+      "destination": "results/archive/old_workloads_20261211/predictive_baseline",
       "files": 128,
       "bytes": 4652637
     },
     {
       "source": "results/benchmark_20261128_150601",
-      "destination": "archive/old_workloads_20261211/results/benchmark_20261128_150601",
+      "destination": "results/archive/old_workloads_20261211/benchmark_20261128_150601",
       "files": 2,
       "bytes": 72648
     },
     {
       "source": "results/ppo_test",
-      "destination": "archive/old_workloads_20261211/results/ppo_test",
+      "destination": "results/archive/old_workloads_20261211/ppo_test",
       "files": 1,
       "bytes": 3896
     },
     {
       "source": "results/ddpg_validation",
-      "destination": "archive/old_workloads_20261211/results/ddpg_validation",
+      "destination": "results/archive/old_workloads_20261211/ddpg_validation",
       "files": 6,
       "bytes": 25185
     },
     {
       "source": "results/models",
-      "destination": "archive/old_workloads_20261211/results/models",
+      "destination": "results/archive/old_workloads_20261211/models",
       "files": 74,
       "bytes": 16178881
     },
     {
       "source": "results/shared_objective",
-      "destination": "archive/old_workloads_20261211/results/shared_objective",
+      "destination": "results/archive/old_workloads_20261211/shared_objective",
       "files": 710,
       "bytes": 25807007
     },
     {
       "source": "results/ppo_validation",
-      "destination": "archive/old_workloads_20261211/results/ppo_validation",
+      "destination": "results/archive/old_workloads_20261211/ppo_validation",
       "files": 40,
       "bytes": 248100
     },
     {
       "source": "results/ppo_grid",
-      "destination": "archive/old_workloads_20261211/results/ppo_grid",
+      "destination": "results/archive/old_workloads_20261211/ppo_grid",
       "files": 96,
       "bytes": 5873404
     },
     {
       "source": "results/simulations",
-      "destination": "archive/old_workloads_20261211/results/simulations",
+      "destination": "results/archive/old_workloads_20261211/simulations",
       "files": 2,
       "bytes": 3750
     },
     {
       "source": "results/capacity_study",
-      "destination": "archive/old_workloads_20261211/results/capacity_study",
+      "destination": "results/archive/old_workloads_20261211/capacity_study",
       "files": 11,
       "bytes": 66955
     },
     {
       "source": "results/baseline_tuning",
-      "destination": "archive/old_workloads_20261211/results/baseline_tuning",
+      "destination": "results/archive/old_workloads_20261211/baseline_tuning",
       "files": 67,
       "bytes": 1562368
     },
     {
       "source": "results/quadratic_dqn",
-      "destination": "archive/old_workloads_20261211/results/quadratic_dqn",
+      "destination": "results/archive/old_workloads_20261211/quadratic_dqn",
       "files": 119,
       "bytes": 7526870
     },
     {
       "source": "results/queue_threshold",
-      "destination": "archive/old_workloads_20261211/results/queue_threshold",
+      "destination": "results/archive/old_workloads_20261211/queue_threshold",
       "files": 151,
       "bytes": 5762777
     },
     {
       "source": "results/queue_threshold_grid",
-      "destination": "archive/old_workloads_20261211/results/queue_threshold_grid",
+      "destination": "results/archive/old_workloads_20261211/queue_threshold_grid",
       "files": 9166,
       "bytes": 345422622
     },
     {
       "source": "results/dqn_validation",
-      "destination": "archive/old_workloads_20261211/results/dqn_validation",
+      "destination": "results/archive/old_workloads_20261211/dqn_validation",
       "files": 49,
       "bytes": 93107
     },
     {
       "source": "results/dueling_cooldown",
-      "destination": "archive/old_workloads_20261211/results/dueling_cooldown",
+      "destination": "results/archive/old_workloads_20261211/dueling_cooldown",
       "files": 15,
       "bytes": 485063
     },
     {
       "source": "results/ppo_longer",
-      "destination": "archive/old_workloads_20261211/results/ppo_longer",
+      "destination": "results/archive/old_workloads_20261211/ppo_longer",
       "files": 15,
       "bytes": 1103452
     },
     {
       "source": "results/recalibrated_nstep",
-      "destination": "archive/old_workloads_20261211/results/recalibrated_nstep",
+      "destination": "results/archive/old_workloads_20261211/recalibrated_nstep",
       "files": 7,
       "bytes": 119153
     },
     {
       "source": "results/rayserve_live/20261123_104627_410985",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261123_104627_410985",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261123_104627_410985",
       "files": 5,
       "bytes": 372973
     },
     {
       "source": "results/rayserve_live/test_comparison_20261210",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/test_comparison_20261210",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/test_comparison_20261210",
       "files": 808,
       "bytes": 83454903
     },
     {
       "source": "results/rayserve_live/deadline_preflight_20261205",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/deadline_preflight_20261205",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/deadline_preflight_20261205",
       "files": 14,
       "bytes": 218897
     },
     {
       "source": "results/rayserve_live/all20_KVRumL",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/all20_KVRumL",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/all20_KVRumL",
       "files": 1,
       "bytes": 907
     },
     {
       "source": "results/rayserve_live/ray_auto_all20_1UwCOw",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/ray_auto_all20_1UwCOw",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/ray_auto_all20_1UwCOw",
       "files": 100,
       "bytes": 8618256
     },
     {
       "source": "results/rayserve_live/tuned_midpoint_20261129_233023",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/tuned_midpoint_20261129_233023",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/tuned_midpoint_20261129_233023",
       "files": 7,
       "bytes": 397532
     },
     {
       "source": "results/rayserve_live/20261126_215424_229822",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_215424_229822",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_215424_229822",
       "files": 5,
       "bytes": 111697
     },
     {
       "source": "results/rayserve_live/overnight_tuning.log",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/overnight_tuning.log",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/overnight_tuning.log",
       "files": 1,
       "bytes": 409
     },
     {
       "source": "results/rayserve_live/all20_20261126_103531",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/all20_20261126_103531",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/all20_20261126_103531",
       "files": 1,
       "bytes": 717
     },
     {
       "source": "results/rayserve_live/quadratic_dqn_clean_20261208",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/quadratic_dqn_clean_20261208",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/quadratic_dqn_clean_20261208",
       "files": 40,
       "bytes": 3455972
     },
     {
       "source": "results/rayserve_live/fixed_quadratic_warm7_20261209",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/fixed_quadratic_warm7_20261209",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/fixed_quadratic_warm7_20261209",
       "files": 293,
       "bytes": 21197701
     },
     {
       "source": "results/rayserve_live/matched_deadlines_20261205",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/matched_deadlines_20261205",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/matched_deadlines_20261205",
       "files": 1837,
       "bytes": 166862588
     },
     {
       "source": "results/rayserve_live/20261126_223124_745947",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_223124_745947",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_223124_745947",
       "files": 5,
       "bytes": 113362
     },
     {
       "source": "results/rayserve_live/queue_predictive_two_dqn_20261129_234546",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/queue_predictive_two_dqn_20261129_234546",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/queue_predictive_two_dqn_20261129_234546",
       "files": 360,
       "bytes": 25741144
     },
     {
       "source": "results/rayserve_live/local_full_20261205",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/local_full_20261205",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/local_full_20261205",
       "files": 29,
       "bytes": 1706544
     },
     {
       "source": "results/rayserve_live/ray_auto_three_repeats_20261130_104223",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/ray_auto_three_repeats_20261130_104223",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/ray_auto_three_repeats_20261130_104223",
       "files": 360,
       "bytes": 26207933
     },
     {
       "source": "results/rayserve_live/queue_observation_preflight_20261205",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/queue_observation_preflight_20261205",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/queue_observation_preflight_20261205",
       "files": 15,
       "bytes": 229660
     },
     {
       "source": "results/rayserve_live/all20_1WAAJb",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/all20_1WAAJb",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/all20_1WAAJb",
       "files": 360,
       "bytes": 23692425
     },
     {
       "source": "results/rayserve_live/20261126_220031_374541",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_220031_374541",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_220031_374541",
       "files": 5,
       "bytes": 112462
     },
     {
       "source": "results/rayserve_live/20261126_222454_349834",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_222454_349834",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_222454_349834",
       "files": 5,
       "bytes": 112254
     },
     {
       "source": "results/rayserve_live/compiled_20261127_all20",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/compiled_20261127_all20",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/compiled_20261127_all20",
       "files": 2,
       "bytes": 22516
     },
     {
       "source": "results/rayserve_live/comparison.csv",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/comparison.csv",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/comparison.csv",
       "files": 1,
       "bytes": 255
     },
     {
       "source": "results/rayserve_live/20261123_103824_187811",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261123_103824_187811",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261123_103824_187811",
       "files": 5,
       "bytes": 98640
     },
     {
       "source": "results/rayserve_live/diagnostics_20261205",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/diagnostics_20261205",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/diagnostics_20261205",
       "files": 59,
       "bytes": 1482250
     },
     {
       "source": "results/rayserve_live/20261126_191738_616678",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_191738_616678",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_191738_616678",
       "files": 5,
       "bytes": 134703
     },
     {
       "source": "results/rayserve_live/preflight_20261205",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/preflight_20261205",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/preflight_20261205",
       "files": 5,
       "bytes": 63729
     },
     {
       "source": "results/rayserve_live/20261126_213125_520679",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_213125_520679",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_213125_520679",
       "files": 5,
       "bytes": 139222
     },
     {
       "source": "results/rayserve_live/ddpg_seed1_20261201_123407",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/ddpg_seed1_20261201_123407",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/ddpg_seed1_20261201_123407",
       "files": 120,
       "bytes": 8453729
     },
     {
       "source": "results/rayserve_live/all20_pFUPMW",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/all20_pFUPMW",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/all20_pFUPMW",
       "files": 360,
       "bytes": 25397362
     },
     {
       "source": "results/rayserve_live/20261126_221948_739024",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261126_221948_739024",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261126_221948_739024",
       "files": 5,
       "bytes": 112366
     },
     {
       "source": "results/rayserve_live/quadratic_dqn_restart_20261208",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/quadratic_dqn_restart_20261208",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/quadratic_dqn_restart_20261208",
       "files": 130,
       "bytes": 12140743
     },
     {
       "source": "results/rayserve_live/quadratic_dqn_20261207",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/quadratic_dqn_20261207",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/quadratic_dqn_20261207",
       "files": 135,
       "bytes": 11007865
     },
     {
       "source": "results/rayserve_live/20261123_103727_679016",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/20261123_103727_679016",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/20261123_103727_679016",
       "files": 5,
       "bytes": 97582
     },
     {
       "source": "results/rayserve_live/ppo_30k_seed2_20261201_094640",
-      "destination": "archive/old_workloads_20261211/results/rayserve_live/ppo_30k_seed2_20261201_094640",
+      "destination": "results/archive/old_workloads_20261211/rayserve_live/ppo_30k_seed2_20261201_094640",
       "files": 120,
       "bytes": 8595263
     },
     {
       "source": "workloads/archive/pre_capacity6_20261211",
-      "destination": "archive/old_workloads_20261211/workloads",
+      "destination": "workloads/archive/old_workloads_20261211",
       "files": 60,
       "bytes": 377022
     }
@@ -346,6 +346,10 @@
   ],
   "status": "complete",
   "copied_configuration": [
-    "results/calibration"
-  ]
+    {
+      "source": "results/calibration",
+      "destination": "results/archive/old_workloads_20261211/calibration"
+    }
+  ],
+  "legacy_generator": "workloads/archive/old_workloads_20261211/generate_legacy.py"
 }
