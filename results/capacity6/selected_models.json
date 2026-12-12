@@ -1,0 +1,47 @@
+{
+  "selection": "Highest total reward over the 20 simulator validation workloads; ties choose the lower training seed.",
+  "test_used_for_selection": false,
+  "calibration_sha256": "3a4da175f61f64fdb1dd30518b8015b94fa87618809e44802013192af426aa35",
+  "models": [
+    {
+      "model": "vanilla",
+      "seed": 0,
+      "model_path": "results/capacity6/vanilla_seed0/model.zip",
+      "model_sha256": "fd2486b2cdb65a9ed3221ea12c04dd0718c58289ff0ec847b67d5616bc50118a",
+      "simulator_validation_reward": 97153.85999985124,
+      "simulator_validation_on_time_percentage": 97.63805350489136
+    },
+    {
+      "model": "nstep",
+      "seed": 2,
+      "model_path": "results/capacity6/nstep_seed2/model.zip",
+      "model_sha256": "3b1cf57974a3155cb43f7660638131e4183ef1fd21f081293b51d4404700a726",
+      "simulator_validation_reward": 98927.99999985087,
+      "simulator_validation_on_time_percentage": 98.05531908955162
+    },
+    {
+      "model": "dueling_cooldown",
+      "seed": 0,
+      "model_path": "results/capacity6/dueling_cooldown_seed0/model.zip",
+      "model_sha256": "3d189c877014a4fa2a03804061c7da351a96246ec79b4b8b249141dcc2c4aad0",
+      "simulator_validation_reward": 88772.41499985871,
+      "simulator_validation_on_time_percentage": 95.56777425792316
+    },
+    {
+      "model": "two_dqn",
+      "seed": 2,
+      "model_path": "results/capacity6/two_dqn_seed2/model.zip",
+      "model_sha256": "ed85975622cf56f9ffcefc2e635494af52aab00cc459360e6000b221afbb2a69",
+      "simulator_validation_reward": 98093.5369998512,
+      "simulator_validation_on_time_percentage": 97.8571528252648
+    },
+    {
+      "model": "quadratic",
+      "seed": 1,
+      "model_path": "results/capacity6/quadratic_seed1/model.zip",
+      "model_sha256": "2022dc6a47906fe296659d38566a35344540023d5ccea6ef5a7393e560560ec9",
+      "simulator_validation_reward": 101128.0539998487,
+      "simulator_validation_on_time_percentage": 97.69875936754259
+    }
+  ]
+}

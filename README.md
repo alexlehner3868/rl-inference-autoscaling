@@ -54,3 +54,26 @@ The live evaluator restores PPO/DDPG/DQN, observation layout, worker targets and
 cooldown from checkpoint metadata. It starts each adaptive workload with one ready worker and
 reports frame-weighted on-time percentage and mean worker-seconds per workload.
 Recorded old-workload results remain separate from these new experiments.
+
+For our five-model, three-seed batch, select the highest simulator-validation
+reward seed per model before any live evaluation:
+
+```sh
+.venv/bin/python -m agent.select_capacity_models
+```
+
+The selected checkpoints and four baselines can then be tested together:
+
+```sh
+RAY_AUTH_MODE=disabled .venv/bin/python -m Rayserve.run_capacity6_comparison \
+  --output results/rayserve_live/capacity6_selected_test_20261212
+```
+
+This runs **test only**: 10 workloads for each of five selected models and four
+baselines, for 90 live runs. Simulator validation chooses seeds; Ray Serve does
+not run validation workloads. Adaptive controllers start with one ready worker
+and can choose 0–6. Fixed capacity starts and stays at six. The queue and predictive
+baselines use the shared measured capacity curve. Native Ray has minimum zero,
+initial one and maximum six; a fresh deployment applies that initial condition
+before each native workload. Add `--resume` only to continue a batch whose pinned
+inputs and settings are unchanged.

@@ -1,0 +1,126 @@
+{
+  "model": "nstep",
+  "seed": 1,
+  "steps": 61440,
+  "calibration_file": "results/calibration/simulator_parameters.json",
+  "calibration": {
+    "schema_version": 3,
+    "service_time_mean_seconds": 0.08241758241758242,
+    "service_time_std_seconds": 0.0021660678439104236,
+    "startup_mean_seconds": 5.437895070309578,
+    "startup_time_std_seconds": 1.1107194102667326,
+    "service_curve": [
+      {
+        "workers": 1,
+        "mean_seconds": 0.08241758241758242,
+        "std_seconds": 0.0021660678439104236,
+        "measured_throughput_fps": 12.133333333333333
+      },
+      {
+        "workers": 2,
+        "mean_seconds": 0.08486562942008487,
+        "std_seconds": 0.004934813751899858,
+        "measured_throughput_fps": 23.566666666666666
+      },
+      {
+        "workers": 3,
+        "mean_seconds": 0.09316770186335403,
+        "std_seconds": 0.009243804324205799,
+        "measured_throughput_fps": 32.2
+      },
+      {
+        "workers": 4,
+        "mean_seconds": 0.09852216748768472,
+        "std_seconds": 0.009994999647781683,
+        "measured_throughput_fps": 40.6
+      },
+      {
+        "workers": 5,
+        "mean_seconds": 0.111358574610245,
+        "std_seconds": 0.01797760956449255,
+        "measured_throughput_fps": 44.9
+      },
+      {
+        "workers": 6,
+        "mean_seconds": 0.12295081967213116,
+        "std_seconds": 0.02249618602340677,
+        "measured_throughput_fps": 48.8
+      },
+      {
+        "workers": 7,
+        "mean_seconds": 0.1360103626943005,
+        "std_seconds": 0.02388649786465377,
+        "measured_throughput_fps": 51.46666666666667
+      },
+      {
+        "workers": 8,
+        "mean_seconds": 0.15463917525773196,
+        "std_seconds": 0.03087852081650157,
+        "measured_throughput_fps": 51.733333333333334
+      },
+      {
+        "workers": 9,
+        "mean_seconds": 0.1748704663212435,
+        "std_seconds": 0.04011224031933175,
+        "measured_throughput_fps": 51.46666666666667
+      },
+      {
+        "workers": 10,
+        "mean_seconds": 0.1924310455420141,
+        "std_seconds": 0.04694382971332408,
+        "measured_throughput_fps": 51.96666666666667
+      }
+    ],
+    "profile_directory": "results/rayserve_calibration/run_20261211_attached",
+    "measurement_sha256": "06295e16e324807344027d00d7bc8f16a568aee1dea172b7deb4bf2ddb234a53",
+    "timing_model": "Service is sampled at dispatch using the estimated concurrent busy count. HTTP effective service includes deployed serving overhead. Startup is pooled scale-request-to-ready latency; it is not just model loading. In-flight frame durations are not rescaled when contention changes.",
+    "protocol": "capacity6_measured_start1_v2",
+    "worker_limits": {
+      "min": 0,
+      "max": 6,
+      "initial": 1
+    }
+  },
+  "calibration_sha256": "3a4da175f61f64fdb1dd30518b8015b94fa87618809e44802013192af426aa35",
+  "protocol": "capacity6_measured_start1_v2",
+  "min_workers": 0,
+  "max_workers": 6,
+  "initial_workers": 1,
+  "action_mode": "target_0_to_max",
+  "normalized_observation": true,
+  "service_noise_std_ms": 2.1660678439104237,
+  "startup_noise_std_seconds": 1.1107194102667326,
+  "training_workloads": {
+    "flash_crowds_01": "a1a5e12b29116ce42b4f4d3bec1b7b2d00108254d4ad528a94f7d567c669aead",
+    "flash_crowds_02": "ad7e1c3a6d2234d116a4766eab4c10e2994e105b53bcce4a548748de2a60da49",
+    "flash_crowds_03": "14a5040e0b40cf9a77af211982d8a39379ba588ba279fbdf2df1dfc6949e8bde",
+    "flash_crowds_04": "4c8cf2512c1f7f16f68473708ea3b0487c6b531f17538c9dba29280e032ffb5d",
+    "flash_crowds_05": "7117e74412c47d3af398f98a0fc0c5717dd302db870146238d296e56633ea852",
+    "flash_crowds_06": "d55f1d30eb1a35a62bca82da69ac2bcb9c8289a5905f070bc3e9265426717e43",
+    "mass_dropoff_01": "ace20b8ad6e8d49b207cfd43af879690dae9c781f2667c72574b64022da1a558",
+    "mass_dropoff_02": "0f6ba8a769e803fca5f828be737f197d5d23b158ec3175f9d92cb1f5817924e3",
+    "mass_dropoff_03": "c50b11ac38e2bcd2abb150721e5c9be0d724fea5ef0afb64895daa36c840ec65",
+    "mass_dropoff_04": "29b5c8da5b2686119c37655569324a8c6c9336dfd4aece7a003f08b73931a298",
+    "mass_dropoff_05": "7b85d0d58fb7b8758bcf9d1e7e1a0d41dcf1b89774d3a3b934ffd0943aba32cc",
+    "mass_dropoff_06": "04ac873da8d6c6694bcaf4e7e5c2eab3daba901a5fbc64329718a08a8239b027",
+    "mixed_churn_01": "3db1b70612f4d2ade8af1b1318f25ebd489ff1abd033d20e5acee1f039b7da97",
+    "mixed_churn_02": "0355d27d3e03ff180669cc228a169359993ba879e343a504336d629cca16e3d4",
+    "mixed_churn_03": "5fc873a865f4b902497617f9e525bcf9357d3988ee4d7da18400dd1b06bd74fc",
+    "mixed_churn_04": "67523261c8ff7b4626a1c3105c5b12a10ce59c9b7ae5c51550ca422b36c0f011",
+    "mixed_churn_05": "4976049d8b8f95be53f6e318e78c00e9637ab7a65e2289ad556af65b3d9b9400",
+    "mixed_churn_06": "f91f81be0744d6b86dacca385842cd2c1e917b91b7e1cb390718663f053a650c",
+    "multi_burst_01": "6a4e02e6458855841bcc47f21fcbd57f234e215c84d7882711a714c5de447f1f",
+    "multi_burst_02": "333d30edf713cd2974e599ed63cd79d99c6f63e1155881766bbbb9e5fec2f50a",
+    "multi_burst_03": "04876828844bfdb65b9f071b73681695cb2a1913f6131f4976a28eb2adcf193e",
+    "multi_burst_04": "2a4d86e6673198f6d9bdbd550cf34ed55bc9139fa3dd4d14f55344fc828f88c0",
+    "multi_burst_05": "3f13acda634f9c71e8c268212200b4cbe87610e797538522b53af3f360436888",
+    "multi_burst_06": "22af12c56497c54ba615d6cb3dd5958f72d83fde93346d879c34517c2a9c0411",
+    "ramp_with_spikes_01": "f028da700922e6f11db8dfd133639c87eb3ff73fc4b9cce0f81dbc0363f53925",
+    "ramp_with_spikes_02": "02db42ecc4119b9d56bef16a53716844d280713b3bde0a64c87d0fada3d16d05",
+    "ramp_with_spikes_03": "940af1a932c8dd3b6f36358f7e3bc46dd0fcc9cfa526dbe23e6ede5e0084c807",
+    "ramp_with_spikes_04": "0046d7dc6d963f43a83ba74f779eabd950c747ca6dc400be600642633eabc93f",
+    "ramp_with_spikes_05": "6ce7a69d33391fb3b1d7a45dbabd18716d07746e990d065e6a9c5e753f2c1ee8",
+    "ramp_with_spikes_06": "2f5ba197c043c600d82cd45f94e0b45fbc1ffbba203c7b853c0feb27eab6d871"
+  },
+  "test_used_for_selection": false
+}
