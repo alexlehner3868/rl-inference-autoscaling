@@ -202,9 +202,29 @@ def save_results(folder, summary, records, history, scaling):
 
 
 # Run the live workload with the selected controller.
+def initial_worker_count(controller, workers, initial_workers):
+    if controller == 'fixed':
+        return workers
+    return 1 if initial_workers is None else initial_workers
+
+
+def capacity_for_workers(workers, service_curve, fallback_service):
+    if workers <= 0:
+        return 0.0
+    return service_curve[workers] if service_curve else workers / fallback_service
+
+
+def workers_for_demand(demand, minimum, maximum, service_curve, fallback_service):
+    for count in range(minimum, maximum + 1):
+        if capacity_for_workers(count, service_curve, fallback_service) >= demand - 1e-9:
+            return count
+    return maximum
+
+
 def run_experiment(args, workload, images, model=None):
     args.model_observation = getattr(args, 'model_observation', None)
     args.min_workers = getattr(args, 'min_workers', 1)
+    args.service_curve = getattr(args, 'service_curve', {})
     args.scaling_cooldown_seconds = getattr(args, 'scaling_cooldown_seconds', 0.0)
     normalize_observation = None
     if args.controller in ('dqn', 'ppo', 'ddpg') and args.normalize_observation:
@@ -231,16 +251,20 @@ def run_experiment(args, workload, images, model=None):
         raise ValueError('No frames in this time range. Try a longer duration.')
 
     # Start each experiment from a known number of replicas.
-    initial_workers = (args.workers if args.controller == 'fixed'
-                       else getattr(args, 'initial_workers', None) or 1)
+    initial_workers = initial_worker_count(args.controller, args.workers,
+                                           getattr(args, 'initial_workers', None))
     if args.controller == 'ray_auto':
         status = get_workers(args.dashboard, require_external_scaler=False)
         configured_min = status['autoscaling_config'].get('min_replicas')
         configured_max = status['autoscaling_config'].get('max_replicas')
-        if (not isinstance(configured_min, int) or not 1 <= configured_min <= args.max_workers
+        if (not isinstance(configured_min, int) or not args.min_workers <= configured_min <= args.max_workers
                 or configured_max != args.max_workers):
-            raise RuntimeError(f'Ray Serve autoscaling range is {configured_min}–{configured_max}; 'f'expected 1–{args.max_workers}')
-        initial_workers = configured_min
+            raise RuntimeError(f'Ray Serve autoscaling range is {configured_min}–{configured_max}; 'f'expected {args.min_workers}–{args.max_workers}')
+        configured_initial = status['autoscaling_config'].get('initial_replicas')
+        configured_initial = configured_min if configured_initial is None else configured_initial
+        initial_workers = configured_initial if args.initial_workers is None else args.initial_workers
+        if not configured_min <= initial_workers <= args.max_workers:
+            raise RuntimeError('Initial replicas are outside the configured autoscaling range')
         status = wait_for_workers(initial_workers, args.dashboard, timeout=args.ready_timeout, require_external_scaler=False)
     else:
         get_workers(args.dashboard)
@@ -400,10 +424,10 @@ def run_experiment(args, workload, images, model=None):
                     if waiting >= args.add_threshold and target < args.max_workers:
                         action = 'add'
                         low_queue_steps = 0
-                    elif waiting <= args.remove_threshold and target > 1:
+                    elif waiting <= args.remove_threshold and target > args.min_workers:
                         all_ready = status['ready'] == target and status['starting'] == 0
                         service_seconds = sum(service_times[-100:]) / len(service_times[-100:]) if service_times else args.calibrated_service
-                        capacity_after_remove = (target - 1) / service_seconds
+                        capacity_after_remove = capacity_for_workers(target - 1, args.service_curve, service_seconds)
 
                         if all_ready and demand_fps <= capacity_after_remove:
                             low_queue_steps += 1
@@ -429,14 +453,15 @@ def run_experiment(args, workload, images, model=None):
                         slope, intercept = np.polyfit(times, list(predictive_demand), 1)
                         forecast_fps = max(0.0,float(intercept + slope * (times[-1] + args.calibrated_startup)),)
 
-                    forecast_target = max(1,min(args.max_workers,math.ceil(forecast_fps * args.calibrated_service - 1e-9)))
+                    forecast_target = workers_for_demand(forecast_fps, args.min_workers, args.max_workers,
+                                                         args.service_curve, args.calibrated_service)
 
                     if forecast_target > target and target < args.max_workers:
                         action = 'add'
                         predictive_low_steps = 0
                     elif (forecast_target < target and waiting == 0 and status['starting'] == 0):
                         predictive_low_steps += 1
-                        if (predictive_low_steps >= args.predictive_down_steps and status['ready'] > 1):
+                        if (predictive_low_steps >= args.predictive_down_steps and status['ready'] > args.min_workers):
                             action = 'remove'
                             predictive_low_steps = 0
                     else:
@@ -605,6 +630,8 @@ def main():
     parser.add_argument('--queue-size', type=int, default=queue_size)
     parser.add_argument('--deadline', type=float, default=deadline)
     parser.add_argument('--calibrated-service', type=float, default=SimulatorConfig.service_seconds)
+    parser.add_argument('--calibration-file', type=Path, default=None,
+                        help='Measured service curve used by queue and predictive baselines')
     parser.add_argument('--calibrated-startup', type=float, default=SimulatorConfig.startup_seconds)
     parser.add_argument('--forecast-window', type=int, default=10)
     parser.add_argument('--predictive-down-steps', type=int, default=5)
@@ -621,6 +648,13 @@ def main():
     parser.add_argument('--target-actions', action='store_true')
     parser.add_argument('--controller',choices=['fixed', 'queue', 'predictive', 'ray_auto', 'dqn', 'ppo', 'ddpg'],default='queue')
     args = parser.parse_args()
+    args.service_curve = {}
+    if args.calibration_file is not None:
+        calibration = json.loads(args.calibration_file.read_text())
+        args.service_curve = {int(row['workers']): row['measured_throughput_fps']
+                              for row in calibration['service_curve']}
+        args.calibrated_service = calibration['service_time_mean_seconds']
+        args.calibrated_startup = calibration['startup_mean_seconds']
     if (args.calibrated_service <= 0 or args.calibrated_startup <= 0 or args.forecast_window < 1 or args.predictive_down_steps < 1):
         parser.error('Invalid predictive settings')
     if args.ppo_target_actions or args.normalize_ppo_observation:
@@ -636,8 +670,6 @@ def main():
             parser.error('Initial workers must be between 1 and --max-workers')
         if args.controller == 'fixed' and args.initial_workers != args.workers:
             parser.error('Fixed initial workers must equal --workers')
-        if args.controller == 'ray_auto':
-            parser.error('Native Ray uses its configured minimum replicas for initialization')
     if args.queue_size < 1 or args.deadline <= 0 or args.duration < 0 or args.patience < 1 or args.request_timeout <= 0:
         parser.error('Invalid queue, deadline, duration, patience, or request timeout')
     if args.request_timeout < args.deadline:

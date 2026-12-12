@@ -69,10 +69,10 @@
   "profile_directory": "results/rayserve_calibration/run_20261211_attached",
   "measurement_sha256": "06295e16e324807344027d00d7bc8f16a568aee1dea172b7deb4bf2ddb234a53",
   "timing_model": "Service is sampled at dispatch using the estimated concurrent busy count. HTTP effective service includes deployed serving overhead. Startup is pooled scale-request-to-ready latency; it is not just model loading. In-flight frame durations are not rescaled when contention changes.",
-  "protocol": "capacity6_measured_v1",
+  "protocol": "capacity6_measured_start1_v2",
   "worker_limits": {
     "min": 0,
     "max": 6,
-    "initial": 0
+    "initial": 1
   }
 }

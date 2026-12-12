@@ -3,7 +3,7 @@
 The active workload dataset contains 60 five-minute traces labelled `regular`:
 30 training, 20 validation and 10 test. Demand ranges from zero to six units at
 8.133333 fps each, with a 48.8 fps peak based on measured six-worker throughput.
-All new model trainers choose worker targets from **0 through 6**, starting at zero.
+All new model trainers choose worker targets from **0 through 6**, starting with one ready worker.
 
 Every model uses the same `service_curve`, startup distribution and worker limits
 in [results/calibration/simulator_parameters.json](results/calibration/simulator_parameters.json).
@@ -51,6 +51,6 @@ RAY_AUTH_MODE=disabled .venv/bin/python -m Rayserve.evaluate_capacity_models \
 ```
 
 The live evaluator restores PPO/DDPG/DQN, observation layout, worker targets and
-cooldown from checkpoint metadata. It starts every workload with zero workers and
+cooldown from checkpoint metadata. It starts each adaptive workload with one ready worker and
 reports frame-weighted on-time percentage and mean worker-seconds per workload.
 Recorded old-workload results remain separate from these new experiments.

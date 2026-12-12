@@ -23,6 +23,7 @@ def main():
     metadata = json.loads(args.model.with_suffix(".json").read_text())
     if metadata["n_steps"] != 1 or metadata["action_mode"] != "target_0_to_max" or metadata["max_workers"] != 6:
         raise ValueError("Expected vanilla DQN with seven targets (0–6)")
+    initial_workers = metadata.get("initial_workers", 1)
     workloads = sorted((ROOT / "workloads/test").glob("*.json"))
     if len(workloads) != 10 or any(json.loads(p.read_text())["load_level"] != "regular" for p in workloads):
         raise ValueError("Expected ten regular test workloads")
@@ -31,7 +32,7 @@ def main():
     write_json(args.output / "manifest.json", dict(model=str(args.model.resolve()),
         model_sha256=hashlib.sha256(args.model.read_bytes()).hexdigest(), metadata=metadata,
         workload_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in workloads},
-        settings=dict(min_workers=0, max_workers=6, initial_workers=0, queue_size=50, deadline=1),
+        settings=dict(min_workers=0, max_workers=6, initial_workers=initial_workers, queue_size=50, deadline=1),
         caution="Single training seed and one live pass. Earlier results use different workloads "
                 "and cannot serve as a direct algorithm comparison."))
     rows = []
@@ -45,7 +46,7 @@ def main():
             folder = args.output / f"vanilla_{path.stem}"
             command = [sys.executable, "-m", "Rayserve.live_autoscale", "--controller", "dqn",
                 "--model", str(args.model.resolve()), "--workload", str(path), "--output", str(folder),
-                "--duration", "0", "--workers", "6", "--min-workers", "0", "--initial-workers", "0",
+                "--duration", "0", "--workers", "6", "--min-workers", "0", "--initial-workers", str(initial_workers),
                 "--max-workers", "6", "--queue-size", "50", "--deadline", "1", "--request-timeout", "4"]
             print(f"Starting {index+1}/10: {path.stem}", flush=True)
             with (args.output / "logs" / f"{path.stem}.log").open("w") as log:

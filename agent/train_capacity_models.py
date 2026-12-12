@@ -86,8 +86,8 @@ class Progress(BaseCallback):
 def train(name, output, *, steps=61440, seed=1):
     torch.set_num_threads(1)
     calibration = load_shared_calibration()
-    if calibration.get("worker_limits") != dict(min=0, max=6, initial=0):
-        raise ValueError("Shared capacity protocol must specify zero initial workers and targets 0–6")
+    if calibration.get("worker_limits") != dict(min=0, max=6, initial=1):
+        raise ValueError("Shared capacity protocol must specify one initially ready worker and targets 0–6")
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "simulator_parameters.json", calibration)

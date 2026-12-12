@@ -90,11 +90,13 @@ def main():
     parser.add_argument("--variant", choices=("vanilla", "nstep"), default="nstep")
     parser.add_argument("--min-workers", type=int, default=0)
     parser.add_argument("--max-workers", type=int, default=6)
-    parser.add_argument("--initial-workers", type=int, default=0)
+    parser.add_argument("--initial-workers", type=int, default=None)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     torch.set_num_threads(1)
     calibration = load_shared_calibration(args.calibration)
+    if args.initial_workers is None:
+        args.initial_workers = calibration.get('worker_limits', {}).get('initial', 1)
     if args.profile and measured_calibration(args.profile)["measurement_sha256"] != calibration["measurement_sha256"]:
         raise ValueError("Profile differs from the shared calibration")
     write_json(args.output / "simulator_parameters.json", calibration)

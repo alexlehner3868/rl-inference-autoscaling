@@ -22,7 +22,7 @@ def test_every_model_uses_identical_measured_timings_and_zero_to_six(name):
     observation, _ = env.reset(seed=21)
     base = env.unwrapped
     assert isinstance(base.simulator, MeasuredSimulator)
-    assert (base.min_workers, base.max_workers, base.initial_workers) == (0, 6, 0)
+    assert (base.min_workers, base.max_workers, base.initial_workers) == (0, 6, 1)
     assert base.simulator.service_curve[6]["measured_throughput_fps"] == pytest.approx(48.8)
     assert base.simulator.config.startup_seconds == calibration["startup_mean_seconds"]
     assert base.simulator.config.startup_time_std_seconds == calibration["startup_time_std_seconds"]
@@ -47,7 +47,7 @@ def test_existing_training_entry_points_also_use_the_shared_curve():
         env.reset(seed=1)
         base = env.unwrapped
         assert isinstance(base.simulator, MeasuredSimulator)
-        assert (base.min_workers, base.max_workers, base.initial_workers) == (0, 6, 0)
+        assert (base.min_workers, base.max_workers, base.initial_workers) == (0, 6, 1)
         assert base.action_space.n == 7
         env.close()
 
