@@ -4,6 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
+from agent.protocol import environment_metadata
+
 from stable_baselines3.common.env_checker import check_env
 
 from agent.dueling_dqn import DuelingDQNPolicy
@@ -45,7 +47,7 @@ def train_variant(
     output: Path,
     *,
     normalize_observation: bool = False,
-    target_actions: bool = False,
+    target_actions: bool = True,
     service_noise_std_ms: float | None = None,
 ):
     config = VARIANTS[variant]
@@ -105,6 +107,7 @@ def train_variant(
         "service_noise_std_ms": env.service_time_std_seconds * 1000,
         "startup_noise_std_seconds": env.startup_time_std_seconds,
         "max_workers": env.max_workers,
+        **environment_metadata(env),
     }
 
     metadata_path = output.with_suffix(
@@ -185,7 +188,7 @@ def main():
         default=None,
     )
     parser.add_argument('--normalize-observation', action='store_true')
-    parser.add_argument('--target-actions', action='store_true')
+    parser.add_argument('--target-actions', action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument('--service-noise-std-ms', type=float, default=None)
 
     args = parser.parse_args()

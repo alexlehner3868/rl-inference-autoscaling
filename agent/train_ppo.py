@@ -8,6 +8,7 @@ import json
 from agent.dqn_env import InferenceScalingEnv
 from agent.ppo_observation import NormalizedPPOEnv, TargetPPOEnv, TargetPPOHistoryEnv
 from agent.train_dqn import load_workloads, load_calibration
+from agent.protocol import environment_metadata
 
 root = Path(__file__).resolve().parent.parent
 default_output = root / 'results/models/ppo_autoscaler'
@@ -19,24 +20,28 @@ def model_base(output):
     return path.with_suffix('') if path.suffix == '.zip' else path
 
 
-def make_ppo_env(split, worker_cost, normalized, target_actions=False, service_noise_std_ms=None,
-                 calibration_dir=None, startup_noise_std_seconds=None, demand_history_steps=0):
+def make_ppo_env(split, worker_cost, normalized, target_actions=True, service_noise_std_ms=None,
+                 calibration_dir=None, startup_noise_std_seconds=None, demand_history_steps=0,
+                 calibration_override=None):
     if demand_history_steps < 0:
         raise ValueError('demand_history_steps must be nonnegative')
-    if calibration_dir is None:
+    if calibration_override is not None:
+        calibration = calibration_override
+    elif calibration_dir is None:
         calibration = load_calibration()
     else:
         folder = Path(calibration_dir)
         calibration = json.loads((folder / 'simulator_parameters.json').read_text())
-        summary = json.loads((folder / 'summary.json').read_text())
+        summary = json.loads((folder / 'summary.json').read_text()) if (folder / 'summary.json').exists() else {}
         if service_noise_std_ms is None:
             if 'service_time_std_seconds' in calibration:
                 service_noise_std_ms = calibration['service_time_std_seconds'] * 1000
             else:
                 service_noise_std_ms = summary['timings_ms']['service_ms']['std']
         if startup_noise_std_seconds is None:
-            startup_noise_std_seconds = calibration.get('startup_time_std_seconds',
-                                                        summary['startup_seconds']['std'])
+            startup_noise_std_seconds = calibration.get('startup_time_std_seconds')
+            if startup_noise_std_seconds is None:
+                startup_noise_std_seconds = summary['startup_seconds']['std']
     settings = dict(workloads=load_workloads(split), calibration=calibration,
                     worker_cost=worker_cost,
                     service_time_std_seconds=service_noise_std_ms / 1000 if service_noise_std_ms is not None else None,
@@ -52,7 +57,7 @@ def make_ppo_env(split, worker_cost, normalized, target_actions=False, service_n
     return InferenceScalingEnv(**settings)
 # Train PPO
 def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, normalize_observation=False,
-              target_actions=False, service_noise_std_ms=None, calibration_dir=None,
+              target_actions=True, service_noise_std_ms=None, calibration_dir=None,
               startup_noise_std_seconds=None, learning_rate=0.0003, n_steps=1024,
               demand_history_steps=0):
     
@@ -76,7 +81,7 @@ def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, nor
     base.parent.mkdir(parents=True, exist_ok=True)
     saved_path = Path(str(base) + '.zip')
     model.save(str(saved_path))
-    settings = {'worker_cost': worker_cost, 'timesteps': timesteps, 'seed': seed, 'max_workers': env.max_workers,
+    settings = {'algorithm': 'PPO', 'worker_cost': worker_cost, 'timesteps': timesteps, 'seed': seed, 'max_workers': env.max_workers,
                 'learning_rate': learning_rate, 'n_steps': n_steps, 'actual_timesteps': model.num_timesteps}
     settings['normalized_observation'] = normalize_observation or target_actions
     settings['action_mode'] = ('target_1_to_10' if target_actions else 'delta_3')
@@ -86,17 +91,21 @@ def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, nor
     settings['calibration_dir'] = str(Path(calibration_dir).resolve()) if calibration_dir is not None else None
     settings['service_mean_seconds'] = env.calibration['service_time_mean_seconds']
     settings['startup_mean_seconds'] = env.calibration['startup_mean_seconds']
+    settings.update(environment_metadata(env))
     with open(str(base) + '.json', 'w') as f:
         json.dump(settings, f, indent=2)
     env.close()
     print('Model saved:', saved_path)
     return model
 # Test the trained PPO model on every validation workload
-def validate_ppo(model, output, worker_cost=1, normalize_observation=False, target_actions=False,
+def validate_ppo(model, output, worker_cost=1, normalize_observation=False, target_actions=True,
                  service_noise_std_ms=None, calibration_dir=None, startup_noise_std_seconds=None,
                  validation_seeds=(0,), split='validation', demand_history_steps=0):
+    sidecar = Path(str(model_base(output)) + '.json')
+    calibration = json.loads(sidecar.read_text()).get('calibration') if sidecar.exists() else None
     env = make_ppo_env(split, worker_cost, normalize_observation, target_actions, service_noise_std_ms,
-                       calibration_dir, startup_noise_std_seconds, demand_history_steps)
+                       calibration_dir, startup_noise_std_seconds, demand_history_steps,
+                       calibration_override=calibration)
     workload_files = sorted((root / 'workloads' / split).glob('*.json'))
     all_results = []
     for i, file in enumerate(workload_files):
@@ -170,7 +179,7 @@ if __name__ == '__main__':
     parser.add_argument('--eval-only', action='store_true')
     parser.add_argument('--worker-cost', type=float, default=1.0)
     parser.add_argument('--normalize-observation', action='store_true')
-    parser.add_argument('--target-actions', action='store_true')
+    parser.add_argument('--target-actions', action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument('--demand-history-steps', type=int, default=0)
     parser.add_argument('--service-noise-std-ms', type=float, default=None)
     parser.add_argument('--startup-noise-std-seconds', type=float, default=None)
@@ -194,7 +203,7 @@ if __name__ == '__main__':
         metadata_file = Path(str(model_base(args.output)) + '.json')
         if metadata_file.exists():
             settings = json.loads(metadata_file.read_text())
-            args.target_actions = settings.get('action_mode') == 'target_1_to_10'
+            args.target_actions = settings.get('action_mode') in ('target_1_to_10', 'target_0_to_max')
             args.normalize_observation = settings.get('normalized_observation', False)
             args.service_noise_std_ms = settings.get('service_noise_std_ms')
             args.startup_noise_std_seconds = settings.get('startup_noise_std_seconds')
@@ -202,7 +211,8 @@ if __name__ == '__main__':
             args.worker_cost = settings.get('worker_cost', args.worker_cost)
             args.demand_history_steps = settings.get('demand_history_steps', 0)
         model = PPO.load(str(model_base(args.output)) + '.zip')
-        expected_actions = 10 if args.target_actions else 3
+        limits = load_calibration().get('worker_limits', dict(min=1, max=10))
+        expected_actions = limits['max'] - limits['min'] + 1 if args.target_actions else 3
         if model.action_space.n != expected_actions:
             parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
     else:

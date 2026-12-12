@@ -5,7 +5,7 @@ from stable_baselines3.dqn.policies import DQNPolicy, QNetwork
 
 
 class QuadraticQNetwork(QNetwork):
-    def __init__(self, *args, **kwargs):
+    def __init__(self, *args, worker_target_min=1, **kwargs):
         super().__init__(*args, **kwargs)
         # use 3 heads for quadratic fucntion
         del self.q_net
@@ -17,12 +17,11 @@ class QuadraticQNetwork(QNetwork):
         self.center = nn.Linear(128,1)
         self.curvature = nn.Linear(128,1)
 
-        self.register_buffer('worker_targets',torch.arange(1,self.action_space.n+1,dtype=torch.float32))
+        self.register_buffer('worker_targets',torch.arange(worker_target_min,worker_target_min+self.action_space.n,dtype=torch.float32))
 
     def forward(self, obs):
         z = self.encoder(self.extract_features(obs,self.features_extractor))
-        # Make sure the worker count is 1-10
-        center = 1 + (self.action_space.n-1)*torch.sigmoid(self.center(z))
+        center = self.worker_targets[0] + (self.action_space.n-1)*torch.sigmoid(self.center(z))
         # Calculate advantage baseed on curvature 
         advantage = -(F.softplus(self.curvature(z))+.01)*(self.worker_targets-center).square()
         # Center the advantages and add shared state val to get one Qval per count
@@ -30,6 +29,15 @@ class QuadraticQNetwork(QNetwork):
 
 
 class QuadraticDQNPolicy(DQNPolicy):
+    def __init__(self, *args, worker_target_min=1, **kwargs):
+        self.worker_target_min = worker_target_min
+        super().__init__(*args, **kwargs)
+
     def make_q_net(self):
         args = self._update_features_extractor(self.net_args,features_extractor=None)
-        return QuadraticQNetwork(**args).to(self.device)
+        return QuadraticQNetwork(**args, worker_target_min=self.worker_target_min).to(self.device)
+
+    def _get_constructor_parameters(self):
+        values = super()._get_constructor_parameters()
+        values['worker_target_min'] = self.worker_target_min
+        return values

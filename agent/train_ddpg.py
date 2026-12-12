@@ -14,15 +14,17 @@ from stable_baselines3.common.noise import NormalActionNoise
 
 from agent.dqn_env import InferenceScalingEnv
 from agent.train_dqn import ROOT, load_workloads
+from agent.protocol import environment_metadata
 
 
-def continuous_to_target(action, max_workers):
+def continuous_to_target(action, max_workers, min_workers=1):
     value = float(np.asarray(action, dtype=np.float32).reshape(-1)[0])
     if not np.isfinite(value):
         raise ValueError('DDPG action must be finite')
     value = float(np.clip(value, -1.0, 1.0))
     # The epsilon keeps values such as float32(-0.8) on their intended bin edge.
-    return min(max_workers, 1 + int(np.floor((value + 1.0) * max_workers / 2.0 + 1e-6)))
+    bins = max_workers - min_workers + 1
+    return min(max_workers, min_workers + int(np.floor((value + 1.0) * bins / 2.0 + 1e-6)))
 
 
 class ContinuousTargetEnv(gym.ActionWrapper):
@@ -31,17 +33,20 @@ class ContinuousTargetEnv(gym.ActionWrapper):
             raise ValueError('ContinuousTargetEnv requires target actions')
         super().__init__(env)
         self.max_workers = env.max_workers
+        self.min_workers = env.min_workers
         self.action_space = spaces.Box(
             low=-1.0, high=1.0, shape=(1,), dtype=np.float32
         )
 
     def action(self, action):
-        return continuous_to_target(action, self.max_workers) - 1
+        return continuous_to_target(action, self.max_workers, self.min_workers) - self.min_workers
 
 
 def make_ddpg_env(split, worker_cost, max_workers, calibration_dir,
                   service_noise_std_ms=None, startup_noise_std_seconds=None):
     calibration = json.loads((Path(calibration_dir) / 'simulator_parameters.json').read_text())
+    if calibration.get('worker_limits') and max_workers != calibration['worker_limits']['max']:
+        raise ValueError('DDPG worker limit must match the shared calibration')
     if service_noise_std_ms is None and 'service_time_std_seconds' in calibration:
         service_noise_std_ms = calibration['service_time_std_seconds'] * 1000
     if startup_noise_std_seconds is None:
@@ -99,8 +104,8 @@ def train_ddpg(args):
     sim = env.unwrapped
     settings = {
         'algorithm': 'DDPG',
-        'action_mode': 'continuous_target_1_to_max',
-        'action_mapping': 'target = min(max_workers, 1 + floor((clip(action, -1, 1) + 1) * max_workers / 2 + 1e-6))',
+        'action_mode': 'continuous_target_0_to_max' if sim.min_workers == 0 else 'continuous_target_1_to_max',
+        'action_mapping': 'target = min(max, min + floor((clip(action,-1,1)+1)*(max-min+1)/2+1e-6))',
         'normalized_observation': True,
         'max_workers': args.max_workers,
         'worker_cost': args.worker_cost,
@@ -118,6 +123,8 @@ def train_ddpg(args):
         'service_noise_std_ms': sim.service_time_std_seconds * 1000,
         'startup_noise_std_seconds': sim.startup_time_std_seconds,
     }
+    settings.update(environment_metadata(sim))
+    settings['action_mode'] = 'continuous_target_0_to_max' if sim.min_workers == 0 else 'continuous_target_1_to_max'
     Path(str(base) + '.json').write_text(json.dumps(settings, indent=2) + '\n')
     env.close()
     print('Model saved:', str(base) + '.zip')
@@ -138,7 +145,7 @@ def validate_ddpg(model, args, validation_seeds):
             done = False
             while not done:
                 action, _ = model.predict(obs, deterministic=True)
-                targets.append(continuous_to_target(action, args.max_workers))
+                targets.append(continuous_to_target(action, args.max_workers, env.unwrapped.min_workers))
                 obs, reward, terminated, truncated, info = env.step(action)
                 done = terminated or truncated
 
@@ -209,7 +216,7 @@ def main():
     parser.add_argument('--timesteps', type=int, default=30720)
     parser.add_argument('--seed', type=int, default=0)
     parser.add_argument('--worker-cost', type=float, default=1.0)
-    parser.add_argument('--max-workers', type=int, default=10)
+    parser.add_argument('--max-workers', type=int, default=6)
     parser.add_argument('--learning-rate', type=float, default=0.001)
     parser.add_argument('--buffer-size', type=int, default=50000)
     parser.add_argument('--learning-starts', type=int, default=1000)

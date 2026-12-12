@@ -36,7 +36,7 @@ METHODS = ("vanilla", "nstep", "dueling", "dueling_nstep", "two_dqn", "ppo")
 REWARD = dict(on_time_reward=1.0, failed_frame_penalty=2.0, worker_cost=1.0, scaling_penalty=0.25)
 NORMALIZE_OBSERVATION = True
 TARGET_ACTIONS = True
-SERVICE_NOISE_STD_MS = SimulatorConfig.service_time_std_seconds * 1000
+SERVICE_NOISE_STD_MS = load_calibration()["service_time_std_seconds"] * 1000
 
 
 def totals(rows, latencies):
@@ -117,7 +117,7 @@ def train_model(task):
     metadata_path = model_path.with_suffix(".json")
     metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
     metadata.update(method=method, seed=seed, total_timesteps=actual_steps, reward=REWARD,
-                    max_workers=SimulatorConfig.max_workers,
+                    max_workers=load_calibration()["worker_limits"]["max"],
                     simulator_configuration={**vars(SimulatorConfig()),
                                              'service_time_std_seconds': SERVICE_NOISE_STD_MS / 1000})
     metadata_path.write_text(json.dumps(metadata, indent=2) + "\n")
@@ -134,7 +134,7 @@ def tune_baseline(task):
     output, method = task
     torch.set_num_threads(1)
     if method == "fixed":
-        settings = [dict(method=method, workers=n) for n in range(1, SimulatorConfig.max_workers + 1)]
+        settings = [dict(method=method, workers=n) for n in range(0, load_calibration()["worker_limits"]["max"] + 1)]
     elif method == "predictive":
         settings = [dict(method=method, window=w, scale_down_steps=d)
                     for w, d in product((3, 5, 10), (1, 3, 5))]
@@ -214,13 +214,13 @@ def main():
     output = ROOT / "results" / "shared_objective" / datetime.now().strftime("run_%Y%m%d_%H%M%S_%f")
     output.mkdir(parents=True)
     (output / "experiment.json").write_text(json.dumps({
-        "reward": REWARD, "max_workers": SimulatorConfig.max_workers,
+        "reward": REWARD, "max_workers": load_calibration()["worker_limits"]["max"],
         "total_steps_per_run": TOTAL_STEPS, "seeds": SEEDS,
         "training_split": "train", "selection_split": "validation",
         "selection_metric": "total_reward", "test_workloads_used": False,
         "normalized_observation": NORMALIZE_OBSERVATION,
         "service_noise_std_ms": SERVICE_NOISE_STD_MS,
-        "startup_noise_std_seconds": SimulatorConfig.startup_time_std_seconds,
+        "startup_noise_std_seconds": load_calibration()["startup_time_std_seconds"],
         "observation_order": ["queue_length", "oldest_wait_seconds", "demand_fps",
                               "serving_workers", "starting_workers"],
         "actions": {i: f"target_{i + 1}" for i in range(SimulatorConfig.max_workers)} if TARGET_ACTIONS

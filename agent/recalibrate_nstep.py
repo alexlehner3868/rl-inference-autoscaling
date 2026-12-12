@@ -17,6 +17,7 @@ from Simulator.Simulator_queue import Simulator
 from agent.dqn_env import InferenceScalingEnv
 from agent.evaluate_dqn import evaluate_workload
 from agent.train_dqn import load_workloads
+from agent.protocol import CALIBRATION_FILE, environment_metadata, load_shared_calibration
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,35 +59,12 @@ def measured_calibration(profile):
                              "In-flight frame durations are not rescaled when contention changes.")
 
 
-class MeasuredSimulator(Simulator):
-    def __init__(self, config, seed, service_curve):
-        self.service_curve = {int(r["workers"]): r for r in service_curve}
-        super().__init__(config, seed=seed)
-
-    def _sample_service_ticks(self):
-        # Arrival records reserve a placeholder; actual service is sampled at dispatch.
-        return 1
-
-    def _service_ticks_for_dispatch(self, frame):
-        ready = sum(w["ready_at"] <= self.tick for w in self.workers)
-        assigned = sum(w["frame"] is not None for w in self.workers)
-        concurrency = max(1, min(ready, assigned + len(self.queue), 10))
-        settings = self.service_curve[concurrency]
-        seconds = self.random.gauss(settings["mean_seconds"], settings["std_seconds"])
-        return max(1, round(seconds / self.config.tick_seconds))
+from Simulator.measured_timing import MeasuredSimulator
 
 
 class MeasuredScalingEnv(InferenceScalingEnv):
-    def __init__(self, workloads, calibration, **kwargs):
-        kwargs["service_time_std_seconds"] = calibration["service_time_std_seconds"]
-        kwargs["startup_time_std_seconds"] = calibration["startup_time_std_seconds"]
-        super().__init__(workloads, calibration, **kwargs)
-
-    def reset(self, *, seed=None, options=None):
-        _, info = super().reset(seed=seed, options=options)
-        original = self.simulator
-        self.simulator = MeasuredSimulator(original.config, original.seed, self.calibration["service_curve"])
-        return self._get_observation(), info
+    """Backward-compatible name for the shared measured-timing environment."""
+    pass
 
 
 class Progress(BaseCallback):
@@ -104,18 +82,21 @@ class Progress(BaseCallback):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--profile", required=True, type=Path)
+    parser.add_argument("--profile", type=Path, help="Optional verification against the original sweep")
+    parser.add_argument("--calibration", type=Path, default=CALIBRATION_FILE)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--steps", type=int, default=61440)
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--variant", choices=("vanilla", "nstep"), default="nstep")
-    parser.add_argument("--min-workers", type=int, default=1)
-    parser.add_argument("--max-workers", type=int, default=10)
-    parser.add_argument("--initial-workers", type=int, default=1)
+    parser.add_argument("--min-workers", type=int, default=0)
+    parser.add_argument("--max-workers", type=int, default=6)
+    parser.add_argument("--initial-workers", type=int, default=0)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     torch.set_num_threads(1)
-    calibration = measured_calibration(args.profile)
+    calibration = load_shared_calibration(args.calibration)
+    if args.profile and measured_calibration(args.profile)["measurement_sha256"] != calibration["measurement_sha256"]:
+        raise ValueError("Profile differs from the shared calibration")
     write_json(args.output / "simulator_parameters.json", calibration)
     env = MeasuredScalingEnv(load_workloads("train"), calibration,
                              normalized_observation=True, target_actions=True,
@@ -149,15 +130,9 @@ def main():
     model_path = args.output / f"{args.variant}_recalibrated.zip"
     model.save(model_path)
     write_json(model_path.with_suffix(".json"), dict(variant=f"{args.variant}_recalibrated", n_steps=n_steps,
-               timesteps=model.num_timesteps, seed=args.seed, max_workers=args.max_workers,
-               min_workers=args.min_workers, initial_workers=args.initial_workers,
-               action_mode="target_0_to_max" if args.min_workers == 0 else "target_1_to_10", normalized_observation=True,
+               timesteps=model.num_timesteps, seed=args.seed,
                on_time_reward=1, failed_frame_penalty=2, worker_cost=1, scaling_penalty=.25,
-               service_noise_std_ms=calibration["service_time_std_seconds"] * 1000,
-               startup_noise_std_seconds=calibration["startup_time_std_seconds"],
-               calibration_file=str((args.output / "simulator_parameters.json").resolve().relative_to(ROOT))
-                    if args.output.resolve().is_relative_to(ROOT) else str((args.output / "simulator_parameters.json").resolve()),
-               simulator_class="agent.recalibrate_nstep.MeasuredScalingEnv"))
+               simulator_class="agent.dqn_env.InferenceScalingEnv", **environment_metadata(env)))
     rows = []
     for index, workload in enumerate(load_workloads("validation")):
         result = evaluate_workload(model, workload, calibration, controller="nstep_recalibrated",

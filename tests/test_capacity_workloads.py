@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from workloads.rescale import DEFAULT_SOURCE, ROOT, scale_schedule
+from workloads.generate import DEFAULT_SOURCE, ROOT, scale_schedule, regenerate
 
 
 def test_rescaling_preserves_boundaries_and_bounds_each_source_shape():
@@ -21,13 +21,12 @@ def test_rescaling_preserves_boundaries_and_bounds_each_source_shape():
                 assert not new["camera_ids"]
 
 
-def test_active_workloads_match_the_capacity_manifest():
-    import hashlib
-    manifest = json.loads((ROOT / "capacity_manifest.json").read_text())
+def test_regeneration_reproduces_all_active_workloads(tmp_path):
+    manifest = regenerate(output=tmp_path)
     assert manifest["counts"] == {"train": 30, "validation": 20, "test": 10}
     for record in manifest["files"]:
         path = ROOT / record["path"]
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == record["sha256"]
+        assert path.read_bytes() == (tmp_path / record["path"]).read_bytes()
         schedule = json.loads(path.read_text())
         assert schedule["load_level"] == "regular"
         assert schedule["peak_demand_fps"] == pytest.approx(48.8)

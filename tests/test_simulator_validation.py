@@ -115,13 +115,13 @@ def frame_accounting(sim):
     return accounted
 
 
-def test_default_means_match_calibration_and_spreads_are_larger():
+def test_legacy_simulator_defaults_still_match_the_archived_calibration():
     calibration = json.loads(
-        CALIBRATION_FILE.read_text()
+        (ROOT / 'results/archive/old_workloads_20261211/calibration/simulator_parameters.json').read_text()
     )
 
     config = SimulatorConfig()
-    summary = json.loads((ROOT / 'results' / 'calibration' / 'summary.json').read_text())
+    summary = json.loads((ROOT / 'results/archive/old_workloads_20261211/calibration/summary.json').read_text())
 
     assert config.service_seconds == pytest.approx(
         calibration[

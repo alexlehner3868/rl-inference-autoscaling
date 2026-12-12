@@ -27,7 +27,7 @@ STEPS_PER_NETWORK = (15000, 30000)
 SEEDS = (0, 1, 2, 3, 4)
 NORMALIZE_OBSERVATION = True
 TARGET_ACTIONS = True
-SERVICE_NOISE_STD_MS = SimulatorConfig.service_time_std_seconds * 1000
+SERVICE_NOISE_STD_MS = load_calibration()["service_time_std_seconds"] * 1000
 
 
 def summarize(settings, rows):
@@ -96,10 +96,10 @@ def run_configuration(task):
     name = f"cost_{cost:g}_steps_{steps}_seed_{seed}"
     model_path = output / "models" / f"{name}.zip"
     settings = {"worker_cost": cost, "steps_per_network": steps, "seed": seed,
-                "action_mode": "target_1_to_10" if TARGET_ACTIONS else "delta_3",
+                "action_mode": "target_0_to_max" if TARGET_ACTIONS else "delta_3",
                 "normalized_observation": NORMALIZE_OBSERVATION or TARGET_ACTIONS,
                 "service_noise_std_ms": SERVICE_NOISE_STD_MS,
-                "startup_noise_std_seconds": SimulatorConfig.startup_time_std_seconds}
+                "startup_noise_std_seconds": load_calibration()["startup_time_std_seconds"]}
     with (output / f"{name}.log").open("w") as log, redirect_stdout(log):
         train_two_dqn(2 * steps, seed, model_path, worker_cost=cost,
                       normalize_observation=NORMALIZE_OBSERVATION, target_actions=TARGET_ACTIONS,
@@ -131,11 +131,11 @@ def main():
         "worker_costs": WORKER_COSTS, "steps_per_network": STEPS_PER_NETWORK, "seeds": SEEDS,
         "evaluation_reward": {"on_time_reward": 1.0, "failed_frame_penalty": 2.0,
                               "worker_cost": 1.0, "scaling_penalty": 0.25},
-        "training_split": "train", "evaluation_split": "validation", "max_workers": SimulatorConfig.max_workers,
-        "action_mode": "target_1_to_10" if TARGET_ACTIONS else "delta_3",
+        "training_split": "train", "evaluation_split": "validation", "max_workers": load_calibration()["worker_limits"]["max"],
+        "action_mode": "target_0_to_max" if TARGET_ACTIONS else "delta_3",
         "normalized_observation": NORMALIZE_OBSERVATION or TARGET_ACTIONS,
         "service_noise_std_ms": SERVICE_NOISE_STD_MS,
-        "startup_noise_std_seconds": SimulatorConfig.startup_time_std_seconds,
+        "startup_noise_std_seconds": load_calibration()["startup_time_std_seconds"],
     }, indent=2) + "\n")
     tasks = [(output, steps, cost, seed) for steps, cost, seed in product(STEPS_PER_NETWORK, WORKER_COSTS, SEEDS)]
     summary, per_workload = [], []

@@ -18,11 +18,11 @@ MODEL_PATH = ROOT / "results" / "models" / "dqn_autoscaler_30k.zip"
 
 
 def evaluate_workload(model, workload, calibration, output=None, controller="dqn", *,
-                      action_selector=None, initial_workers=1, normalize_observation=False,
+                      action_selector=None, initial_workers=None, normalize_observation=False,
                       target_actions=False, service_noise_std_ms=None,
                       evaluation_seed=0,
                       scaling_cooldown_seconds=0.0, env_class=InferenceScalingEnv,
-                      min_workers=1, max_workers=SimulatorConfig.max_workers):
+                      min_workers=None, max_workers=SimulatorConfig.max_workers):
     # Use the checkpoint's environment so inference gets the same features as training.
     env = env_class(
         workloads=[workload],
@@ -133,8 +133,10 @@ def main():
         raise ValueError(f'Model has {model.action_space.n} actions but metadata expects {expected_actions}')
 
     workloads = load_workloads("validation")
-    calibration = (json.loads((ROOT / Path(metadata['calibration_file'])).read_text())
-                   if metadata.get('calibration_file') else load_calibration())
+    calibration = metadata.get('calibration')
+    if calibration is None:
+        calibration = (json.loads((ROOT / Path(metadata['calibration_file'])).read_text())
+                       if metadata.get('calibration_file') else load_calibration())
     output = ROOT / "results" / "dqn_validation" / f"{args.model.stem}_{datetime.now().strftime('%Y%m%d_%H%M%S_%f')}"
     output.mkdir(parents=True)
 

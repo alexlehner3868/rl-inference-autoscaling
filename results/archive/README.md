@@ -23,4 +23,4 @@ command explicitly loads the measured service curve instead.
 
 Earlier live-batch scripts now resolve their old checkpoints through this archive.
 Their worker limits and training protocols are historical. The current 0–6 worker
-entry points are documented in [the workload guide](../../workloads/README.md).
+entry points are documented in [the project guide](../../README.md).

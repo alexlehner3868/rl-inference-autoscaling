@@ -4,6 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
+from agent.protocol import environment_metadata
+
 from stable_baselines3 import DQN
 from stable_baselines3.common.env_checker import check_env
 
@@ -31,14 +33,8 @@ def load_workloads(split: str) -> list[dict]:
 
 
 def load_calibration() -> dict:
-    path = (
-        ROOT
-        / "results"
-        / "calibration"
-        / "simulator_parameters.json"
-    )
-
-    return json.loads(path.read_text())
+    from agent.protocol import load_shared_calibration
+    return load_shared_calibration()
 
 
 def make_env(
@@ -48,7 +44,7 @@ def make_env(
     worker_cost: float = 1.0,
     scaling_penalty: float = 0.25,
     normalize_observation: bool = False,
-    target_actions: bool = False,
+    target_actions: bool = True,
     service_noise_std_ms: float | None = None) -> InferenceScalingEnv:
     return InferenceScalingEnv(
         workloads=load_workloads(split),
@@ -91,7 +87,7 @@ def train_dqn(
     seed: int = 0,
     save_path: str | Path = DEFAULT_MODEL_PATH,
     normalize_observation: bool = False,
-    target_actions: bool = False,
+    target_actions: bool = True,
     service_noise_std_ms: float | None = None,
 ) -> DQN:
     env = make_env("train", normalize_observation=normalize_observation,
@@ -129,6 +125,7 @@ def train_dqn(
         'max_workers': env.max_workers,
         'seed': seed,
         'timesteps': total_timesteps,
+        **environment_metadata(env),
     }, indent=2) + '\n')
 
     env.close()
@@ -157,7 +154,7 @@ def main():
         default=DEFAULT_MODEL_PATH,
     )
     parser.add_argument('--normalize-observation', action='store_true')
-    parser.add_argument('--target-actions', action='store_true')
+    parser.add_argument('--target-actions', action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument('--service-noise-std-ms', type=float, default=None)
 
     args = parser.parse_args()

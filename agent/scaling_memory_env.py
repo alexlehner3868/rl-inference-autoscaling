@@ -40,7 +40,7 @@ class ScalingMemoryEnv(InferenceScalingEnv):
 
         if self.random_initial_workers:
             gym.Env.reset(self, seed=seed)
-            self.initial_workers = int(self.np_random.integers(1, 11))
+            self.initial_workers = int(self.np_random.integers(self.min_workers, self.max_workers + 1))
             seed = None  
         return super().reset(seed=seed, options=options)
 

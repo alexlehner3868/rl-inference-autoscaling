@@ -27,7 +27,7 @@ class InferenceScalingEnv(gym.Env):
         self,
         workloads: list[dict[str, Any]],
         calibration: dict[str, Any],
-        initial_workers: int = 1,
+        initial_workers: int | None = None,
         max_workers: int | None = SimulatorConfig.max_workers,
         deadline_seconds: float = 1.0,
         queue_capacity_frames: int = 50,
@@ -40,7 +40,7 @@ class InferenceScalingEnv(gym.Env):
         service_time_std_seconds: float | None = None,
         startup_time_std_seconds: float | None = None,
         scaling_cooldown_seconds: float = 0.0,
-        min_workers: int = 1,
+        min_workers: int | None = None,
     ):
         super().__init__()
 
@@ -49,6 +49,11 @@ class InferenceScalingEnv(gym.Env):
 
         self.workloads = workloads
         self.calibration = calibration
+        limits = calibration.get("worker_limits", {})
+        initial_workers = limits.get("initial", 1) if initial_workers is None else initial_workers
+        min_workers = limits.get("min", 1) if min_workers is None else min_workers
+        if limits:
+            max_workers = limits["max"] if max_workers is None else min(max_workers, limits["max"])
         self.initial_workers = initial_workers
         self.max_workers = max_workers
         self.min_workers = min_workers
@@ -68,9 +73,9 @@ class InferenceScalingEnv(gym.Env):
         self.scaling_cooldown_seconds = scaling_cooldown_seconds
         # Allow an immediate first decision; later changes start the cooldown timer.
         self.last_scaling_seconds = -float('inf')
-        self.service_time_std_seconds = (SimulatorConfig.service_time_std_seconds if service_time_std_seconds is None
+        self.service_time_std_seconds = (calibration.get("service_time_std_seconds", SimulatorConfig.service_time_std_seconds) if service_time_std_seconds is None
                                          else service_time_std_seconds)
-        self.startup_time_std_seconds = (SimulatorConfig.startup_time_std_seconds if startup_time_std_seconds is None
+        self.startup_time_std_seconds = (calibration.get("startup_time_std_seconds", SimulatorConfig.startup_time_std_seconds) if startup_time_std_seconds is None
                                          else startup_time_std_seconds)
 
         if target_actions and max_workers is None:
@@ -134,7 +139,11 @@ class InferenceScalingEnv(gym.Env):
         )
 
         noise_seed = int(self.np_random.integers(2**32)) if (self.service_time_std_seconds or self.startup_time_std_seconds) else None
-        self.simulator = Simulator(config, seed=noise_seed)
+        if self.calibration.get("service_curve"):
+            from Simulator.measured_timing import MeasuredSimulator
+            self.simulator = MeasuredSimulator(config, noise_seed, self.calibration["service_curve"])
+        else:
+            self.simulator = Simulator(config, seed=noise_seed)
 
         return self._get_observation(), {
             "workload": self.workload.get("name", "unknown"),

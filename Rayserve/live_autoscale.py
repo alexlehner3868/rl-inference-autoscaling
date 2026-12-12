@@ -459,7 +459,7 @@ def run_experiment(args, workload, images, model=None):
 
 
                     if args.controller == 'ddpg':
-                        desired_target = continuous_to_target(selected, args.max_workers)
+                        desired_target = continuous_to_target(selected, args.max_workers, args.min_workers)
                         action = 'set_target'
                     elif args.target_actions:
                         # Convert the selected action index into the desired total worker count.
@@ -489,7 +489,7 @@ def run_experiment(args, workload, images, model=None):
                     else:
                         blocked += 1
                 elif action == 'remove':
-                    if target > 1 and status['ready'] > 1:
+                    if target > args.min_workers and status['ready'] > args.min_workers:
                         target -= 1
                         set_workers(target, args.dashboard)
                     else:
@@ -572,7 +572,7 @@ def run_experiment(args, workload, images, model=None):
         'http_concurrency_limit': pool_workers,
         'queue_capacity_frames': args.queue_size,
         'max_workers': args.max_workers, 'initial_replicas': initial_workers,
-        'action_mode': ('continuous_target_1_to_max' if args.controller == 'ddpg' else
+        'action_mode': (('continuous_target_0_to_max' if args.min_workers == 0 else 'continuous_target_1_to_max') if args.controller == 'ddpg' else
                         (('target_0_to_max' if args.min_workers == 0 else 'target_1_to_10') if args.target_actions else 'delta_3')
                         if args.controller in ('dqn', 'ppo') else None),
         'normalized_observation': args.normalize_observation if args.controller in ('dqn', 'ppo', 'ddpg') else None,
@@ -672,10 +672,12 @@ def main():
             if args.model_observation == 'scaling_memory_8_v1' and args.controller != 'dqn':
                 parser.error('The eight-feature quadratic model requires --controller dqn')
             if args.controller == 'ddpg':
-                if metadata.get('algorithm') != 'DDPG' or action_mode != 'continuous_target_1_to_max':
+                if metadata.get('algorithm') != 'DDPG' or action_mode not in ('continuous_target_1_to_max', 'continuous_target_0_to_max'):
                     parser.error('DDPG model metadata has the wrong algorithm or action mode')
                 if metadata.get('max_workers') != args.max_workers:
                     parser.error(f'DDPG checkpoint requires --max-workers {metadata.get("max_workers")}')
+                if metadata.get('min_workers', 1) != args.min_workers:
+                    parser.error(f'DDPG checkpoint requires --min-workers {metadata.get("min_workers", 1)}')
             else:
                 if action_mode not in (None, 'delta_3', 'target_1_to_10', 'target_0_to_max'):
                     parser.error(f'Unknown model action mode: {action_mode}')
