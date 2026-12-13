@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "initial_ready": 1,
+  "idle_zero_verified": true,
+  "wake_from_zero_verified": true,
+  "maximum_target": 6,
+  "final_state": {
+    "ready": 1,
+    "starting": 0,
+    "allocated": 1,
+    "target": 1,
+    "autoscaling_config": {
+      "min_replicas": 0,
+      "initial_replicas": 1,
+      "max_replicas": 6,
+      "target_ongoing_requests": 1.0,
+      "metrics_interval_s": 1.0,
+      "look_back_period_s": 5.0,
+      "smoothing_factor": 1.0,
+      "upscale_smoothing_factor": null,
+      "downscale_smoothing_factor": null,
+      "upscaling_factor": null,
+      "downscaling_factor": null,
+      "downscale_delay_s": 20.0,
+      "downscale_to_zero_delay_s": null,
+      "upscale_delay_s": 0.0,
+      "aggregation_function": "mean",
+      "policy": {
+        "policy_function": "ray.serve.autoscaling_policy:default_autoscaling_policy",
+        "policy_kwargs": {}
+      }
+    }
+  }
+}

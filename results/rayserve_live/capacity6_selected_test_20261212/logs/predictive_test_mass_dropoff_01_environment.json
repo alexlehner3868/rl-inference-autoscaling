@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 21.0,
+  "available_memory_bytes": 5206687744,
+  "busiest_processes": [
+    {
+      "pid": 69647,
+      "name": "icloudmailagent",
+      "cpu_percent": 79.3
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 5.3
+    },
+    {
+      "pid": 51142,
+      "name": "Python",
+      "cpu_percent": 3.9
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 2.9
+    },
+    {
+      "pid": 50989,
+      "name": "gcs_server",
+      "cpu_percent": 2.6
+    }
+  ]
+}

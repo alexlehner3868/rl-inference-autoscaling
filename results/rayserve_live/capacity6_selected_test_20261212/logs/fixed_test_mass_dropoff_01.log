@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 9326
+
+Validation Summary
+On-time: 100.0 %
+On-time frames: 9326 / 9326
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 6.0
+Total reward: 7526.0
+Average ready workers: 6.0
+Dropped (full/deadline): 0 / 0
+Scaling changes: 0
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/fixed/test/mass_dropoff_01

@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 13.6,
+  "available_memory_bytes": 5316296704,
+  "busiest_processes": [
+    {
+      "pid": 87033,
+      "name": "mobileassetd",
+      "cpu_percent": 12.3
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 3.8
+    },
+    {
+      "pid": 51142,
+      "name": "Python",
+      "cpu_percent": 3.8
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 3.1
+    },
+    {
+      "pid": 50989,
+      "name": "gcs_server",
+      "cpu_percent": 2.9
+    }
+  ]
+}

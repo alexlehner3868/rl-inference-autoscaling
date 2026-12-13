@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 18.7,
+  "available_memory_bytes": 4954456064,
+  "busiest_processes": [
+    {
+      "pid": 19803,
+      "name": "Google Chrome",
+      "cpu_percent": 4.8
+    },
+    {
+      "pid": 51010,
+      "name": "Python",
+      "cpu_percent": 4.6
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 4.4
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 3.2
+    },
+    {
+      "pid": 79739,
+      "name": "Python",
+      "cpu_percent": 3.2
+    }
+  ]
+}

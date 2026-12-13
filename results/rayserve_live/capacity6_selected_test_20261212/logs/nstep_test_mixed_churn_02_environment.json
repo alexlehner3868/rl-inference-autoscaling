@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 43.8,
+  "available_memory_bytes": 5092966400,
+  "busiest_processes": [
+    {
+      "pid": 16381,
+      "name": "calaccessd",
+      "cpu_percent": 55.2
+    },
+    {
+      "pid": 16354,
+      "name": "siriinferenced",
+      "cpu_percent": 9.8
+    },
+    {
+      "pid": 56381,
+      "name": "diagnosticd",
+      "cpu_percent": 3.2
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 3.1
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 2.8
+    }
+  ]
+}

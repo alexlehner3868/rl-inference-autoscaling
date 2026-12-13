@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 18.9,
+  "available_memory_bytes": 4884086784,
+  "busiest_processes": [
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 8.0
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 4.0
+    },
+    {
+      "pid": 51142,
+      "name": "Python",
+      "cpu_percent": 2.8
+    },
+    {
+      "pid": 61331,
+      "name": "WhatsApp",
+      "cpu_percent": 2.6
+    },
+    {
+      "pid": 50989,
+      "name": "gcs_server",
+      "cpu_percent": 2.4
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 16.7,
+  "available_memory_bytes": 4911382528,
+  "busiest_processes": [
+    {
+      "pid": 28271,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 13.2
+    },
+    {
+      "pid": 28334,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 7.2
+    },
+    {
+      "pid": 98010,
+      "name": "Code Helper (Renderer)",
+      "cpu_percent": 3.6
+    },
+    {
+      "pid": 5986,
+      "name": "WhatsApp",
+      "cpu_percent": 3.1
+    },
+    {
+      "pid": 51142,
+      "name": "Python",
+      "cpu_percent": 3.0
+    }
+  ]
+}

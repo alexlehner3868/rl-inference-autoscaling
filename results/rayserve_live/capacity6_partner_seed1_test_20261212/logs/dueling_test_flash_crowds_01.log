@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 7012
+
+Validation Summary
+On-time: 98.42 %
+On-time frames: 6901 / 7012
+Completed late: 1
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 3.99
+Total reward: 5479.28
+Average ready workers: 3.94
+Dropped (full/deadline): 1 / 109
+Scaling changes: 5
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/dueling/test/flash_crowds_01

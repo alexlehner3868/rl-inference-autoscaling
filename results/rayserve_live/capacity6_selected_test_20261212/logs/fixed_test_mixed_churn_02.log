@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 6405
+
+Validation Summary
+On-time: 95.63 %
+On-time frames: 6125 / 6405
+Completed late: 8
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 6.0
+Total reward: 3765.0
+Average ready workers: 6.0
+Dropped (full/deadline): 0 / 272
+Scaling changes: 0
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/fixed/test/mixed_churn_02

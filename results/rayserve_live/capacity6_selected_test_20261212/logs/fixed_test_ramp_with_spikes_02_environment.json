@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 23.1,
+  "available_memory_bytes": 5086445568,
+  "busiest_processes": [
+    {
+      "pid": 62255,
+      "name": "healthappd",
+      "cpu_percent": 40.6
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 8.1
+    },
+    {
+      "pid": 56381,
+      "name": "diagnosticd",
+      "cpu_percent": 7.9
+    },
+    {
+      "pid": 51142,
+      "name": "Python",
+      "cpu_percent": 4.1
+    },
+    {
+      "pid": 61331,
+      "name": "WhatsApp",
+      "cpu_percent": 3.5
+    }
+  ]
+}

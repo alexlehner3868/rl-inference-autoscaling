@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 17.6,
+  "available_memory_bytes": 5027168256,
+  "busiest_processes": [
+    {
+      "pid": 57482,
+      "name": "com.apple.MapKit.SnapshotService",
+      "cpu_percent": 13.9
+    },
+    {
+      "pid": 56381,
+      "name": "diagnosticd",
+      "cpu_percent": 4.4
+    },
+    {
+      "pid": 79739,
+      "name": "Python",
+      "cpu_percent": 3.6
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 3.1
+    },
+    {
+      "pid": 64429,
+      "name": "GeneralMapsWidget",
+      "cpu_percent": 2.8
+    }
+  ]
+}

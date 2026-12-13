@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 28.6,
+  "available_memory_bytes": 5228380160,
+  "busiest_processes": [
+    {
+      "pid": 17411,
+      "name": "spotlightknowledged",
+      "cpu_percent": 77.2
+    },
+    {
+      "pid": 23184,
+      "name": "mediaanalysisd",
+      "cpu_percent": 10.9
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 7.9
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 3.7
+    },
+    {
+      "pid": 23165,
+      "name": "replicatord",
+      "cpu_percent": 3.5
+    }
+  ]
+}

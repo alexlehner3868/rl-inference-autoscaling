@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 20.7,
+  "available_memory_bytes": 4891344896,
+  "busiest_processes": [
+    {
+      "pid": 636,
+      "name": "loginwindow",
+      "cpu_percent": 15.3
+    },
+    {
+      "pid": 51010,
+      "name": "Python",
+      "cpu_percent": 7.1
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 5.4
+    },
+    {
+      "pid": 79739,
+      "name": "Python",
+      "cpu_percent": 3.8
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 3.4
+    }
+  ]
+}

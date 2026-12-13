@@ -1,0 +1,185 @@
+{
+  "plan": {
+    "methods": [
+      {
+        "name": "vanilla",
+        "controller": "dqn",
+        "seed": 0,
+        "model_path": "results/capacity6/vanilla_seed0/model.zip",
+        "model_sha256": "fd2486b2cdb65a9ed3221ea12c04dd0718c58289ff0ec847b67d5616bc50118a",
+        "initial_workers": 1
+      },
+      {
+        "name": "nstep",
+        "controller": "dqn",
+        "seed": 2,
+        "model_path": "results/capacity6/nstep_seed2/model.zip",
+        "model_sha256": "3b1cf57974a3155cb43f7660638131e4183ef1fd21f081293b51d4404700a726",
+        "initial_workers": 1
+      },
+      {
+        "name": "dueling_cooldown",
+        "controller": "dqn",
+        "seed": 0,
+        "model_path": "results/capacity6/dueling_cooldown_seed0/model.zip",
+        "model_sha256": "3d189c877014a4fa2a03804061c7da351a96246ec79b4b8b249141dcc2c4aad0",
+        "initial_workers": 1
+      },
+      {
+        "name": "two_dqn",
+        "controller": "dqn",
+        "seed": 2,
+        "model_path": "results/capacity6/two_dqn_seed2/model.zip",
+        "model_sha256": "ed85975622cf56f9ffcefc2e635494af52aab00cc459360e6000b221afbb2a69",
+        "initial_workers": 1
+      },
+      {
+        "name": "quadratic",
+        "controller": "dqn",
+        "seed": 1,
+        "model_path": "results/capacity6/quadratic_seed1/model.zip",
+        "model_sha256": "2022dc6a47906fe296659d38566a35344540023d5ccea6ef5a7393e560560ec9",
+        "initial_workers": 1
+      },
+      {
+        "name": "fixed",
+        "controller": "fixed",
+        "seed": null,
+        "model_path": null,
+        "model_sha256": null,
+        "initial_workers": 6
+      },
+      {
+        "name": "queue",
+        "controller": "queue",
+        "seed": null,
+        "model_path": null,
+        "model_sha256": null,
+        "initial_workers": 1
+      },
+      {
+        "name": "predictive",
+        "controller": "predictive",
+        "seed": null,
+        "model_path": null,
+        "model_sha256": null,
+        "initial_workers": 1
+      },
+      {
+        "name": "ray_auto",
+        "controller": "ray_auto",
+        "seed": null,
+        "model_path": null,
+        "model_sha256": null,
+        "initial_workers": 1
+      }
+    ],
+    "settings": [
+      "--duration",
+      "0",
+      "--workers",
+      "6",
+      "--min-workers",
+      "0",
+      "--max-workers",
+      "6",
+      "--queue-size",
+      "50",
+      "--deadline",
+      "1",
+      "--request-timeout",
+      "4",
+      "--add-threshold",
+      "3",
+      "--remove-threshold",
+      "1",
+      "--patience",
+      "10",
+      "--forecast-window",
+      "5",
+      "--predictive-down-steps",
+      "5",
+      "--calibration-file",
+      "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/calibration/simulator_parameters.json"
+    ],
+    "input_sha256": {
+      "results/calibration/simulator_parameters.json": "8f39ca1c66cae766a121078713c648af8291103198ba57e04caf28a4e95149cb",
+      "Rayserve/live_autoscale.py": "0601c1064ce4eae35d9eccfcf2cf0959b535c58d1d898d1eb1b720a87324eb44",
+      "Rayserve/serve_yolo.py": "0e64bc1c281372771b84f19a1332072f1b1ca275b5978a6892d9471406651f36",
+      "Rayserve/serve_config.yaml": "86d8140aa0237ef78d309430af394a173d0459b85e7f63e479a1b0f9af4fd825",
+      "Rayserve/serve_autoscaling_capacity6.yaml": "25722a1db69a8332832e9c7dfd9271f5812c4d6d7bba3aa36cdca6524e29bfd3",
+      "TrafficCamData/Dataset_A/cam_1.mp4": "391d9a32dad1d047cbb5538f180415386d81eee508db2d4cf64d538bc40874b8",
+      "yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "workloads/test/flash_crowds_01.json": "85a03e1e606c2925631f7fff0e0e66438d68c422e90f85f4c0b9d354bc22822f",
+      "workloads/test/flash_crowds_02.json": "74a7fdd3e20c10c055831864d5d0a99a309a6074bf8c0316791d55ea922e2000",
+      "workloads/test/mass_dropoff_01.json": "aaa907d87bc6249f8efa0e1ed3c4d5df43fc2f65505606e1da4f52d6267c25fe",
+      "workloads/test/mass_dropoff_02.json": "a89bb5c1dddb07c3c88d86c8d4136c508e736c94f9e04ccd9388c9698e447a05",
+      "workloads/test/mixed_churn_01.json": "220f2bb6ca88d46b19ed32b275fc658244b01a130884a62f57919fd7e415e370",
+      "workloads/test/mixed_churn_02.json": "900373f2e28d00723a6f65e56bc7f498b9e322450b89feb809bae914ec08bc27",
+      "workloads/test/multi_burst_01.json": "a5c184eb68c1400f2e7266d9f922c99646b1d2e07b3bd225b6c819704c4ed6b5",
+      "workloads/test/multi_burst_02.json": "89986ee873d3575fc1146afa8944b3c39cb01cb3b4c0e3454ac187d0c6b31ba5",
+      "workloads/test/ramp_with_spikes_01.json": "13cb76793e290bcad04d4f6cabf2a261f1283df908b34bf748ce39406cc2194f",
+      "workloads/test/ramp_with_spikes_02.json": "b3be789cec8161a11df509d1b1444706f6bae6ebb66dca822dfc95441dc22256",
+      "results/capacity6/vanilla_seed0/model.zip": "fd2486b2cdb65a9ed3221ea12c04dd0718c58289ff0ec847b67d5616bc50118a",
+      "results/capacity6/nstep_seed2/model.zip": "3b1cf57974a3155cb43f7660638131e4183ef1fd21f081293b51d4404700a726",
+      "results/capacity6/dueling_cooldown_seed0/model.zip": "3d189c877014a4fa2a03804061c7da351a96246ec79b4b8b249141dcc2c4aad0",
+      "results/capacity6/two_dqn_seed2/model.zip": "ed85975622cf56f9ffcefc2e635494af52aab00cc459360e6000b221afbb2a69",
+      "results/capacity6/quadratic_seed1/model.zip": "2022dc6a47906fe296659d38566a35344540023d5ccea6ef5a7393e560560ec9",
+      "results/capacity6/vanilla_seed0/model.json": "9fd9ec3463e971055f7121c00678a10e7d07699137da0e20e98658739f24ecdf",
+      "results/capacity6/nstep_seed2/model.json": "66f3ff5118eb4aff03164839cc71d561f57a0e1ccb8799ba39f4ca464839a09a",
+      "results/capacity6/dueling_cooldown_seed0/model.json": "8fa59a68441e1561243b3bb00caca0a299a340bc80cec89e2c5bcb3258083389",
+      "results/capacity6/two_dqn_seed2/model.json": "1c52daa412f9c390216e24173c0e200a8fa33b0231b7b22d51a7eed4066395c4",
+      "results/capacity6/quadratic_seed1/model.json": "b2cbbd45e38e815155bd8edcbcb13835cb238333732d3062e735c239b4404892"
+    },
+    "selection": {
+      "selection": "Highest total reward over the 20 simulator validation workloads; ties choose the lower training seed.",
+      "test_used_for_selection": false,
+      "calibration_sha256": "3a4da175f61f64fdb1dd30518b8015b94fa87618809e44802013192af426aa35",
+      "models": [
+        {
+          "model": "vanilla",
+          "seed": 0,
+          "model_path": "results/capacity6/vanilla_seed0/model.zip",
+          "model_sha256": "fd2486b2cdb65a9ed3221ea12c04dd0718c58289ff0ec847b67d5616bc50118a",
+          "simulator_validation_reward": 97153.85999985124,
+          "simulator_validation_on_time_percentage": 97.63805350489136
+        },
+        {
+          "model": "nstep",
+          "seed": 2,
+          "model_path": "results/capacity6/nstep_seed2/model.zip",
+          "model_sha256": "3b1cf57974a3155cb43f7660638131e4183ef1fd21f081293b51d4404700a726",
+          "simulator_validation_reward": 98927.99999985087,
+          "simulator_validation_on_time_percentage": 98.05531908955162
+        },
+        {
+          "model": "dueling_cooldown",
+          "seed": 0,
+          "model_path": "results/capacity6/dueling_cooldown_seed0/model.zip",
+          "model_sha256": "3d189c877014a4fa2a03804061c7da351a96246ec79b4b8b249141dcc2c4aad0",
+          "simulator_validation_reward": 88772.41499985871,
+          "simulator_validation_on_time_percentage": 95.56777425792316
+        },
+        {
+          "model": "two_dqn",
+          "seed": 2,
+          "model_path": "results/capacity6/two_dqn_seed2/model.zip",
+          "model_sha256": "ed85975622cf56f9ffcefc2e635494af52aab00cc459360e6000b221afbb2a69",
+          "simulator_validation_reward": 98093.5369998512,
+          "simulator_validation_on_time_percentage": 97.8571528252648
+        },
+        {
+          "model": "quadratic",
+          "seed": 1,
+          "model_path": "results/capacity6/quadratic_seed1/model.zip",
+          "model_sha256": "2022dc6a47906fe296659d38566a35344540023d5ccea6ef5a7393e560560ec9",
+          "simulator_validation_reward": 101128.0539998487,
+          "simulator_validation_on_time_percentage": 97.69875936754259
+        }
+      ]
+    },
+    "expected_runs": 90
+  },
+  "started_unix": 1797056341.867093,
+  "note": "One live pass per selected checkpoint. Seeds selected using simulator validation only."
+}

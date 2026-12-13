@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 18.4,
+  "available_memory_bytes": 5284052992,
+  "busiest_processes": [
+    {
+      "pid": 98010,
+      "name": "Code Helper (Renderer)",
+      "cpu_percent": 21.5
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 4.0
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 3.9
+    },
+    {
+      "pid": 8532,
+      "name": "gcs_server",
+      "cpu_percent": 3.2
+    },
+    {
+      "pid": 98055,
+      "name": "Code Helper (Plugin)",
+      "cpu_percent": 2.7
+    }
+  ]
+}

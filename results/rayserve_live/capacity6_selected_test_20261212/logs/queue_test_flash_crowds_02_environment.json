@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 39.8,
+  "available_memory_bytes": 4444422144,
+  "busiest_processes": [
+    {
+      "pid": 63639,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 27.2
+    },
+    {
+      "pid": 62103,
+      "name": "Messages",
+      "cpu_percent": 25.9
+    },
+    {
+      "pid": 63624,
+      "name": "siriactionsd",
+      "cpu_percent": 15.8
+    },
+    {
+      "pid": 988,
+      "name": "identityservicesd",
+      "cpu_percent": 5.7
+    },
+    {
+      "pid": 63723,
+      "name": "intents_helper",
+      "cpu_percent": 4.5
+    }
+  ]
+}

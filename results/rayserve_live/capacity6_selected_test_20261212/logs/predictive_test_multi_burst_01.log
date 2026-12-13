@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 3605
+
+Validation Summary
+On-time: 79.06 %
+On-time frames: 2850 / 3605
+Completed late: 26
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.2
+Total reward: -237.26
+Average ready workers: 4.59
+Dropped (full/deadline): 21 / 708
+Scaling changes: 67
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/predictive/test/multi_burst_01

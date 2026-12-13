@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 7700
+
+Validation Summary
+On-time: 96.82 %
+On-time frames: 7455 / 7700
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 4.53
+Total reward: 5592.21
+Average ready workers: 4.05
+Dropped (full/deadline): 7 / 238
+Scaling changes: 53
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/predictive/test/ramp_with_spikes_02

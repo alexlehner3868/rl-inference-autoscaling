@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 26.9,
+  "available_memory_bytes": 4982407168,
+  "busiest_processes": [
+    {
+      "pid": 70873,
+      "name": "calaccessd",
+      "cpu_percent": 81.3
+    },
+    {
+      "pid": 28334,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 8.8
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 4.7
+    },
+    {
+      "pid": 28246,
+      "name": "ChatGPT",
+      "cpu_percent": 4.5
+    },
+    {
+      "pid": 61331,
+      "name": "WhatsApp",
+      "cpu_percent": 4.1
+    }
+  ]
+}

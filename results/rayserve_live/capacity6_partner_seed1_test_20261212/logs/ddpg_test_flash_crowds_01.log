@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 7012
+
+Validation Summary
+On-time: 100.0 %
+On-time frames: 7012 / 7012
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.68
+Total reward: 5300.28
+Average ready workers: 5.44
+Dropped (full/deadline): 0 / 0
+Scaling changes: 25
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/ddpg/test/flash_crowds_01

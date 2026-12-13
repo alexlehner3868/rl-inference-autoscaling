@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 21.8,
+  "available_memory_bytes": 5028757504,
+  "busiest_processes": [
+    {
+      "pid": 13947,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 44.9
+    },
+    {
+      "pid": 12969,
+      "name": "siriactionsd",
+      "cpu_percent": 15.0
+    },
+    {
+      "pid": 12993,
+      "name": "axassetsd",
+      "cpu_percent": 14.7
+    },
+    {
+      "pid": 43760,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 13.7
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 7.0
+    }
+  ]
+}

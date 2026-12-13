@@ -1,0 +1,10 @@
+[
+  {
+    "observed_at_utc": "2026-12-12T14:33:51.115619+00:00",
+    "completed_before_resume": 36,
+    "total": 90,
+    "process_was_absent": true,
+    "pinned_inputs_verified_unchanged": true,
+    "note": "Restarting the missing Ray cluster and evaluation process. All 36 complete results are preserved; the interrupted 37th workload will rerun in full. Exact cause of process termination is unknown."
+  }
+]

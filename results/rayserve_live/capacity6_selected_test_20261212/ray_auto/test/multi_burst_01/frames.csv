@@ -1,0 +1,3606 @@
+frame_id,camera_id,status,latency_ms,model_ms,replica_pid,error
+3,3,on_time,124.37,76.92,77942,
+0,0,on_time,303.68,70.4,77942,
+4,4,on_time,389.41,70.26,77942,
+9,3,on_time,356.64,69.92,77942,
+5,5,on_time,574.83,70.5,77942,
+2,2,on_time,678.33,73.24,77942,
+1,1,on_time,889.75,140.65,77942,
+21,3,on_time,654.23,92.23,77942,
+59,5,dropped_full,,,,
+6,0,dropped_deadline,1004.75,,,Frame deadline expired at the server
+7,1,dropped_deadline,1006.39,,,Frame deadline expired at the server
+8,2,dropped_deadline,1007.84,,,Frame deadline expired at the server
+10,4,dropped_deadline,1004.38,,,Frame deadline expired at the server
+11,5,dropped_deadline,1003.03,,,Frame deadline expired at the server
+13,1,on_time,989.5,72.46,77942,
+16,4,dropped_deadline,1002.58,,,Frame deadline expired at the server
+17,5,dropped_deadline,1002.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9854367920197546)"
+12,0,dropped_deadline,1004.26,,,Frame deadline expired at the server
+14,2,dropped_deadline,1004.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9873447921127081)"
+15,3,dropped_deadline,1003.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9865647093392909)"
+27,3,on_time,852.45,72.51,77942,
+18,0,dropped_deadline,1005.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9856613338924944)"
+19,1,dropped_deadline,1005.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9855745420791209)"
+20,2,dropped_deadline,1005.86,,,Frame deadline expired at the server
+22,4,dropped_deadline,1004.05,,,Frame deadline expired at the server
+23,5,dropped_deadline,1003.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9831695002503693)"
+77,5,dropped_full,,,,
+24,0,dropped_deadline,1007.32,,,Frame deadline expired at the server
+25,1,dropped_deadline,1006.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9907942502759397)"
+26,2,dropped_deadline,1005.9,,,Frame deadline expired at the server
+28,4,dropped_deadline,1004.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9898957093246281)"
+29,5,dropped_deadline,1006.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9893588749691844)"
+83,5,dropped_full,,,,
+30,0,dropped_deadline,1005.22,,,Frame deadline expired at the server
+31,1,dropped_deadline,1003.34,,,Frame deadline expired at the server
+32,2,dropped_deadline,1003.03,,,Frame deadline expired at the server
+33,3,dropped_deadline,1002.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9979392499662936)"
+34,4,dropped_deadline,1002.4,,,Frame deadline expired at the server
+35,5,dropped_deadline,1001.93,,,Frame deadline expired at the server
+37,1,dropped_deadline,1012.62,,,Frame deadline expired at the server
+38,2,dropped_deadline,1013.25,,,Frame deadline expired at the server
+41,5,dropped_deadline,1010.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9589046249166131)"
+36,0,dropped_deadline,1023.23,,,Frame deadline expired at the server
+39,3,dropped_deadline,1019.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9692760421894491)"
+40,4,dropped_deadline,1018.5,,,Frame deadline expired at the server
+42,0,dropped_deadline,1003.86,,,Frame deadline expired at the server
+43,1,dropped_deadline,1005.81,,,Frame deadline expired at the server
+44,2,dropped_deadline,1006.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9858290841802955)"
+45,3,dropped_deadline,1006.72,,,Frame deadline expired at the server
+46,4,dropped_deadline,1004.69,,,Frame deadline expired at the server
+47,5,dropped_deadline,1002.92,,,Frame deadline expired at the server
+56,2,on_time,757.48,73.53,77942,
+76,4,on_time,492.59,73.95,77942,
+48,0,dropped_deadline,1010.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9915729593485594)"
+49,1,dropped_deadline,1006.9,,,Frame deadline expired at the server
+50,2,dropped_deadline,1009.18,,,Frame deadline expired at the server
+51,3,dropped_deadline,1008.68,,,Frame deadline expired at the server
+52,4,dropped_deadline,1010.17,,,Frame deadline expired at the server
+53,5,dropped_deadline,1008.21,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9886935423128307)"
+89,5,on_time,357.33,71.11,77942,
+54,0,dropped_deadline,1011.09,,,Frame deadline expired at the server
+55,1,dropped_deadline,1007.16,,,Frame deadline expired at the server
+57,3,dropped_deadline,1009.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.984658875502646)"
+58,4,dropped_deadline,1008.58,,,Frame deadline expired at the server
+62,2,dropped_deadline,1007.81,,,Frame deadline expired at the server
+63,3,dropped_deadline,1006.89,,,Frame deadline expired at the server
+64,4,dropped_deadline,1007.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9904006253927946)"
+65,5,dropped_deadline,1003.26,,,Frame deadline expired at the server
+60,0,dropped_deadline,1008.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9919766252860427)"
+61,1,dropped_deadline,1008.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.99164625024423)"
+100,4,on_time,307.58,88.44,77942,
+66,0,dropped_deadline,1006.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9923928342759609)"
+67,1,dropped_deadline,1006.15,,,Frame deadline expired at the server
+68,2,dropped_deadline,1006.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991708209272474)"
+69,3,dropped_deadline,1008.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9913053754717112)"
+70,4,dropped_deadline,1006.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9908928754739463)"
+71,5,dropped_deadline,1007.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9904199591837823)"
+72,0,dropped_deadline,1006.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9989451672881842)"
+73,1,dropped_deadline,1006.99,,,Frame deadline expired at the server
+74,2,dropped_deadline,1004.79,,,Frame deadline expired at the server
+75,3,dropped_deadline,1003.9,,,Frame deadline expired at the server
+78,0,dropped_deadline,1009.33,,,Frame deadline expired at the server
+79,1,dropped_deadline,1009.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9992445418611169)"
+80,2,dropped_deadline,1009.74,,,Frame deadline expired at the server
+81,3,dropped_deadline,1008.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.997355209197849)"
+82,4,dropped_deadline,1007.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9967498751357198)"
+137,5,dropped_full,,,,
+84,0,dropped_deadline,1009.08,,,Frame deadline expired at the server
+85,1,dropped_deadline,1008.17,,,Frame deadline expired at the server
+86,2,dropped_deadline,1005.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9947312921285629)"
+87,3,dropped_deadline,1008.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9941542502492666)"
+88,4,dropped_deadline,1008.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9938767501153052)"
+143,5,dropped_full,,,,
+90,0,dropped_deadline,1008.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9940373338758945)"
+91,1,dropped_deadline,1006.89,,,Frame deadline expired at the server
+92,2,dropped_deadline,1006.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9926148750819266)"
+93,3,dropped_deadline,1006.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9916881672106683)"
+94,4,dropped_deadline,1006.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9910731669515371)"
+95,5,dropped_deadline,1005.85,,,Frame deadline expired at the server
+97,1,on_time,990.95,80.89,77942,
+101,5,dropped_deadline,1004.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9894518340006471)"
+96,0,dropped_deadline,1006.82,,,Frame deadline expired at the server
+98,2,dropped_deadline,1004.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9907802091911435)"
+99,3,dropped_deadline,1005.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.990380167029798)"
+131,5,on_time,495.17,72.43,77942,
+102,0,dropped_deadline,1006.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9914538748562336)"
+104,2,dropped_deadline,1012.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9906631670892239)"
+105,3,dropped_deadline,1009.57,,,Frame deadline expired at the server
+106,4,dropped_deadline,1007.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.985885875299573)"
+107,5,dropped_deadline,1007.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9849649998359382)"
+103,1,dropped_deadline,1013.92,,,Frame deadline expired at the server
+125,5,on_time,735.59,75.97,77942,
+108,0,dropped_deadline,1007.21,,,Frame deadline expired at the server
+109,1,dropped_deadline,1008.08,,,Frame deadline expired at the server
+111,3,dropped_deadline,1008.5,,,Frame deadline expired at the server
+113,5,dropped_deadline,1005.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.986097417306155)"
+110,2,dropped_deadline,1010.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9901948752813041)"
+112,4,dropped_deadline,1009.19,,,Frame deadline expired at the server
+155,5,on_time,261.13,82.21,77942,
+114,0,dropped_deadline,1013.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9977765004150569)"
+115,1,dropped_deadline,1009.29,,,Frame deadline expired at the server
+116,2,dropped_deadline,1015.01,,,Frame deadline expired at the server
+117,3,dropped_deadline,1010.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9957407503388822)"
+118,4,dropped_deadline,1008.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9935263344086707)"
+119,5,dropped_deadline,1008.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9924050844274461)"
+120,0,dropped_deadline,1009.56,,,Frame deadline expired at the server
+121,1,dropped_deadline,1008.44,,,Frame deadline expired at the server
+122,2,dropped_deadline,1006.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9916848344728351)"
+123,3,dropped_deadline,1008.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9914519172161818)"
+124,4,dropped_deadline,1006.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9909560005180538)"
+126,0,dropped_deadline,1007.33,,,Frame deadline expired at the server
+127,1,dropped_deadline,1006.04,,,Frame deadline expired at the server
+128,2,dropped_deadline,1008.06,,,Frame deadline expired at the server
+129,3,dropped_deadline,1006.94,,,Frame deadline expired at the server
+130,4,dropped_deadline,1004.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9888667091727257)"
+133,1,dropped_deadline,1007.17,,,Frame deadline expired at the server
+134,2,dropped_deadline,1007.66,,,Frame deadline expired at the server
+135,3,dropped_deadline,1004.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9966035424731672)"
+136,4,dropped_deadline,1007.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9961815420538187)"
+132,0,dropped_deadline,1008.03,,,Frame deadline expired at the server
+191,5,dropped_full,,,,
+138,0,dropped_deadline,1009.21,,,Frame deadline expired at the server
+139,1,dropped_deadline,1006.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9938804171979427)"
+140,2,dropped_deadline,1007.77,,,Frame deadline expired at the server
+141,3,dropped_deadline,1006.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9908594591543078)"
+142,4,dropped_deadline,1006.9,,,Frame deadline expired at the server
+197,5,dropped_full,,,,
+144,0,dropped_deadline,1008.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9901416669599712)"
+146,2,dropped_deadline,1008.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9899577498435974)"
+147,3,dropped_deadline,1007.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9896593750454485)"
+148,4,dropped_deadline,1008.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989221166819334)"
+149,5,dropped_deadline,1007.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9885099590755999)"
+145,1,dropped_deadline,1009.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9900425001978874)"
+151,1,dropped_deadline,1005.78,,,Frame deadline expired at the server
+154,4,dropped_deadline,1006.18,,,Frame deadline expired at the server
+150,0,dropped_deadline,1009.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928249171935022)"
+152,2,dropped_deadline,1010.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9918564171530306)"
+153,3,dropped_deadline,1010.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991671500261873)"
+209,5,dropped_full,,,,
+156,0,dropped_deadline,1004.84,,,Frame deadline expired at the server
+157,1,dropped_deadline,1007.79,,,Frame deadline expired at the server
+158,2,dropped_deadline,1008.74,,,Frame deadline expired at the server
+159,3,dropped_deadline,1005.57,,,Frame deadline expired at the server
+160,4,dropped_deadline,1005.06,,,Frame deadline expired at the server
+161,5,dropped_deadline,1008.13,,,Frame deadline expired at the server
+162,0,dropped_deadline,1008.2,,,Frame deadline expired at the server
+163,1,dropped_deadline,1002.95,,,Frame deadline expired at the server
+164,2,dropped_deadline,1007.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9882182502187788)"
+165,3,dropped_deadline,1005.91,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9878850840032101)"
+166,4,dropped_deadline,1007.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9875920419581234)"
+167,5,dropped_deadline,1004.63,,,Frame deadline expired at the server
+168,0,on_time,990.25,75.73,77942,
+170,2,dropped_deadline,1004.46,,,Frame deadline expired at the server
+173,5,dropped_deadline,1005.07,,,Frame deadline expired at the server
+169,1,dropped_deadline,1010.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.987086916808039)"
+171,3,dropped_deadline,1009.85,,,Frame deadline expired at the server
+172,4,dropped_deadline,1006.08,,,Frame deadline expired at the server
+195,3,on_time,622.53,86.72,77942,
+174,0,dropped_deadline,1004.42,,,Frame deadline expired at the server
+177,3,dropped_deadline,1004.2,,,Frame deadline expired at the server
+178,4,dropped_deadline,1004.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9962065001018345)"
+179,5,dropped_deadline,1003.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.99566495930776)"
+175,1,dropped_deadline,1005.65,,,Frame deadline expired at the server
+176,2,dropped_deadline,1005.39,,,Frame deadline expired at the server
+180,0,dropped_deadline,1009.06,,,Frame deadline expired at the server
+181,1,dropped_deadline,1008.33,,,Frame deadline expired at the server
+182,2,dropped_deadline,1007.06,,,Frame deadline expired at the server
+183,3,dropped_deadline,1011.52,,,Frame deadline expired at the server
+184,4,dropped_deadline,1007.61,,,Frame deadline expired at the server
+185,5,dropped_deadline,1004.5,,,Frame deadline expired at the server
+186,0,dropped_deadline,1008.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9937040000222623)"
+187,1,dropped_deadline,1008.71,,,Frame deadline expired at the server
+189,3,dropped_deadline,1007.33,,,Frame deadline expired at the server
+190,4,dropped_deadline,1006.02,,,Frame deadline expired at the server
+188,2,dropped_deadline,1010.66,,,Frame deadline expired at the server
+224,2,on_time,288.27,148.51,77995,
+194,2,dropped_deadline,1008.44,,,Frame deadline expired at the server
+196,4,dropped_deadline,1007.25,,,Frame deadline expired at the server
+192,0,dropped_deadline,1015.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9986983751878142)"
+193,1,dropped_deadline,1010.26,,,Frame deadline expired at the server
+198,0,dropped_deadline,1010.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9905159170739353)"
+199,1,dropped_deadline,1009.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9903277922421694)"
+200,2,dropped_deadline,1009.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9901727922260761)"
+201,3,dropped_deadline,1009.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9894687924534082)"
+202,4,dropped_deadline,1009.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9893865003250539)"
+203,5,dropped_deadline,1007.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9872815841808915)"
+234,0,on_time,313.73,96.04,77995,
+215,5,on_time,845.13,92.4,77997,
+204,0,on_time,998.22,87.46,77942,
+205,1,dropped_deadline,1006.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.985581667162478)"
+206,2,dropped_deadline,1007.7,,,Frame deadline expired at the server
+207,3,dropped_deadline,1011.44,,,Frame deadline expired at the server
+208,4,dropped_deadline,1011.19,,,Frame deadline expired at the server
+211,1,on_time,924.13,92.21,77995,
+214,4,on_time,938.04,91.21,77991,
+210,0,dropped_deadline,1008.02,,,Frame deadline expired at the server
+212,2,dropped_deadline,1008.49,,,Frame deadline expired at the server
+213,3,dropped_deadline,1008.98,,,Frame deadline expired at the server
+221,5,on_time,902.78,89.62,77942,
+218,2,on_time,910.7,94.52,77993,
+216,0,on_time,919.51,93.52,77995,
+219,3,on_time,933.98,88.87,77991,
+217,1,dropped_deadline,1007.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9892401248216629)"
+220,4,dropped_deadline,1007.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.987766666803509)"
+223,1,on_time,891.95,85.92,77942,
+230,2,on_time,783.44,94.24,77996,
+225,3,on_time,934.64,90.01,77995,
+222,0,on_time,943.9,92.33,77991,
+226,4,late,1001.92,85.42,77997,
+227,5,dropped_deadline,1003.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9886458748951554)"
+229,1,on_time,876.53,85.04,77942,
+233,5,on_time,895.23,89.5,77996,
+231,3,on_time,923.8,88.03,77995,
+232,4,on_time,927.39,86.14,77991,
+228,0,on_time,978.91,89.42,77942,
+236,2,on_time,856.92,85.24,77993,
+238,4,on_time,854.51,85.37,77997,
+235,1,on_time,902.31,84.29,77995,
+237,3,on_time,911.51,83.08,77991,
+239,5,on_time,911.0,88.35,77996,
+240,0,on_time,887.36,91.92,77997,
+241,1,on_time,882.07,87.96,77942,
+248,2,on_time,765.55,87.22,77995,
+243,3,on_time,889.86,94.2,77993,
+244,4,on_time,911.03,80.77,77991,
+247,1,on_time,804.08,82.02,77996,
+242,2,dropped_deadline,1015.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9803533339872956)"
+245,5,dropped_deadline,1009.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9758207090198994)"
+249,3,on_time,907.53,103.28,77995,
+259,1,on_time,665.02,98.11,77993,
+262,4,on_time,660.67,92.58,77942,
+286,4,on_time,177.22,92.77,77991,
+246,0,dropped_deadline,1005.28,,,Frame deadline expired at the server
+250,4,dropped_deadline,1004.48,,,Frame deadline expired at the server
+251,5,dropped_deadline,1004.91,,,Frame deadline expired at the server
+254,2,on_time,887.91,84.85,77942,
+253,1,on_time,897.71,86.54,77993,
+255,3,on_time,894.31,90.34,77995,
+256,4,dropped_deadline,1005.49,,,Frame deadline expired at the server
+252,0,dropped_deadline,1010.03,,,Frame deadline expired at the server
+257,5,dropped_deadline,1006.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9867804171517491)"
+260,2,on_time,890.41,91.11,77996,
+263,5,on_time,888.85,91.14,77993,
+264,0,on_time,767.82,88.5,77942,
+274,4,on_time,649.73,91.3,77997,
+261,3,on_time,985.83,86.08,77991,
+258,0,on_time,994.27,90.11,77942,
+268,4,on_time,872.39,89.29,77995,
+271,1,on_time,752.03,89.49,77993,
+272,2,on_time,752.37,87.43,77996,
+276,0,on_time,639.52,83.5,77997,
+267,3,on_time,981.45,91.09,77996,
+266,2,on_time,986.92,96.53,77993,
+269,5,on_time,985.47,87.9,77942,
+265,1,on_time,998.39,108.95,77991,
+270,0,on_time,881.78,90.76,77995,
+273,3,on_time,877.41,91.96,77997,
+275,5,on_time,986.7,90.21,77993,
+278,2,on_time,866.71,91.13,77995,
+279,3,on_time,866.95,90.08,77996,
+280,4,on_time,862.0,87.39,77942,
+283,1,on_time,747.38,92.54,77997,
+288,0,on_time,629.4,97.6,77991,
+277,1,on_time,982.41,86.57,77997,
+281,5,on_time,982.18,88.19,77993,
+282,0,on_time,863.56,91.75,77996,
+284,2,on_time,865.65,90.1,77991,
+285,3,on_time,864.34,86.85,77942,
+289,1,on_time,738.3,87.63,77995,
+287,5,on_time,961.08,80.83,77991,
+290,2,on_time,837.11,79.95,77993,
+291,3,on_time,839.06,80.16,77942,
+293,5,on_time,837.34,79.67,77996,
+292,4,on_time,915.84,70.36,77996,
+295,7,on_time,137.91,102.57,77991,
+297,9,on_time,138.84,106.84,77995,
+298,10,on_time,138.57,102.11,77942,
+296,8,on_time,142.64,109.33,77993,
+299,11,on_time,156.85,114.68,77997,
+294,6,on_time,188.64,148.46,77996,
+300,6,on_time,121.22,88.37,77942,
+301,7,on_time,120.45,87.22,77995,
+305,11,on_time,119.44,81.65,77993,
+303,9,on_time,124.4,89.12,77991,
+304,10,on_time,209.48,81.53,77996,
+302,8,on_time,235.94,85.22,77991,
+306,6,on_time,114.04,84.57,77995,
+307,7,on_time,117.37,84.68,77997,
+310,10,on_time,115.07,86.56,77942,
+311,11,on_time,121.52,89.03,77993,
+308,8,on_time,209.92,86.0,77995,
+309,9,on_time,208.54,84.59,77996,
+314,8,on_time,117.11,85.67,77991,
+315,9,on_time,115.74,85.19,77997,
+316,10,on_time,118.73,84.49,77942,
+317,11,on_time,119.55,84.96,77993,
+312,6,on_time,205.96,83.24,77995,
+313,7,on_time,207.97,85.54,77996,
+318,6,on_time,103.35,82.48,77997,
+322,10,on_time,104.34,81.21,77942,
+319,7,on_time,119.17,94.0,77991,
+320,8,on_time,118.19,93.14,77993,
+321,9,on_time,239.68,87.03,77996,
+323,11,on_time,241.63,90.14,77991,
+324,6,on_time,125.38,92.17,77942,
+327,9,on_time,124.52,88.25,77995,
+328,10,on_time,122.22,88.39,77997,
+329,11,on_time,120.56,91.25,77993,
+334,10,on_time,109.82,85.37,77995,
+325,7,on_time,236.32,92.55,77997,
+326,8,on_time,233.67,87.51,77991,
+330,6,on_time,114.48,87.71,77996,
+331,7,on_time,115.54,89.12,77942,
+332,8,on_time,115.21,88.51,77993,
+335,11,on_time,237.53,85.47,77997,
+333,9,on_time,243.05,93.15,77995,
+336,6,on_time,117.44,86.06,77996,
+337,7,on_time,117.66,84.44,77942,
+338,8,on_time,121.8,85.7,77991,
+340,10,on_time,119.92,85.22,77993,
+341,11,on_time,207.72,80.78,77997,
+339,9,on_time,209.86,82.42,77942,
+342,6,on_time,112.58,86.71,77991,
+343,7,on_time,106.25,86.48,77993,
+344,8,on_time,107.57,83.8,77995,
+346,10,on_time,103.95,82.02,77996,
+345,9,on_time,195.64,80.95,77942,
+347,11,on_time,195.86,82.59,77997,
+348,6,on_time,105.9,82.17,77995,
+350,8,on_time,107.46,85.42,77991,
+351,9,on_time,116.68,85.48,77996,
+353,11,on_time,112.65,85.97,77993,
+352,10,on_time,195.64,83.46,77997,
+349,7,on_time,227.23,85.79,77942,
+354,6,on_time,107.83,86.8,77996,
+355,7,on_time,113.39,86.43,77995,
+356,8,on_time,112.29,94.34,77993,
+358,10,on_time,107.34,86.32,77991,
+357,9,on_time,198.3,83.41,77942,
+359,11,on_time,195.97,82.66,77997,
+360,6,on_time,104.12,84.39,77991,
+362,8,on_time,106.3,83.87,77993,
+363,9,on_time,102.98,82.74,77996,
+365,11,on_time,111.7,86.02,77995,
+361,7,on_time,201.92,85.39,77991,
+364,10,on_time,206.66,89.04,77993,
+366,6,on_time,107.9,82.13,77942,
+370,10,on_time,111.62,83.66,77997,
+371,11,on_time,115.57,83.75,77996,
+367,7,on_time,121.0,89.57,77995,
+368,8,on_time,209.52,87.85,77991,
+369,9,on_time,219.69,97.6,77993,
+376,10,on_time,108.05,84.6,77942,
+372,6,on_time,116.53,89.71,77996,
+374,8,on_time,117.76,88.55,77997,
+373,7,on_time,134.79,99.89,77995,
+375,9,on_time,199.83,82.04,77991,
+377,11,on_time,231.95,89.48,77996,
+381,9,on_time,108.82,87.05,77997,
+378,6,on_time,114.58,89.14,77942,
+382,10,on_time,111.17,88.31,77995,
+383,11,on_time,114.88,92.43,77993,
+380,8,on_time,196.64,80.34,77991,
+379,7,on_time,228.94,88.1,77996,
+385,7,on_time,108.01,88.47,77993,
+386,8,on_time,107.03,85.82,77997,
+388,10,on_time,108.77,89.98,77995,
+389,11,on_time,109.77,87.44,77942,
+384,6,on_time,233.05,90.44,77942,
+387,9,on_time,231.65,87.54,77993,
+390,6,on_time,108.17,85.62,77997,
+391,7,on_time,113.62,87.12,77996,
+394,10,on_time,114.1,92.03,77995,
+392,8,on_time,116.6,91.13,77991,
+393,9,on_time,236.8,87.89,77995,
+395,11,on_time,233.99,85.47,77993,
+396,6,on_time,114.13,88.56,77991,
+397,7,on_time,120.06,87.95,77997,
+399,9,on_time,119.21,90.51,77996,
+400,10,on_time,116.25,88.57,77942,
+398,8,on_time,211.86,86.94,77991,
+401,11,on_time,208.35,84.59,77993,
+402,6,on_time,100.65,84.53,77997,
+403,7,on_time,105.89,90.79,77995,
+405,9,on_time,102.47,83.37,77942,
+406,10,on_time,105.11,82.61,77996,
+404,8,on_time,194.74,84.09,77993,
+407,11,on_time,196.41,84.37,77942,
+408,6,on_time,108.22,81.06,77997,
+410,8,on_time,118.33,89.01,77991,
+412,10,on_time,116.68,86.03,77995,
+413,11,on_time,119.81,87.74,77996,
+411,9,on_time,247.1,122.61,77942,
+415,7,on_time,180.54,131.93,77993,
+419,11,on_time,186.55,145.03,77995,
+409,7,on_time,312.85,188.17,77997,
+414,6,on_time,197.57,157.13,77991,
+418,10,on_time,192.14,141.69,77996,
+416,8,on_time,271.25,87.68,77942,
+417,9,on_time,285.17,87.35,77993,
+421,7,on_time,169.74,86.61,77995,
+422,8,on_time,172.22,88.02,77997,
+423,9,on_time,177.59,91.6,77996,
+420,6,on_time,178.57,90.66,77991,
+425,11,on_time,252.28,83.45,77942,
+424,10,on_time,268.85,85.77,77993,
+429,9,on_time,155.02,94.01,77995,
+428,8,on_time,168.2,88.71,77991,
+431,11,on_time,175.02,95.54,77997,
+426,6,on_time,178.95,95.44,77996,
+427,7,on_time,252.9,85.65,77993,
+433,7,on_time,131.08,92.14,77942,
+430,10,on_time,262.52,87.97,77995,
+432,6,on_time,152.09,86.5,77991,
+435,9,on_time,153.86,87.57,77997,
+436,10,on_time,174.17,85.67,77996,
+437,11,on_time,228.9,82.76,77942,
+434,8,on_time,238.63,84.06,77995,
+438,6,on_time,123.44,81.9,77993,
+439,7,on_time,135.23,87.9,77991,
+441,9,on_time,127.05,83.44,77997,
+440,8,on_time,295.87,184.78,77996,
+442,10,on_time,300.09,125.28,77942,
+443,11,on_time,299.65,113.4,77997,
+445,7,on_time,186.85,123.54,77995,
+446,8,on_time,197.48,151.71,77993,
+447,9,on_time,192.68,106.17,77991,
+444,6,on_time,299.75,92.4,77997,
+448,10,on_time,310.7,95.62,77942,
+450,6,on_time,185.83,91.69,77995,
+449,11,on_time,325.57,87.89,77991,
+451,7,on_time,212.18,96.14,77996,
+454,10,on_time,223.18,88.57,77993,
+455,11,on_time,304.07,89.62,77997,
+453,9,on_time,306.58,94.74,77942,
+458,8,on_time,182.5,89.94,77995,
+452,8,on_time,322.05,95.13,77991,
+457,7,on_time,203.34,84.25,77996,
+459,9,on_time,207.81,83.99,77993,
+456,6,on_time,295.69,95.1,77995,
+460,10,on_time,297.56,92.85,77997,
+461,11,on_time,294.74,92.37,77942,
+462,6,on_time,196.33,97.09,77996,
+463,7,on_time,189.33,95.71,77991,
+467,11,on_time,190.38,85.98,77993,
+464,8,on_time,285.99,96.99,77995,
+466,10,on_time,282.58,90.38,77997,
+465,9,on_time,301.29,97.67,77942,
+468,6,on_time,172.1,87.47,77996,
+470,8,on_time,186.93,95.22,77991,
+472,10,on_time,186.68,93.76,77993,
+469,7,on_time,279.93,90.14,77997,
+471,9,on_time,277.5,89.15,77996,
+473,11,on_time,280.24,91.73,77995,
+474,6,on_time,165.07,88.05,77942,
+479,11,on_time,164.55,87.76,77993,
+476,8,on_time,196.59,87.64,77991,
+475,7,on_time,264.33,91.32,77995,
+478,10,on_time,263.44,90.91,77996,
+482,8,on_time,140.71,87.42,77997,
+477,9,on_time,267.06,84.23,77993,
+483,9,on_time,149.75,85.82,77942,
+481,7,on_time,190.51,91.15,77991,
+480,6,on_time,243.91,87.59,77995,
+484,10,on_time,253.93,84.97,77942,
+485,11,on_time,246.58,90.88,77996,
+486,6,on_time,125.41,87.67,77993,
+487,7,on_time,123.47,87.03,77997,
+490,10,on_time,172.51,88.01,77991,
+488,8,on_time,221.02,85.33,77997,
+489,9,on_time,217.42,83.24,77995,
+491,11,on_time,222.17,84.78,77993,
+492,6,on_time,112.85,80.38,77942,
+495,9,on_time,121.27,80.54,77996,
+493,7,on_time,171.22,80.19,77991,
+494,8,on_time,206.22,82.67,77995,
+496,10,on_time,208.24,82.47,77942,
+497,11,on_time,220.49,83.8,77997,
+498,6,on_time,120.88,81.93,77996,
+501,9,on_time,122.72,82.72,77993,
+503,11,on_time,169.67,80.5,77991,
+499,7,on_time,217.27,94.36,77997,
+502,10,on_time,230.54,85.63,77996,
+504,6,on_time,113.29,86.8,77942,
+506,8,on_time,110.52,84.46,77995,
+508,10,on_time,112.54,84.75,77993,
+500,8,on_time,269.26,79.25,77991,
+505,7,on_time,235.2,86.78,77996,
+507,9,on_time,239.62,85.19,77942,
+509,11,on_time,237.76,91.23,77995,
+511,7,on_time,118.73,85.01,77993,
+510,6,on_time,123.12,87.89,77991,
+512,8,on_time,121.11,88.2,77997,
+513,9,on_time,207.38,80.65,77996,
+514,10,on_time,235.12,85.29,77991,
+515,11,on_time,237.04,83.09,77995,
+517,7,on_time,110.28,82.14,77942,
+516,6,on_time,123.69,86.46,77997,
+521,11,on_time,121.74,88.86,77993,
+518,8,on_time,208.95,84.84,77996,
+519,9,on_time,209.14,85.46,77991,
+520,10,on_time,229.71,83.22,77995,
+526,10,on_time,109.55,86.38,77942,
+522,6,on_time,112.96,85.88,77993,
+524,8,on_time,112.5,85.65,77997,
+523,7,on_time,200.5,82.31,77995,
+525,9,on_time,202.14,86.2,77991,
+527,11,on_time,203.48,84.06,77996,
+531,9,on_time,103.26,81.57,77993,
+529,7,on_time,111.97,88.5,77942,
+530,8,on_time,112.28,81.69,77997,
+532,10,on_time,200.22,85.36,77993,
+533,11,on_time,198.56,83.21,77991,
+528,6,on_time,228.81,84.47,77996,
+534,6,on_time,118.44,82.15,77997,
+537,9,on_time,122.67,81.06,77995,
+535,7,on_time,134.2,79.69,77942,
+538,10,on_time,228.51,87.92,77993,
+536,8,on_time,231.9,90.18,77996,
+539,11,on_time,240.03,100.98,77995,
+540,6,on_time,114.22,88.04,77942,
+541,7,on_time,111.38,88.25,77991,
+542,8,on_time,114.43,94.34,77997,
+544,10,on_time,203.89,85.7,77993,
+543,9,on_time,240.32,88.42,77997,
+545,11,on_time,240.48,88.44,77991,
+548,8,on_time,114.21,84.83,77995,
+551,11,on_time,117.15,84.8,77942,
+550,10,on_time,118.69,83.71,77996,
+546,6,on_time,212.94,84.86,77997,
+547,7,on_time,214.17,85.71,77942,
+549,9,on_time,211.89,84.08,77996,
+552,6,on_time,105.23,82.69,77993,
+553,7,on_time,103.47,83.07,77991,
+554,8,on_time,145.63,78.87,77995,
+555,9,on_time,203.95,89.2,77996,
+556,10,on_time,203.53,89.24,77942,
+557,11,on_time,204.83,89.16,77997,
+558,6,on_time,108.3,81.86,77991,
+559,7,on_time,121.81,89.76,77993,
+560,8,on_time,125.54,83.72,77995,
+563,11,on_time,212.59,84.2,77996,
+561,9,on_time,216.98,87.62,77942,
+562,10,on_time,221.17,96.3,77991,
+565,7,on_time,113.76,84.13,77993,
+567,9,on_time,115.35,84.76,77995,
+568,10,on_time,107.36,82.23,77997,
+564,6,on_time,205.19,86.42,77991,
+566,8,on_time,203.36,82.14,77942,
+569,11,on_time,214.68,93.24,77996,
+570,6,on_time,104.72,83.41,77993,
+571,7,on_time,109.68,85.18,77997,
+574,10,on_time,111.13,84.06,77995,
+572,8,on_time,202.95,82.75,77993,
+575,11,on_time,204.79,85.46,77942,
+573,9,on_time,220.05,101.13,77991,
+576,6,on_time,103.38,83.22,77996,
+577,7,on_time,100.43,84.75,77997,
+578,8,on_time,105.49,86.25,77995,
+579,9,on_time,223.54,88.79,77996,
+580,10,on_time,223.21,88.26,77942,
+581,11,on_time,221.99,87.3,77991,
+584,8,on_time,115.71,87.95,77995,
+585,9,on_time,117.18,84.02,77997,
+586,10,on_time,114.88,83.13,77993,
+587,11,on_time,225.02,88.65,77997,
+582,6,on_time,229.68,90.9,77993,
+583,7,on_time,235.59,94.06,77991,
+588,6,on_time,109.44,85.52,77995,
+591,9,on_time,115.03,89.28,77996,
+593,11,on_time,114.18,87.0,77942,
+590,8,on_time,202.05,84.86,77997,
+589,7,on_time,203.64,82.11,77942,
+592,10,on_time,209.61,89.07,77993,
+594,6,on_time,107.6,82.95,77991,
+595,7,on_time,115.18,86.2,77995,
+598,10,on_time,115.41,86.24,77996,
+596,8,on_time,200.8,87.06,77942,
+597,9,on_time,196.94,85.33,77993,
+599,11,on_time,231.31,84.07,77996,
+600,6,on_time,109.94,81.64,77997,
+601,7,on_time,110.54,82.68,77995,
+604,10,on_time,117.62,88.61,77991,
+605,11,on_time,203.53,83.88,77993,
+602,8,on_time,205.8,85.82,77942,
+603,9,on_time,209.51,89.84,77996,
+609,9,on_time,102.68,84.46,77997,
+606,6,on_time,110.72,88.5,77995,
+607,7,on_time,104.36,88.77,77991,
+608,8,on_time,193.41,84.26,77993,
+611,11,on_time,195.26,86.17,77996,
+610,10,on_time,202.25,91.66,77942,
+612,6,on_time,107.37,83.17,77995,
+613,7,on_time,106.18,78.5,77997,
+616,10,on_time,118.55,89.62,77991,
+614,8,on_time,198.61,81.77,77996,
+615,9,on_time,202.48,87.51,77993,
+617,11,on_time,197.67,79.84,77995,
+620,8,on_time,104.47,81.55,77942,
+621,9,on_time,109.0,81.96,77997,
+623,11,on_time,113.8,81.53,77991,
+618,6,on_time,203.96,82.36,77942,
+619,7,on_time,213.65,92.89,77997,
+622,10,on_time,207.63,86.55,77995,
+629,11,on_time,107.77,81.89,77996,
+624,6,on_time,111.12,86.16,77993,
+628,10,on_time,114.78,81.67,77991,
+625,7,on_time,213.95,88.83,77993,
+627,9,on_time,212.27,86.8,77991,
+626,8,on_time,221.55,96.33,77995,
+630,6,on_time,106.33,86.13,77996,
+631,7,on_time,106.94,84.95,77997,
+635,11,on_time,109.71,82.56,77942,
+633,9,on_time,202.56,83.49,77995,
+634,10,on_time,202.37,85.15,77996,
+632,8,on_time,208.17,91.93,77991,
+636,6,on_time,113.68,83.88,77993,
+639,9,on_time,118.83,81.78,77942,
+640,10,on_time,117.85,85.58,77997,
+638,8,on_time,208.07,84.6,77993,
+641,11,on_time,205.81,85.25,77996,
+637,7,on_time,211.61,92.17,77995,
+642,6,on_time,105.66,80.71,77997,
+645,9,on_time,102.64,80.53,77942,
+647,11,on_time,109.35,82.63,77991,
+643,7,on_time,198.01,84.03,77996,
+644,8,on_time,202.71,91.05,77993,
+646,10,on_time,203.85,89.52,77942,
+648,6,on_time,111.9,80.69,77997,
+651,9,on_time,120.08,91.03,77991,
+650,8,on_time,127.11,90.45,77995,
+652,10,on_time,228.45,90.77,77942,
+653,11,on_time,241.27,110.2,77991,
+649,7,on_time,249.03,118.21,77996,
+656,8,on_time,132.16,95.3,77997,
+657,9,on_time,133.11,99.92,77995,
+658,10,on_time,131.54,97.25,77993,
+655,7,on_time,234.27,89.0,77996,
+659,11,on_time,255.74,96.18,77997,
+654,6,on_time,258.01,111.83,77942,
+662,8,on_time,140.27,91.58,77993,
+661,7,on_time,161.15,113.91,77995,
+660,6,on_time,180.98,128.49,77991,
+665,11,on_time,229.15,85.5,77996,
+663,9,on_time,238.68,82.85,77942,
+664,10,on_time,245.41,83.86,77993,
+670,10,on_time,126.17,86.68,77997,
+667,7,on_time,139.79,79.86,77995,
+669,9,on_time,188.11,90.7,77991,
+666,6,on_time,210.4,82.63,77996,
+668,8,on_time,219.2,91.79,77942,
+671,11,on_time,231.17,88.05,77993,
+672,6,on_time,106.39,85.8,77997,
+673,7,on_time,119.42,83.15,77995,
+674,8,on_time,216.65,88.29,77993,
+675,9,on_time,216.9,91.67,77996,
+676,10,on_time,213.5,89.01,77997,
+677,11,on_time,215.32,87.03,77995,
+678,6,on_time,113.83,82.01,77991,
+679,7,on_time,115.26,87.54,77942,
+681,9,on_time,195.48,75.68,77995,
+680,8,on_time,201.09,80.64,77996,
+682,10,on_time,200.14,80.83,77997,
+683,11,on_time,202.04,81.12,77993,
+688,16,on_time,140.14,86.56,77996,
+684,12,on_time,150.14,97.03,77995,
+685,13,on_time,148.58,89.95,77942,
+687,15,on_time,146.78,85.83,77993,
+686,14,on_time,157.23,95.21,77997,
+689,17,on_time,153.05,94.64,77991,
+690,12,on_time,128.74,85.07,77997,
+691,13,on_time,130.27,88.4,77942,
+693,15,on_time,131.79,90.66,77993,
+694,16,on_time,119.85,82.59,77996,
+692,14,on_time,141.72,86.8,77991,
+695,17,on_time,135.32,88.75,77995,
+697,13,on_time,116.11,90.71,77993,
+698,14,on_time,113.91,86.28,77997,
+696,12,on_time,118.27,88.74,77991,
+699,15,on_time,116.89,88.31,77996,
+700,16,on_time,119.96,90.97,77942,
+701,17,on_time,118.42,90.69,77995,
+702,12,on_time,114.64,89.69,77997,
+703,13,on_time,113.34,92.59,77942,
+704,14,on_time,107.65,85.89,77993,
+705,15,on_time,103.94,83.8,77996,
+706,16,on_time,106.05,87.39,77995,
+707,17,on_time,110.65,87.68,77991,
+709,13,on_time,108.32,85.52,77942,
+710,14,on_time,101.51,82.13,77997,
+712,16,on_time,106.24,84.49,77991,
+713,17,on_time,106.4,80.81,77995,
+711,15,on_time,108.71,83.29,77996,
+708,12,on_time,194.18,82.95,77993,
+715,13,on_time,122.03,98.92,77991,
+718,16,on_time,123.08,98.27,77942,
+716,14,on_time,126.09,98.29,77996,
+717,15,on_time,137.25,103.66,77995,
+714,12,on_time,138.76,105.38,77997,
+719,17,on_time,251.68,104.24,77942,
+721,13,on_time,126.49,98.95,77991,
+724,16,on_time,130.53,95.22,77997,
+720,12,on_time,134.76,103.96,77993,
+722,14,on_time,142.68,114.21,77995,
+723,15,on_time,135.57,108.9,77996,
+725,17,on_time,248.37,98.55,77991,
+726,12,on_time,124.17,95.1,77993,
+727,13,on_time,133.27,90.93,77995,
+728,14,on_time,135.33,104.7,77996,
+729,15,on_time,145.86,88.99,77942,
+730,16,on_time,138.77,104.86,77997,
+731,17,on_time,233.59,85.54,77995,
+732,12,on_time,114.03,81.65,77996,
+733,13,on_time,110.85,84.57,77991,
+734,14,on_time,113.35,84.98,77993,
+736,16,on_time,114.93,84.87,77997,
+735,15,on_time,237.58,86.64,77997,
+741,15,on_time,119.64,86.53,77993,
+742,16,on_time,114.85,85.77,77942,
+743,17,on_time,118.53,88.14,77991,
+737,17,on_time,245.57,95.75,77996,
+739,13,on_time,125.16,91.78,77995,
+738,12,on_time,238.22,87.39,77991,
+740,14,on_time,236.89,87.74,77995,
+746,14,on_time,119.7,92.54,77997,
+747,15,on_time,125.98,95.05,77996,
+748,16,on_time,121.14,91.14,77993,
+749,17,on_time,121.63,85.67,77942,
+745,13,on_time,203.74,80.18,77991,
+744,12,on_time,236.68,86.62,77942,
+750,12,on_time,116.14,84.07,77997,
+751,13,on_time,115.15,86.26,77993,
+754,16,on_time,115.0,84.48,77995,
+753,15,on_time,119.57,91.31,77996,
+752,14,on_time,239.73,94.32,77995,
+755,17,on_time,237.72,91.0,77993,
+756,12,on_time,115.49,88.0,77942,
+757,13,on_time,117.9,89.38,77996,
+758,14,on_time,113.08,86.71,77991,
+761,17,on_time,114.99,89.92,77997,
+759,15,on_time,237.06,86.28,77993,
+760,16,on_time,245.44,89.83,77942,
+762,12,on_time,117.4,87.07,77995,
+764,14,on_time,121.07,94.03,77997,
+765,15,on_time,122.24,89.29,77996,
+767,17,on_time,123.58,89.0,77991,
+763,13,on_time,234.61,87.57,77995,
+766,16,on_time,228.69,83.58,77996,
+768,12,on_time,111.0,86.5,77997,
+769,13,on_time,113.74,85.51,77993,
+772,16,on_time,114.13,86.67,77991,
+771,15,on_time,149.11,84.19,77942,
+770,14,on_time,204.49,83.21,77997,
+773,17,on_time,201.22,83.26,77996,
+774,12,on_time,103.47,80.34,77995,
+775,13,on_time,106.85,81.27,77993,
+778,16,on_time,110.71,81.72,77991,
+776,14,on_time,143.82,78.11,77942,
+777,15,on_time,200.08,85.15,77997,
+779,17,on_time,201.52,85.9,77996,
+782,14,on_time,105.38,82.51,77995,
+780,12,on_time,110.9,86.78,77991,
+781,13,on_time,110.2,85.5,77993,
+784,16,on_time,120.63,82.96,77942,
+783,15,on_time,197.48,73.89,77991,
+785,17,on_time,198.06,74.16,77995,
+786,18,on_time,115.26,90.21,77991,
+787,19,on_time,114.1,87.22,77997,
+788,20,on_time,115.07,88.84,77995,
+789,21,on_time,117.88,91.15,77993,
+790,22,on_time,116.35,88.19,77996,
+791,18,on_time,105.65,82.65,77993,
+792,19,on_time,108.16,85.24,77991,
+793,20,on_time,107.02,81.76,77996,
+794,21,on_time,108.37,83.81,77995,
+795,22,on_time,106.76,82.06,77942,
+796,18,on_time,103.93,84.41,77997,
+797,19,on_time,104.14,83.28,77993,
+798,20,on_time,102.4,82.88,77942,
+799,21,on_time,104.31,82.68,77996,
+800,22,on_time,99.89,82.29,77995,
+801,18,on_time,94.42,79.95,77996,
+802,19,on_time,95.39,82.45,77942,
+803,20,on_time,99.79,85.55,77991,
+804,21,on_time,97.18,81.42,77995,
+805,22,on_time,98.2,81.81,77997,
+806,18,on_time,105.29,81.25,77995,
+807,19,on_time,106.42,81.31,77942,
+808,20,on_time,103.62,81.88,77993,
+809,21,on_time,105.04,81.28,77991,
+810,22,on_time,108.7,82.32,77997,
+811,18,on_time,111.97,84.94,77996,
+812,19,on_time,111.13,82.62,77991,
+813,20,on_time,110.01,84.57,77993,
+814,21,on_time,108.3,80.1,77995,
+815,22,on_time,139.64,77.52,77997,
+816,18,on_time,104.59,82.78,77991,
+817,19,on_time,105.68,81.18,77993,
+818,20,on_time,110.95,79.59,77942,
+819,21,on_time,109.77,83.45,77997,
+820,22,on_time,108.76,84.15,77995,
+821,18,on_time,103.34,83.26,77991,
+822,19,on_time,100.78,81.65,77993,
+823,20,on_time,102.56,84.58,77995,
+824,21,on_time,110.04,88.05,77942,
+825,22,on_time,106.64,85.72,77996,
+826,18,on_time,101.67,82.06,77991,
+827,19,on_time,103.02,82.62,77993,
+828,20,on_time,104.35,82.92,77996,
+829,21,on_time,104.11,82.3,77942,
+830,22,on_time,106.07,82.75,77997,
+831,18,on_time,101.59,82.06,77993,
+832,19,on_time,102.03,84.13,77942,
+833,20,on_time,102.86,82.27,77995,
+834,21,on_time,100.96,82.2,77997,
+835,22,on_time,100.04,83.56,77996,
+836,18,on_time,98.22,78.75,77942,
+837,19,on_time,97.41,78.65,77996,
+838,20,on_time,98.78,78.78,77993,
+839,21,on_time,95.89,78.36,77995,
+840,22,on_time,225.23,86.29,77942,
+842,19,on_time,103.4,86.85,77996,
+841,18,on_time,108.28,92.24,77993,
+843,20,on_time,106.8,87.92,77991,
+844,21,on_time,111.82,92.34,77997,
+845,22,on_time,107.59,89.29,77995,
+846,18,on_time,112.22,83.23,77995,
+847,19,on_time,120.4,88.85,77997,
+848,20,on_time,114.31,84.23,77996,
+849,21,on_time,117.52,86.03,77993,
+850,22,on_time,120.22,87.2,77991,
+851,18,on_time,99.94,83.05,77993,
+852,19,on_time,103.44,85.17,77996,
+853,20,on_time,104.31,85.68,77997,
+854,21,on_time,103.6,84.87,77991,
+855,22,on_time,103.77,84.29,77942,
+857,19,on_time,102.62,82.55,77942,
+858,20,on_time,101.78,82.25,77995,
+859,21,on_time,100.43,82.74,77991,
+856,18,on_time,104.54,81.47,77993,
+860,22,on_time,103.52,82.36,77996,
+861,18,on_time,104.76,82.07,77993,
+862,19,on_time,109.88,83.12,77942,
+863,20,on_time,106.88,83.38,77996,
+864,21,on_time,109.0,82.71,77997,
+865,22,on_time,110.82,86.53,77991,
+867,19,on_time,104.86,79.0,77991,
+866,18,on_time,107.57,81.88,77993,
+868,20,on_time,106.38,82.31,77942,
+869,21,on_time,106.17,82.75,77996,
+870,22,on_time,135.57,76.24,77997,
+871,18,on_time,105.55,83.57,77993,
+872,19,on_time,106.03,83.45,77991,
+874,21,on_time,102.54,80.87,77996,
+875,22,on_time,102.36,81.57,77995,
+873,20,on_time,132.78,76.76,77942,
+876,18,on_time,106.16,82.77,77942,
+877,19,on_time,100.24,80.21,77995,
+878,20,on_time,104.3,81.89,77993,
+879,21,on_time,102.34,80.93,77997,
+880,22,on_time,107.01,84.05,77996,
+881,18,on_time,94.89,81.13,77996,
+882,19,on_time,99.85,82.59,77995,
+883,20,on_time,103.26,86.34,77993,
+884,21,on_time,99.69,83.56,77997,
+885,22,on_time,98.94,82.66,77991,
+887,19,on_time,103.32,84.21,77995,
+888,20,on_time,99.96,82.02,77993,
+889,21,on_time,102.08,82.95,77942,
+890,22,on_time,105.46,85.08,77997,
+886,18,on_time,106.17,88.01,77996,
+891,18,on_time,105.85,80.42,77942,
+892,19,on_time,107.94,81.25,77991,
+893,20,on_time,103.92,79.51,77993,
+895,22,on_time,111.48,85.02,77996,
+894,21,on_time,112.54,85.51,77997,
+896,18,on_time,99.57,82.52,77997,
+897,19,on_time,104.82,86.96,77942,
+898,20,on_time,106.5,87.23,77996,
+899,21,on_time,102.84,84.27,77991,
+900,22,on_time,103.87,84.85,77993,
+901,18,on_time,104.93,84.92,77995,
+902,19,on_time,102.94,84.52,77993,
+903,20,on_time,103.46,85.25,77997,
+904,21,on_time,103.16,83.19,77991,
+905,22,on_time,105.09,84.73,77996,
+906,18,on_time,116.02,83.73,77942,
+907,19,on_time,117.86,86.02,77996,
+908,20,on_time,118.0,86.81,77991,
+909,21,on_time,116.28,83.4,77993,
+910,22,on_time,118.22,85.88,77995,
+912,19,on_time,99.75,84.13,77995,
+911,18,on_time,109.82,88.98,77997,
+913,20,on_time,104.55,85.79,77942,
+914,21,on_time,106.33,90.09,77996,
+915,22,on_time,117.66,86.64,77993,
+916,18,on_time,107.4,81.66,77996,
+917,19,on_time,114.24,86.64,77995,
+919,21,on_time,109.1,82.74,77991,
+920,22,on_time,109.49,82.91,77997,
+918,20,on_time,211.34,90.77,77942,
+921,18,on_time,124.66,104.66,77996,
+922,19,on_time,125.55,99.08,77995,
+923,20,on_time,122.57,100.53,77991,
+924,21,on_time,120.26,95.72,77993,
+925,22,on_time,129.09,97.54,77997,
+926,18,on_time,103.15,84.3,77996,
+927,19,on_time,101.81,85.84,77942,
+928,20,on_time,103.99,86.59,77991,
+929,21,on_time,103.31,85.3,77993,
+930,22,on_time,103.73,82.89,77997,
+931,18,on_time,97.68,79.53,77995,
+932,19,on_time,100.18,80.45,77942,
+933,20,on_time,100.41,81.54,77993,
+934,21,on_time,101.27,79.87,77991,
+936,18,on_time,106.1,83.36,77996,
+935,22,on_time,236.29,90.05,77995,
+937,19,on_time,118.99,89.42,77997,
+938,20,on_time,113.16,86.64,77942,
+939,21,on_time,113.47,89.14,77993,
+940,22,on_time,114.81,89.06,77991,
+944,21,on_time,94.54,81.55,77993,
+941,18,on_time,98.11,82.26,77997,
+942,19,on_time,99.81,85.4,77991,
+943,20,on_time,100.38,85.46,77995,
+945,22,on_time,98.53,84.76,77996,
+946,18,on_time,106.95,82.75,77995,
+947,19,on_time,108.33,84.36,77942,
+948,20,on_time,109.42,84.25,77996,
+949,21,on_time,110.2,84.89,77997,
+950,22,on_time,110.77,84.38,77991,
+951,18,on_time,108.73,83.06,77942,
+952,19,on_time,108.96,83.81,77991,
+953,20,on_time,104.38,81.12,77997,
+954,21,on_time,113.18,85.66,77995,
+955,22,on_time,113.02,87.12,77993,
+956,18,on_time,108.14,83.07,77942,
+957,19,on_time,108.32,81.23,77997,
+958,20,on_time,109.68,83.52,77993,
+959,21,on_time,111.97,84.79,77996,
+960,22,on_time,110.66,82.24,77995,
+962,19,on_time,106.9,83.59,77993,
+963,20,on_time,106.61,81.15,77997,
+961,18,on_time,107.53,83.49,77991,
+964,21,on_time,108.65,82.57,77995,
+965,22,on_time,109.42,80.73,77996,
+967,19,on_time,107.45,82.5,77996,
+969,21,on_time,110.69,85.03,77942,
+970,22,on_time,111.28,84.31,77997,
+966,18,on_time,112.42,85.91,77993,
+968,20,on_time,112.62,86.05,77995,
+971,18,on_time,100.23,82.02,77942,
+973,20,on_time,98.87,82.4,77997,
+972,19,on_time,103.72,85.65,77996,
+974,21,on_time,105.67,86.67,77991,
+975,22,on_time,104.67,85.61,77993,
+976,18,on_time,102.18,82.6,77942,
+977,19,on_time,100.06,81.88,77991,
+978,20,on_time,104.88,84.38,77996,
+979,21,on_time,103.75,82.9,77995,
+980,22,on_time,105.1,82.99,77997,
+981,18,on_time,98.97,84.12,77996,
+982,19,on_time,97.73,83.41,77991,
+983,20,on_time,96.8,83.32,77995,
+984,21,on_time,101.72,87.44,77942,
+985,22,on_time,99.87,83.95,77997,
+986,18,on_time,112.07,83.7,77993,
+987,19,on_time,109.81,82.77,77997,
+988,20,on_time,108.47,79.88,77942,
+989,21,on_time,111.3,82.37,77996,
+990,22,on_time,139.83,78.22,77995,
+991,18,on_time,104.49,84.1,77996,
+992,19,on_time,104.77,82.36,77942,
+994,21,on_time,106.03,82.12,77991,
+993,20,on_time,110.1,83.94,77995,
+995,22,on_time,109.43,86.39,77997,
+996,18,on_time,113.93,86.8,77991,
+997,19,on_time,113.74,83.7,77993,
+998,20,on_time,110.09,80.69,77996,
+999,21,on_time,109.93,82.09,77995,
+1000,22,on_time,114.94,84.89,77942,
+1001,18,on_time,102.7,83.08,77995,
+1003,20,on_time,104.61,86.54,77997,
+1004,21,on_time,101.96,81.69,77942,
+1002,19,on_time,105.36,84.69,77996,
+1005,22,on_time,106.23,84.99,77993,
+1006,18,on_time,105.81,84.14,77942,
+1007,19,on_time,102.78,82.11,77995,
+1008,20,on_time,103.74,83.26,77997,
+1009,21,on_time,101.42,81.97,77993,
+1010,22,on_time,104.94,83.35,77996,
+1011,18,on_time,107.81,81.35,77991,
+1012,19,on_time,106.22,80.76,77995,
+1014,21,on_time,108.75,81.04,77997,
+1013,20,on_time,111.75,83.58,77993,
+1015,22,on_time,112.24,85.18,77942,
+1016,18,on_time,102.82,85.1,77995,
+1017,19,on_time,100.27,86.31,77996,
+1018,20,on_time,99.12,83.47,77997,
+1019,21,on_time,101.76,84.4,77991,
+1020,22,on_time,129.2,78.16,77942,
+1021,18,on_time,102.38,80.57,77995,
+1023,20,on_time,101.75,81.87,77942,
+1024,21,on_time,103.21,81.79,77993,
+1025,22,on_time,97.72,79.09,77996,
+1022,19,on_time,130.03,77.29,77991,
+1026,18,on_time,119.94,91.88,77997,
+1027,19,on_time,116.63,89.43,77995,
+1029,21,on_time,122.19,93.31,77993,
+1028,20,on_time,125.72,99.31,77942,
+1030,22,on_time,130.9,104.7,77991,
+1032,19,on_time,111.46,83.99,77996,
+1031,18,on_time,122.95,94.82,77997,
+1035,22,on_time,118.23,91.91,77991,
+1033,20,on_time,126.1,97.21,77993,
+1034,21,on_time,130.08,94.15,77995,
+1036,18,on_time,108.63,92.3,77996,
+1037,19,on_time,102.17,83.65,77997,
+1038,20,on_time,106.11,90.19,77993,
+1040,22,on_time,108.07,90.39,77991,
+1039,21,on_time,116.58,92.56,77942,
+1041,18,on_time,97.32,82.87,77996,
+1042,19,on_time,97.94,81.85,77993,
+1043,20,on_time,99.55,82.46,77995,
+1044,21,on_time,102.66,82.93,77997,
+1045,22,on_time,101.81,84.42,77991,
+1047,19,on_time,98.55,80.29,77942,
+1046,18,on_time,102.8,82.29,77995,
+1048,20,on_time,103.52,83.58,77991,
+1049,21,on_time,104.85,82.74,77996,
+1050,22,on_time,104.05,82.76,77997,
+1051,18,on_time,103.26,82.49,77996,
+1052,19,on_time,102.83,83.48,77991,
+1053,20,on_time,106.01,84.63,77993,
+1054,21,on_time,104.59,83.58,77997,
+1055,22,on_time,105.47,84.47,77995,
+1056,18,on_time,101.06,83.53,77996,
+1057,19,on_time,100.89,83.76,77993,
+1058,20,on_time,102.86,85.99,77991,
+1059,21,on_time,102.68,83.24,77995,
+1060,22,on_time,102.53,83.65,77997,
+1061,18,on_time,101.27,82.84,77993,
+1062,19,on_time,102.76,83.87,77995,
+1063,20,on_time,102.6,82.44,77996,
+1064,21,on_time,103.96,83.7,77991,
+1065,22,on_time,109.08,80.44,77942,
+1066,18,on_time,105.45,84.35,77993,
+1067,19,on_time,108.87,87.37,77991,
+1068,20,on_time,106.85,83.94,77997,
+1069,21,on_time,108.15,86.35,77995,
+1070,22,on_time,110.3,86.52,77996,
+1071,18,on_time,108.52,84.68,77995,
+1072,19,on_time,108.81,83.23,77991,
+1073,20,on_time,109.0,85.04,77997,
+1075,22,on_time,110.23,81.91,77996,
+1074,21,on_time,115.73,91.59,77942,
+1076,18,on_time,99.01,80.51,77993,
+1080,22,on_time,100.37,80.83,77997,
+1077,19,on_time,105.17,84.95,77991,
+1078,20,on_time,104.71,84.03,77995,
+1079,21,on_time,105.98,84.34,77996,
+1081,18,on_time,107.12,81.57,77995,
+1082,19,on_time,105.69,81.97,77991,
+1083,20,on_time,108.98,83.05,77997,
+1084,21,on_time,111.6,82.87,77942,
+1085,22,on_time,109.72,82.09,77993,
+1086,18,on_time,104.68,84.63,77996,
+1087,19,on_time,103.77,84.82,77997,
+1088,20,on_time,105.14,82.91,77993,
+1089,21,on_time,101.94,83.99,77942,
+1090,22,on_time,103.59,83.55,77995,
+1091,18,on_time,97.52,81.95,77993,
+1092,19,on_time,96.07,81.39,77991,
+1094,21,on_time,98.84,82.1,77996,
+1095,22,on_time,96.61,80.04,77997,
+1093,20,on_time,123.76,76.76,77995,
+1096,18,on_time,104.54,83.24,77995,
+1097,19,on_time,106.3,82.74,77991,
+1098,20,on_time,104.32,81.28,77997,
+1099,21,on_time,107.18,83.93,77942,
+1100,22,on_time,109.23,82.03,77993,
+1101,18,on_time,104.52,86.48,77942,
+1104,21,on_time,101.07,81.12,77995,
+1105,22,on_time,103.22,82.66,77993,
+1102,19,on_time,110.37,89.71,77996,
+1103,20,on_time,107.3,87.61,77997,
+1106,18,on_time,104.37,80.75,77991,
+1107,19,on_time,110.8,85.7,77995,
+1108,20,on_time,108.97,82.61,77996,
+1109,21,on_time,107.71,82.71,77997,
+1110,22,on_time,109.69,81.88,77993,
+1112,24,on_time,119.38,83.29,77942,
+1113,25,on_time,303.9,73.15,77942,
+1111,23,on_time,386.62,70.05,77942,
+1116,24,on_time,346.52,69.77,77942,
+1117,25,on_time,434.54,69.78,77942,
+1114,26,on_time,647.28,69.51,77942,
+1118,26,on_time,639.27,95.11,77942,
+1115,23,on_time,839.08,94.0,77942,
+1120,24,on_time,925.47,102.26,77942,
+1119,23,dropped_deadline,1005.94,,,Frame deadline expired at the server
+1121,25,dropped_deadline,1006.21,,,Frame deadline expired at the server
+1122,26,dropped_deadline,1003.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9947679173201323)"
+1123,23,on_time,978.24,78.05,77942,
+1124,24,dropped_deadline,1003.76,,,Frame deadline expired at the server
+1125,25,dropped_deadline,1002.92,,,Frame deadline expired at the server
+1126,26,dropped_deadline,1002.02,,,Frame deadline expired at the server
+1140,24,on_time,606.97,75.43,77942,
+1127,23,dropped_deadline,1003.04,,,Frame deadline expired at the server
+1128,24,dropped_deadline,1002.71,,,Frame deadline expired at the server
+1129,25,dropped_deadline,1003.27,,,Frame deadline expired at the server
+1130,26,dropped_deadline,1002.25,,,Frame deadline expired at the server
+1131,23,dropped_deadline,1005.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9917866671457887)"
+1132,24,dropped_deadline,1005.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9916638750582933)"
+1133,25,dropped_deadline,1004.78,,,Frame deadline expired at the server
+1134,26,dropped_deadline,1005.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9908343753777444)"
+1135,23,dropped_deadline,1008.93,,,Frame deadline expired at the server
+1136,24,dropped_deadline,1009.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9973592921160161)"
+1137,25,dropped_deadline,1007.2,,,Frame deadline expired at the server
+1138,26,dropped_deadline,1006.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9964832924306393)"
+1139,23,dropped_deadline,1005.6,,,Frame deadline expired at the server
+1141,25,dropped_deadline,1005.23,,,Frame deadline expired at the server
+1142,26,dropped_deadline,1004.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.995536542031914)"
+1143,23,late,1001.25,81.71,77942,
+1144,24,dropped_deadline,1004.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.992372958920896)"
+1145,25,dropped_deadline,1004.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991816708818078)"
+1146,26,dropped_deadline,1004.06,,,Frame deadline expired at the server
+1171,23,on_time,242.25,74.62,77942,
+1147,23,dropped_deadline,1006.21,,,Frame deadline expired at the server
+1148,24,dropped_deadline,1006.01,,,Frame deadline expired at the server
+1149,25,dropped_deadline,1005.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9945032922551036)"
+1150,26,dropped_deadline,1005.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9942016671411693)"
+1151,23,dropped_deadline,1005.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9920072089880705)"
+1152,24,dropped_deadline,1004.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9919104999862611)"
+1153,25,dropped_deadline,1005.41,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9918585838750005)"
+1154,26,dropped_deadline,1005.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9915485419332981)"
+1155,23,dropped_deadline,1004.14,,,Frame deadline expired at the server
+1156,24,dropped_deadline,1003.05,,,Frame deadline expired at the server
+1157,25,dropped_deadline,1003.57,,,Frame deadline expired at the server
+1158,26,dropped_deadline,1003.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9888302092440426)"
+1159,23,dropped_deadline,1005.41,,,Frame deadline expired at the server
+1160,24,dropped_deadline,1005.59,,,Frame deadline expired at the server
+1161,25,dropped_deadline,1004.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9894167501479387)"
+1162,26,dropped_deadline,1005.22,,,Frame deadline expired at the server
+1163,23,dropped_deadline,1007.44,,,Frame deadline expired at the server
+1164,24,dropped_deadline,1006.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928920422680676)"
+1165,25,dropped_deadline,1007.73,,,Frame deadline expired at the server
+1166,26,dropped_deadline,1003.45,,,Frame deadline expired at the server
+1168,24,on_time,996.11,87.07,77942,
+1167,23,dropped_deadline,1008.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928501672111452)"
+1169,25,dropped_deadline,1008.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.992532417178154)"
+1170,26,dropped_deadline,1006.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9917590422555804)"
+1172,24,dropped_deadline,1005.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9980168342590332)"
+1173,25,dropped_deadline,1006.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9978466252796352)"
+1174,26,dropped_deadline,1006.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9976979591883719)"
+1192,24,on_time,420.51,124.33,77942,
+1175,23,dropped_deadline,1005.55,,,Frame deadline expired at the server
+1176,24,dropped_deadline,1005.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9950576671399176)"
+1177,25,dropped_deadline,1004.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9947681673802435)"
+1178,26,dropped_deadline,1004.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9945369171909988)"
+1179,23,dropped_deadline,1005.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9956360841169953)"
+1180,24,dropped_deadline,1005.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9955212092027068)"
+1181,25,dropped_deadline,1005.19,,,Frame deadline expired at the server
+1182,26,dropped_deadline,1005.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9943746672943234)"
+1183,23,dropped_deadline,1006.16,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9955669590272009)"
+1184,24,dropped_deadline,1004.88,,,Frame deadline expired at the server
+1185,25,dropped_deadline,1005.93,,,Frame deadline expired at the server
+1186,26,dropped_deadline,1005.41,,,Frame deadline expired at the server
+1187,23,dropped_deadline,1004.66,,,Frame deadline expired at the server
+1188,24,dropped_deadline,1002.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9948260001838207)"
+1189,25,dropped_deadline,1004.11,,,Frame deadline expired at the server
+1190,26,dropped_deadline,1005.76,,,Frame deadline expired at the server
+1216,24,on_time,259.3,91.81,77942,
+1191,23,dropped_deadline,1004.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9919990422204137)"
+1193,25,dropped_deadline,1005.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9915134590119123)"
+1194,26,dropped_deadline,1005.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.990835334174335)"
+1195,23,dropped_deadline,1006.39,,,Frame deadline expired at the server
+1196,24,dropped_deadline,1005.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9968695840798318)"
+1197,25,dropped_deadline,1005.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9964690841734409)"
+1198,26,dropped_deadline,1005.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9955514590255916)"
+1199,23,on_time,998.47,89.78,77942,
+1200,24,dropped_deadline,1006.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9945753337815404)"
+1201,25,dropped_deadline,1007.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9934779591858387)"
+1202,26,dropped_deadline,1008.9,,,Frame deadline expired at the server
+1205,25,dropped_deadline,1003.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9975880421698093)"
+1223,23,on_time,383.98,79.33,77942,
+1203,23,dropped_deadline,1004.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9983548750169575)"
+1204,24,dropped_deadline,1004.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9979845001362264)"
+1206,26,dropped_deadline,1003.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9972628341056406)"
+1209,25,dropped_deadline,1006.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9937055422924459)"
+1219,23,on_time,624.98,86.01,77942,
+1207,23,dropped_deadline,1008.02,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9955713753588498)"
+1208,24,dropped_deadline,1007.76,,,Frame deadline expired at the server
+1210,26,dropped_deadline,1006.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9922037092037499)"
+1211,23,dropped_deadline,1005.21,,,Frame deadline expired at the server
+1212,24,dropped_deadline,1005.31,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9875694173388183)"
+1213,25,dropped_deadline,1005.04,,,Frame deadline expired at the server
+1214,26,dropped_deadline,1004.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9867105423472822)"
+1232,24,on_time,378.99,92.42,77942,
+1215,23,on_time,974.48,80.31,77942,
+1217,25,dropped_deadline,1006.81,,,Frame deadline expired at the server
+1218,26,dropped_deadline,1008.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9897912503220141)"
+1220,24,dropped_deadline,1005.25,,,Frame deadline expired at the server
+1221,25,dropped_deadline,1005.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928233753889799)"
+1222,26,dropped_deadline,1004.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9926929590292275)"
+1224,24,dropped_deadline,1005.21,,,Frame deadline expired at the server
+1225,25,dropped_deadline,1004.19,,,Frame deadline expired at the server
+1226,26,dropped_deadline,1003.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9987836671061814)"
+1227,23,dropped_deadline,1005.71,,,Frame deadline expired at the server
+1228,24,dropped_deadline,1006.72,,,Frame deadline expired at the server
+1229,25,dropped_deadline,1005.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9876066669821739)"
+1230,26,dropped_deadline,1004.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.986264584120363)"
+1231,23,on_time,994.69,93.09,77942,
+1233,25,dropped_deadline,1005.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9925030837766826)"
+1234,26,dropped_deadline,1006.21,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9921798747964203)"
+1235,23,on_time,997.61,95.95,77942,
+1236,24,dropped_deadline,1005.5,,,Frame deadline expired at the server
+1237,25,dropped_deadline,1004.86,,,Frame deadline expired at the server
+1238,26,dropped_deadline,1005.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9909615418873727)"
+1239,27,on_time,134.8,105.92,78092,
+1244,32,on_time,132.65,86.64,77942,
+1240,28,on_time,145.09,120.37,78089,
+1242,30,on_time,143.83,106.89,78090,
+1243,31,on_time,139.38,113.0,78088,
+1241,29,on_time,149.47,120.74,78091,
+1247,29,on_time,117.54,88.29,78092,
+1249,31,on_time,119.79,86.2,78090,
+1245,27,on_time,129.84,94.11,78091,
+1246,28,on_time,127.79,95.44,77942,
+1248,30,on_time,128.04,92.34,78088,
+1250,32,on_time,130.15,94.02,78089,
+1251,27,on_time,117.11,86.88,78088,
+1252,28,on_time,113.85,85.42,78089,
+1254,30,on_time,121.41,90.97,78091,
+1256,32,on_time,117.47,88.14,78092,
+1255,31,on_time,125.93,96.81,78090,
+1253,29,on_time,145.18,80.15,77942,
+1257,27,on_time,107.07,82.31,78092,
+1258,28,on_time,107.74,81.83,78091,
+1261,31,on_time,114.03,83.46,78089,
+1262,32,on_time,112.28,82.76,78088,
+1260,30,on_time,151.58,79.17,77942,
+1259,29,on_time,320.65,161.89,78091,
+1265,29,on_time,213.61,167.75,78092,
+1266,30,on_time,218.79,170.33,78089,
+1264,28,on_time,228.35,106.51,77942,
+1263,27,on_time,255.9,130.52,78090,
+1267,31,on_time,257.85,131.82,78088,
+1268,32,on_time,324.68,99.7,78091,
+1271,29,on_time,200.02,95.13,78092,
+1269,27,on_time,207.86,91.6,78089,
+1272,30,on_time,212.92,92.9,77942,
+1270,28,on_time,250.51,89.25,78090,
+1273,31,on_time,250.75,86.19,78088,
+1274,32,on_time,335.41,88.35,77942,
+1276,28,on_time,219.19,86.28,78089,
+1278,30,on_time,214.56,90.63,78092,
+1279,31,on_time,217.92,95.27,78091,
+1277,29,on_time,247.37,86.19,78090,
+1280,32,on_time,247.72,88.62,78088,
+1275,27,on_time,341.12,93.79,78091,
+1282,28,on_time,221.29,83.46,77942,
+1284,30,on_time,212.03,86.19,78089,
+1281,27,on_time,236.54,80.37,78092,
+1285,31,on_time,228.63,90.63,78088,
+1286,32,on_time,247.49,87.18,78090,
+1283,29,on_time,326.81,82.37,78088,
+1287,27,on_time,222.56,88.5,78089,
+1288,28,on_time,224.4,89.11,77942,
+1289,29,on_time,222.37,89.08,78091,
+1291,31,on_time,223.44,88.43,78090,
+1290,30,on_time,241.4,88.71,78092,
+1292,32,on_time,327.97,84.35,78091,
+1293,27,on_time,223.73,83.47,77942,
+1295,29,on_time,227.53,87.37,78090,
+1294,28,on_time,237.24,87.63,78092,
+1298,32,on_time,236.87,90.89,78088,
+1303,31,on_time,120.52,91.37,78089,
+1296,30,on_time,344.06,92.3,78092,
+1297,31,on_time,341.51,90.78,78091,
+1299,27,on_time,218.74,90.5,78090,
+1301,29,on_time,218.95,91.04,77942,
+1302,30,on_time,220.78,89.95,78088,
+1304,32,on_time,232.83,83.73,78089,
+1300,28,on_time,346.22,88.65,77942,
+1305,27,on_time,229.97,92.54,78091,
+1306,28,on_time,222.76,88.55,78088,
+1310,32,on_time,229.0,94.78,78092,
+1307,29,on_time,233.78,94.58,78090,
+1309,31,on_time,234.45,92.88,78089,
+1308,30,on_time,322.28,84.46,77942,
+1311,27,on_time,212.39,90.32,78092,
+1312,28,on_time,215.02,89.88,78089,
+1314,30,on_time,215.93,88.58,78090,
+1315,31,on_time,212.78,89.16,78088,
+1316,32,on_time,217.03,85.16,78091,
+1313,29,on_time,352.14,87.51,78090,
+1318,28,on_time,236.12,92.87,78088,
+1319,29,on_time,232.84,90.95,77942,
+1322,32,on_time,242.05,97.72,78091,
+1323,27,on_time,126.34,88.87,78089,
+1324,28,on_time,125.32,96.75,78092,
+1321,31,on_time,339.84,83.71,77942,
+1326,30,on_time,221.13,91.88,78090,
+1328,32,on_time,222.49,93.49,78088,
+1317,27,on_time,347.06,88.65,78091,
+1320,30,on_time,355.91,92.53,78092,
+1325,29,on_time,239.88,87.03,78089,
+1327,31,on_time,335.61,91.62,78091,
+1329,27,on_time,238.62,91.03,78092,
+1330,28,on_time,240.61,93.21,78088,
+1333,31,on_time,239.53,88.74,78090,
+1335,27,on_time,118.69,84.49,78089,
+1332,30,on_time,250.67,84.36,77942,
+1331,29,on_time,346.19,90.24,78090,
+1336,28,on_time,223.48,88.8,78089,
+1337,29,on_time,219.9,86.32,78088,
+1339,31,on_time,224.86,88.17,78091,
+1334,32,on_time,356.56,88.9,77942,
+1340,32,on_time,232.06,85.22,78092,
+1338,30,on_time,330.59,93.05,78089,
+1341,27,on_time,213.25,92.93,78092,
+1342,28,on_time,216.2,91.31,78091,
+1343,29,on_time,217.73,92.48,78090,
+1345,31,on_time,214.55,86.44,77942,
+1346,32,on_time,220.02,89.04,78088,
+1344,30,on_time,303.08,82.93,78089,
+1348,28,on_time,197.27,88.8,77942,
+1349,29,on_time,192.94,85.82,78092,
+1351,31,on_time,197.05,87.97,78090,
+1350,30,on_time,242.21,89.32,78091,
+1352,32,on_time,248.74,83.97,78088,
+1347,27,on_time,291.54,89.72,78089,
+1356,30,on_time,170.11,84.14,77942,
+1353,27,on_time,179.35,89.09,78092,
+1357,31,on_time,182.95,91.5,78090,
+1354,28,on_time,229.35,90.88,78091,
+1358,32,on_time,296.83,106.42,78088,
+1362,30,on_time,170.91,87.35,77942,
+1355,29,on_time,356.46,172.11,78089,
+1359,27,on_time,233.99,162.59,78092,
+1361,29,on_time,301.0,217.47,78090,
+1370,32,on_time,178.24,94.55,77942,
+1360,28,on_time,358.11,183.21,78091,
+1364,32,on_time,378.85,165.48,78088,
+1365,27,on_time,267.05,90.57,78092,
+1363,31,on_time,401.66,122.99,78089,
+1366,28,on_time,300.98,91.13,78090,
+1368,30,on_time,298.03,87.17,77942,
+1367,29,on_time,349.74,90.24,78091,
+1369,31,on_time,361.78,89.13,78088,
+1371,27,on_time,251.76,89.74,78092,
+1372,28,on_time,275.36,93.84,78089,
+1374,30,on_time,294.28,92.92,78090,
+1375,31,on_time,284.11,85.89,77942,
+1376,32,on_time,334.94,89.39,78091,
+1373,29,on_time,350.26,90.27,78088,
+1377,27,on_time,243.99,90.9,78092,
+1382,32,on_time,257.23,85.58,78089,
+1379,29,on_time,270.5,88.53,77942,
+1381,31,on_time,285.31,87.26,78090,
+1378,28,on_time,318.27,85.83,78091,
+1380,30,on_time,336.33,88.6,78088,
+1384,28,on_time,241.48,86.64,78089,
+1383,27,on_time,245.79,99.08,78092,
+1386,30,on_time,249.29,81.92,77942,
+1385,29,on_time,282.12,89.02,78090,
+1388,32,on_time,308.63,86.07,78091,
+1387,31,on_time,320.32,84.77,78088,
+1390,28,on_time,229.79,86.41,78092,
+1389,27,on_time,245.45,86.18,77942,
+1392,30,on_time,235.34,90.69,78089,
+1391,29,on_time,272.64,87.39,78090,
+1397,29,on_time,164.8,84.49,78091,
+1394,32,on_time,300.97,85.49,78088,
+1393,31,on_time,331.76,86.75,78092,
+1395,27,on_time,216.02,85.62,78089,
+1399,31,on_time,231.45,83.19,77942,
+1396,28,on_time,252.23,84.84,78090,
+1400,32,on_time,259.04,80.72,78091,
+1398,30,on_time,296.01,82.74,78088,
+1401,27,on_time,214.5,89.75,78092,
+1403,29,on_time,212.84,90.47,77942,
+1404,30,on_time,214.26,88.33,78089,
+1402,28,on_time,251.03,80.54,78091,
+1406,32,on_time,250.64,83.61,78090,
+1405,31,on_time,269.04,80.29,78088,
+1407,27,on_time,236.9,91.97,78089,
+1408,28,on_time,237.6,94.28,77942,
+1412,32,on_time,234.26,92.27,78092,
+1409,29,on_time,251.76,87.25,78088,
+1410,30,on_time,248.4,98.84,78091,
+1411,31,on_time,244.7,93.54,78090,
+1413,27,on_time,216.17,85.48,78092,
+1414,28,on_time,228.6,94.41,77942,
+1415,29,on_time,229.36,92.63,78090,
+1416,30,on_time,225.56,93.41,78089,
+1417,31,on_time,225.83,87.77,78091,
+1418,32,on_time,238.45,84.11,78088,
+1419,27,on_time,201.04,87.59,78092,
+1420,28,on_time,212.74,86.08,78090,
+1421,29,on_time,218.21,88.66,77942,
+1422,30,on_time,210.27,85.14,78091,
+1424,32,on_time,211.94,85.94,78088,
+1423,31,on_time,223.6,96.06,78089,
+1426,28,on_time,231.24,96.9,77942,
+1427,29,on_time,231.6,86.7,78092,
+1428,30,on_time,229.62,89.19,78089,
+1430,32,on_time,228.32,96.61,78091,
+1425,27,on_time,242.01,99.03,78088,
+1429,31,on_time,238.55,100.16,78090,
+1432,28,on_time,234.38,92.22,78089,
+1434,30,on_time,236.38,96.14,78090,
+1435,31,on_time,228.13,84.13,78091,
+1436,32,on_time,235.74,91.81,78088,
+1431,27,on_time,242.28,85.19,78092,
+1433,29,on_time,257.33,83.95,77942,
+1437,27,on_time,250.3,92.77,78090,
+1438,28,on_time,248.1,89.66,78092,
+1439,29,on_time,244.92,93.73,77942,
+1441,31,on_time,244.63,85.99,78089,
+1442,32,on_time,251.37,93.27,78088,
+1447,31,on_time,126.84,91.89,78091,
+1440,30,on_time,361.96,90.85,77942,
+1443,27,on_time,239.38,90.24,78089,
+1446,30,on_time,239.52,87.78,78090,
+1448,32,on_time,239.17,92.96,78088,
+1444,28,on_time,245.74,84.13,78091,
+1445,29,on_time,251.77,96.98,78092,
+1449,27,on_time,219.55,88.04,78090,
+1450,28,on_time,219.79,88.73,78089,
+1451,29,on_time,221.82,87.49,78091,
+1452,30,on_time,221.54,92.29,77942,
+1453,31,on_time,226.09,94.4,78088,
+1454,32,on_time,239.04,82.63,78092,
+1455,27,on_time,226.21,86.77,78091,
+1456,28,on_time,233.49,92.35,78089,
+1457,29,on_time,231.51,86.4,78088,
+1460,32,on_time,234.12,91.26,78092,
+1458,30,on_time,241.23,84.27,77942,
+1462,28,on_time,117.42,88.35,78090,
+1459,31,on_time,336.99,93.93,78091,
+1461,27,on_time,216.42,92.16,78088,
+1463,29,on_time,219.12,93.31,78092,
+1464,30,on_time,223.76,98.61,78089,
+1465,31,on_time,216.61,89.4,77942,
+1466,32,on_time,220.24,89.56,78090,
+1467,27,on_time,223.79,92.14,77942,
+1468,28,on_time,231.49,99.54,78091,
+1469,29,on_time,225.29,90.11,78088,
+1471,31,on_time,225.78,93.83,78090,
+1472,32,on_time,226.35,94.51,78089,
+1470,30,on_time,253.53,83.32,78092,
+1473,27,on_time,216.22,85.99,78088,
+1477,31,on_time,212.03,87.26,78091,
+1478,32,on_time,212.38,87.41,77942,
+1474,28,on_time,219.55,86.26,78089,
+1476,30,on_time,227.35,85.57,78090,
+1475,29,on_time,237.53,80.37,78092,
+1479,27,on_time,200.9,87.81,77942,
+1480,28,on_time,201.97,87.97,78088,
+1481,29,on_time,207.87,90.83,78091,
+1482,30,on_time,206.97,86.58,78089,
+1483,31,on_time,205.91,85.84,78090,
+1484,32,on_time,242.97,77.17,78092,
+1485,27,on_time,233.47,88.85,78092,
+1486,28,on_time,229.09,93.29,78090,
+1487,29,on_time,230.78,99.25,78089,
+1488,30,on_time,228.75,96.75,78091,
+1489,31,on_time,229.26,95.16,77942,
+1490,32,on_time,229.91,96.9,78088,
+1491,27,on_time,237.06,87.82,77942,
+1493,29,on_time,240.73,87.32,78089,
+1492,28,on_time,246.25,94.34,78091,
+1494,30,on_time,247.23,89.16,78088,
+1495,31,on_time,246.59,88.84,78090,
+1498,28,on_time,126.04,89.37,78092,
+1496,32,on_time,344.5,93.47,77942,
+1497,27,on_time,220.31,85.64,78091,
+1500,30,on_time,214.48,82.87,78089,
+1502,32,on_time,224.86,89.23,78092,
+1499,29,on_time,225.61,87.13,78090,
+1501,31,on_time,255.61,81.25,78088,
+1503,27,on_time,217.2,86.13,78092,
+1504,28,on_time,214.75,85.39,78090,
+1505,29,on_time,227.16,88.55,78091,
+1507,31,on_time,231.79,87.4,77942,
+1508,32,on_time,233.21,91.38,78089,
+1509,27,on_time,110.6,84.47,78088,
+1506,30,on_time,321.24,86.4,78090,
+1510,28,on_time,207.3,89.5,78092,
+1514,32,on_time,208.65,84.89,78089,
+1511,29,on_time,211.95,87.09,78091,
+1512,30,on_time,211.79,88.01,78088,
+1513,31,on_time,252.66,79.13,77942,
+1515,27,on_time,221.5,87.3,78089,
+1516,28,on_time,216.94,84.59,78088,
+1519,31,on_time,219.66,86.69,78092,
+1517,29,on_time,228.66,96.15,78090,
+1518,30,on_time,231.27,84.28,78091,
+1520,32,on_time,235.74,82.5,77942,
+1521,27,on_time,203.65,85.88,78090,
+1523,29,on_time,205.11,86.91,78088,
+1524,30,on_time,210.52,87.16,78092,
+1522,28,on_time,215.58,90.53,78089,
+1526,32,on_time,215.38,87.78,78091,
+1525,31,on_time,243.88,79.49,77942,
+1527,27,on_time,202.76,87.11,78088,
+1528,28,on_time,216.22,84.02,77942,
+1531,31,on_time,214.06,81.59,78092,
+1529,29,on_time,228.54,84.96,78091,
+1532,32,on_time,220.96,87.8,78090,
+1530,30,on_time,242.99,82.62,78089,
+1534,28,on_time,207.51,90.43,78088,
+1538,32,on_time,207.91,86.77,78092,
+1533,27,on_time,213.41,95.37,77942,
+1535,29,on_time,212.94,91.5,78091,
+1536,30,on_time,213.1,92.84,78090,
+1537,31,on_time,249.02,78.95,78089,
+1542,30,on_time,227.06,89.62,78091,
+1543,31,on_time,227.57,88.24,78092,
+1539,27,on_time,231.02,93.4,77942,
+1540,28,on_time,238.21,91.75,78089,
+1544,32,on_time,232.68,92.51,78090,
+1541,29,on_time,245.5,83.65,78088,
+1545,27,on_time,217.36,85.86,78090,
+1549,31,on_time,219.63,88.07,78091,
+1547,29,on_time,232.38,86.2,78092,
+1546,28,on_time,238.8,88.06,78089,
+1548,30,on_time,239.28,84.59,77942,
+1550,32,on_time,242.29,85.22,78088,
+1551,27,on_time,211.37,85.52,78092,
+1552,28,on_time,212.23,90.89,78091,
+1553,29,on_time,217.58,90.81,77942,
+1555,31,on_time,209.68,86.56,78090,
+1554,30,on_time,235.89,80.8,78089,
+1556,32,on_time,232.58,81.64,78088,
+1558,28,on_time,211.78,90.76,77942,
+1559,29,on_time,211.62,91.05,78092,
+1560,30,on_time,207.11,86.26,78091,
+1561,31,on_time,209.17,89.79,78090,
+1562,32,on_time,210.45,89.21,78088,
+1557,27,on_time,238.54,80.99,78089,
+1563,27,on_time,213.51,92.93,78091,
+1564,28,on_time,212.03,89.46,78092,
+1565,29,on_time,213.73,89.46,77942,
+1568,32,on_time,215.4,89.82,78089,
+1567,31,on_time,231.57,93.3,78088,
+1566,30,on_time,241.93,81.41,78090,
+1572,30,on_time,212.88,85.57,77942,
+1569,27,on_time,214.34,84.67,78088,
+1571,29,on_time,221.57,84.82,78091,
+1574,32,on_time,226.49,88.0,78089,
+1570,28,on_time,231.03,98.01,78092,
+1573,31,on_time,233.97,83.52,78090,
+1575,27,on_time,212.07,95.46,78091,
+1577,29,on_time,208.72,89.92,77942,
+1579,31,on_time,214.68,91.0,78092,
+1576,28,on_time,215.66,97.76,78088,
+1578,30,on_time,223.16,84.22,78089,
+1580,32,on_time,218.19,92.98,78090,
+1586,32,on_time,213.1,89.49,78091,
+1581,27,on_time,228.94,97.21,78088,
+1582,28,on_time,220.45,94.83,77942,
+1583,29,on_time,223.45,95.52,78092,
+1584,30,on_time,220.23,94.71,78090,
+1585,31,on_time,223.92,94.96,78089,
+1591,31,on_time,229.4,86.76,78088,
+1587,27,on_time,238.78,97.43,77942,
+1588,28,on_time,242.55,105.69,78092,
+1589,29,on_time,241.39,87.07,78091,
+1590,30,on_time,240.23,102.82,78090,
+1592,32,on_time,251.27,89.82,78089,
+1595,29,on_time,208.93,81.98,78088,
+1596,30,on_time,255.43,94.6,77942,
+1594,28,on_time,299.18,146.12,78090,
+1599,27,on_time,176.05,138.26,78092,
+1597,31,on_time,307.9,150.53,78089,
+1593,27,on_time,315.13,146.81,78091,
+1598,32,on_time,340.58,88.13,78088,
+1601,29,on_time,303.06,102.95,77942,
+1600,28,on_time,322.24,104.62,78092,
+1606,28,on_time,203.68,102.25,78091,
+1605,27,on_time,215.64,131.84,78090,
+1610,32,on_time,227.79,131.68,78089,
+1602,30,on_time,374.9,113.25,78088,
+1604,32,on_time,441.03,87.02,77942,
+1603,31,on_time,447.69,89.65,78091,
+1608,30,on_time,336.32,84.92,78092,
+1607,29,on_time,367.69,116.52,78090,
+1612,28,on_time,240.14,92.3,78089,
+1609,31,on_time,398.19,93.01,78088,
+1611,27,on_time,300.69,90.9,77942,
+1616,32,on_time,317.01,94.59,78091,
+1614,30,on_time,333.16,96.05,78092,
+1615,31,on_time,344.87,89.0,78089,
+1613,29,on_time,357.74,89.27,78090,
+1619,29,on_time,261.77,85.32,78088,
+1620,30,on_time,290.68,85.37,77942,
+1618,28,on_time,296.23,85.2,78091,
+1621,31,on_time,305.81,81.96,78092,
+1622,32,on_time,342.42,79.04,78090,
+1617,27,on_time,346.27,83.67,78089,
+1626,30,on_time,258.56,78.7,77942,
+1624,28,on_time,273.43,79.59,78092,
+1628,32,on_time,272.39,80.15,78091,
+1627,31,on_time,316.62,74.86,78089,
+1625,29,on_time,439.17,73.51,78090,
+1623,27,on_time,517.24,71.13,78088,
+1629,33,on_time,124.21,86.71,78092,
+1633,37,on_time,128.17,88.15,78088,
+1630,34,on_time,132.16,87.73,77942,
+1631,35,on_time,133.34,85.45,78091,
+1632,36,on_time,132.54,87.1,78090,
+1636,35,on_time,102.82,82.95,78089,
+1637,36,on_time,102.53,81.07,78091,
+1634,33,on_time,107.72,82.98,78090,
+1635,34,on_time,106.92,84.06,77942,
+1638,37,on_time,106.48,83.93,78088,
+1639,33,on_time,104.18,85.8,78090,
+1640,34,on_time,106.55,88.55,78091,
+1641,35,on_time,100.77,82.52,78088,
+1642,36,on_time,97.79,81.35,78089,
+1643,37,on_time,104.49,83.48,77942,
+1644,33,on_time,107.12,78.9,78088,
+1645,34,on_time,108.97,79.07,78090,
+1646,35,on_time,108.36,79.86,77942,
+1647,36,on_time,109.11,78.51,78092,
+1648,37,on_time,229.91,86.25,78091,
+1649,33,on_time,109.25,85.89,78089,
+1650,34,on_time,106.24,84.09,78092,
+1651,35,on_time,110.92,88.84,77942,
+1652,36,on_time,109.74,86.88,78090,
+1653,37,on_time,142.49,85.5,78088,
+1654,33,on_time,96.1,80.44,77942,
+1655,34,on_time,97.92,80.46,78090,
+1656,35,on_time,102.4,82.79,78092,
+1658,37,on_time,102.66,83.05,78091,
+1657,36,on_time,134.22,77.45,78088,
+1660,34,on_time,102.13,81.88,78091,
+1661,35,on_time,99.33,81.8,77942,
+1662,36,on_time,105.1,85.63,78089,
+1659,33,on_time,111.85,91.05,78092,
+1663,37,on_time,110.86,89.67,78090,
+1664,33,on_time,96.01,81.52,78088,
+1665,34,on_time,100.29,83.37,78089,
+1666,35,on_time,100.01,83.86,77942,
+1667,36,on_time,101.13,82.26,78092,
+1668,37,on_time,98.92,83.55,78090,
+1669,33,on_time,106.43,80.69,78092,
+1670,34,on_time,103.86,83.35,78091,
+1671,35,on_time,101.6,82.83,78089,
+1672,36,on_time,99.92,82.88,78088,
+1673,37,on_time,100.11,82.06,77942,
+1674,33,on_time,91.87,77.76,77942,
+1675,34,on_time,94.6,80.27,78088,
+1676,35,on_time,95.34,78.54,78089,
+1677,36,on_time,93.44,78.07,78090,
+1678,37,on_time,178.98,77.83,78092,
+1679,33,on_time,98.86,83.33,78089,
+1681,35,on_time,100.48,84.58,78088,
+1680,34,on_time,105.73,86.26,78091,
+1682,36,on_time,104.46,86.59,78090,
+1683,37,on_time,104.7,86.56,77942,
+1684,33,on_time,111.37,88.84,78088,
+1685,34,on_time,106.25,83.34,78090,
+1687,36,on_time,113.23,90.64,77942,
+1686,35,on_time,118.9,94.71,78091,
+1688,37,on_time,125.37,101.1,78092,
+1689,33,on_time,114.67,96.87,77942,
+1690,34,on_time,118.59,99.64,78090,
+1691,35,on_time,118.14,93.01,78091,
+1693,37,on_time,115.05,91.75,78089,
+1692,36,on_time,125.46,106.14,78088,
+1698,37,on_time,109.08,83.85,78092,
+1694,33,on_time,117.66,87.1,78089,
+1695,34,on_time,120.69,91.45,77942,
+1696,35,on_time,120.43,94.27,78091,
+1697,36,on_time,119.31,92.19,78088,
+1699,33,on_time,107.23,87.69,78092,
+1700,34,on_time,104.39,84.13,78088,
+1702,36,on_time,104.22,83.23,78091,
+1703,37,on_time,102.66,80.06,77942,
+1701,35,on_time,133.01,77.55,78090,
+1704,33,on_time,97.68,81.86,78092,
+1705,34,on_time,98.52,83.13,77942,
+1707,36,on_time,100.3,82.99,78088,
+1708,37,on_time,101.02,82.78,78089,
+1706,35,on_time,105.29,87.78,78091,
+1709,33,on_time,107.36,82.48,78089,
+1710,34,on_time,105.97,83.15,78092,
+1711,35,on_time,110.56,86.15,78088,
+1712,36,on_time,108.04,81.59,78091,
+1713,37,on_time,109.93,84.36,78090,
+1714,33,on_time,94.42,78.19,77942,
+1716,35,on_time,98.04,81.48,78090,
+1717,36,on_time,96.57,77.69,78088,
+1718,37,on_time,98.82,80.92,78089,
+1715,34,on_time,184.04,78.76,77942,
+1719,33,on_time,108.75,85.17,78091,
+1720,34,on_time,113.26,86.71,78090,
+1721,35,on_time,111.96,86.71,78088,
+1722,36,on_time,111.72,84.94,78092,
+1723,37,on_time,110.14,84.78,78089,
+1724,33,on_time,106.05,82.09,78090,
+1725,34,on_time,106.39,84.02,78092,
+1726,35,on_time,108.11,81.3,77942,
+1727,36,on_time,107.75,82.69,78088,
+1728,37,on_time,106.23,81.87,78091,
+1729,33,on_time,98.8,82.48,78090,
+1730,34,on_time,96.81,81.45,78091,
+1731,35,on_time,99.41,82.5,78088,
+1732,36,on_time,101.72,84.59,78092,
+1733,37,on_time,101.07,85.92,77942,
+1734,33,on_time,102.16,84.24,78092,
+1736,35,on_time,97.73,82.33,77942,
+1738,37,on_time,101.96,84.02,78090,
+1735,34,on_time,107.23,81.72,78088,
+1737,36,on_time,103.23,86.15,78091,
+1739,33,on_time,99.32,82.49,78088,
+1740,34,on_time,102.37,85.8,78091,
+1741,35,on_time,99.75,84.29,78089,
+1742,36,on_time,100.99,81.13,77942,
+1743,37,on_time,99.58,81.43,78092,
+1744,33,on_time,108.48,83.61,78089,
+1745,34,on_time,104.88,82.65,78090,
+1748,37,on_time,107.73,83.31,77942,
+1746,35,on_time,112.61,80.37,78092,
+1747,36,on_time,136.77,78.43,78091,
+1749,33,on_time,103.78,82.39,78088,
+1750,34,on_time,99.46,81.1,78090,
+1751,35,on_time,101.85,83.39,78092,
+1752,36,on_time,104.65,85.33,77942,
+1753,37,on_time,105.48,84.89,78089,
+1754,33,on_time,112.32,86.8,78089,
+1755,34,on_time,111.98,84.87,77942,
+1756,35,on_time,113.4,87.47,78090,
+1757,36,on_time,107.16,82.98,78088,
+1758,37,on_time,113.58,86.56,78092,
+1759,33,on_time,110.18,90.6,78089,
+1760,34,on_time,109.36,85.5,78091,
+1761,35,on_time,114.67,91.67,78088,
+1762,36,on_time,107.53,84.55,77942,
+1763,37,on_time,108.52,87.3,78090,
+1764,33,on_time,105.11,82.71,78090,
+1765,34,on_time,106.16,82.67,78088,
+1766,35,on_time,107.19,82.07,77942,
+1767,36,on_time,111.37,82.87,78091,
+1768,37,on_time,108.64,82.74,78092,
+1771,35,on_time,105.44,81.29,78088,
+1772,36,on_time,106.78,81.43,78089,
+1773,37,on_time,105.64,81.69,78090,
+1770,34,on_time,108.01,83.67,77942,
+1769,33,on_time,227.44,80.23,78091,
+1774,33,on_time,106.75,81.61,78090,
+1775,34,on_time,105.64,82.58,78088,
+1776,35,on_time,104.01,80.87,77942,
+1778,37,on_time,109.64,82.5,78092,
+1777,36,on_time,198.91,84.14,78091,
+1779,33,on_time,105.61,87.51,78090,
+1780,34,on_time,109.63,88.14,78092,
+1781,35,on_time,113.75,85.48,77942,
+1782,36,on_time,108.41,86.91,78088,
+1783,37,on_time,112.88,96.22,78089,
+1784,33,on_time,108.62,83.23,78089,
+1785,34,on_time,109.43,83.19,78090,
+1786,35,on_time,112.76,86.75,78088,
+1787,36,on_time,112.37,85.33,78091,
+1788,37,on_time,114.11,87.61,78092,
+1789,33,on_time,126.9,106.25,78089,
+1790,34,on_time,122.26,96.12,78090,
+1791,35,on_time,126.3,102.13,77942,
+1792,36,on_time,124.17,95.77,78088,
+1793,37,on_time,122.59,95.75,78092,
+1794,33,on_time,129.76,99.19,78092,
+1795,34,on_time,130.82,86.14,78089,
+1797,36,on_time,131.37,93.11,78090,
+1796,35,on_time,144.83,108.79,78088,
+1798,37,on_time,239.55,101.4,77942,
+1800,34,on_time,116.85,86.91,78089,
+1799,33,on_time,126.78,85.1,78091,
+1802,36,on_time,124.15,89.48,78092,
+1803,37,on_time,129.97,83.16,78090,
+1801,35,on_time,208.16,76.82,78088,
+1804,33,on_time,112.22,83.47,77942,
+1805,34,on_time,104.71,77.88,78092,
+1806,35,on_time,111.43,81.55,78089,
+1808,37,on_time,113.94,83.43,78091,
+1807,36,on_time,224.14,83.41,78090,
+1809,33,on_time,105.62,82.75,78088,
+1810,34,on_time,101.59,81.05,77942,
+1812,36,on_time,102.95,83.8,78091,
+1813,37,on_time,104.78,83.98,78092,
+1811,35,on_time,227.37,87.27,78091,
+1814,33,on_time,106.32,89.83,78090,
+1816,35,on_time,107.8,88.88,78092,
+1817,36,on_time,106.7,85.95,77942,
+1818,37,on_time,108.8,90.03,78088,
+1815,34,on_time,115.95,97.88,78089,
+1819,33,on_time,99.34,83.6,78089,
+1820,34,on_time,100.86,84.52,78092,
+1821,35,on_time,101.55,84.84,78091,
+1822,36,on_time,102.11,83.43,78090,
+1823,37,on_time,99.54,81.99,77942,
+1825,34,on_time,110.34,82.27,78088,
+1826,35,on_time,109.31,82.88,78089,
+1827,36,on_time,105.8,79.75,78092,
+1824,33,on_time,117.97,90.3,77942,
+1828,37,on_time,119.05,83.16,78090,
+1829,33,on_time,105.82,84.27,78092,
+1830,34,on_time,101.51,83.4,78091,
+1831,35,on_time,102.68,83.09,78090,
+1832,36,on_time,106.18,84.96,78089,
+1833,37,on_time,106.01,85.17,77942,
+1834,33,on_time,98.66,82.85,78091,
+1835,34,on_time,97.4,82.42,78092,
+1836,35,on_time,100.28,82.58,78090,
+1837,36,on_time,99.44,83.69,78089,
+1838,37,on_time,100.07,86.37,77942,
+1841,35,on_time,104.2,81.2,78091,
+1843,37,on_time,108.65,83.38,78089,
+1839,33,on_time,109.15,83.85,77942,
+1840,34,on_time,110.22,85.41,78092,
+1842,36,on_time,110.36,84.65,78090,
+1844,33,on_time,106.56,82.68,77942,
+1845,34,on_time,105.62,82.9,78088,
+1846,35,on_time,112.67,79.29,78091,
+1847,36,on_time,107.49,82.92,78090,
+1848,37,on_time,107.64,82.19,78089,
+1850,34,on_time,101.76,79.29,78088,
+1851,35,on_time,105.06,83.58,78089,
+1852,36,on_time,108.98,85.95,78091,
+1849,33,on_time,113.09,92.42,78092,
+1853,37,on_time,111.65,86.34,77942,
+1854,33,on_time,97.87,82.34,78092,
+1855,34,on_time,98.07,81.76,78089,
+1856,35,on_time,96.49,80.03,78088,
+1857,36,on_time,95.82,81.35,77942,
+1858,37,on_time,125.66,76.54,78091,
+1859,33,on_time,98.41,83.75,78088,
+1860,34,on_time,99.32,83.83,78092,
+1861,35,on_time,103.53,85.12,78090,
+1862,36,on_time,102.42,85.88,78091,
+1863,37,on_time,104.66,87.31,77942,
+1864,33,on_time,103.26,88.55,78090,
+1865,34,on_time,99.49,83.86,78089,
+1866,35,on_time,96.28,82.17,78092,
+1867,36,on_time,103.07,87.1,78088,
+1868,37,on_time,102.81,88.39,77942,
+1872,36,on_time,109.22,81.14,77942,
+1873,37,on_time,113.85,84.06,78090,
+1869,33,on_time,115.76,84.15,78091,
+1870,34,on_time,115.36,83.65,78088,
+1871,35,on_time,115.57,83.82,78089,
+1875,34,on_time,100.68,80.93,78091,
+1876,35,on_time,98.75,80.62,78089,
+1877,36,on_time,98.53,81.41,78092,
+1878,37,on_time,98.93,79.61,78088,
+1874,33,on_time,182.92,76.46,77942,
+1879,33,on_time,111.48,81.7,78089,
+1880,34,on_time,111.13,84.26,78092,
+1881,35,on_time,114.83,83.75,78090,
+1883,37,on_time,113.74,83.04,78091,
+1882,36,on_time,143.44,77.14,78088,
+1884,33,on_time,111.91,83.0,77942,
+1885,34,on_time,110.2,82.5,78089,
+1886,35,on_time,111.62,84.12,78092,
+1888,37,on_time,112.38,82.77,78090,
+1887,36,on_time,113.33,81.68,78091,
+1889,33,on_time,103.01,81.84,78091,
+1890,34,on_time,104.45,80.69,77942,
+1891,35,on_time,105.42,82.39,78089,
+1892,36,on_time,107.43,84.09,78092,
+1893,37,on_time,111.19,79.81,78090,
+1894,33,on_time,102.58,82.04,78090,
+1895,34,on_time,100.79,82.18,78091,
+1896,35,on_time,103.97,81.61,78088,
+1897,36,on_time,102.85,82.82,78092,
+1898,37,on_time,98.8,80.75,77942,
+1901,35,on_time,105.81,81.7,78090,
+1902,36,on_time,105.61,82.29,78089,
+1899,33,on_time,107.34,82.63,78092,
+1900,34,on_time,112.05,86.87,77942,
+1903,37,on_time,109.46,85.11,78088,
+1904,33,on_time,102.93,79.92,77942,
+1905,34,on_time,110.98,84.84,78089,
+1906,35,on_time,106.27,81.03,78092,
+1907,36,on_time,108.55,82.18,78088,
+1908,37,on_time,106.1,81.93,78090,
+1910,34,on_time,110.02,82.42,78090,
+1911,35,on_time,111.47,83.4,78088,
+1912,36,on_time,112.18,81.25,78089,
+1909,33,on_time,115.97,86.24,78091,
+1913,37,on_time,119.7,90.09,78092,
+1914,33,on_time,94.05,80.83,78091,
+1915,34,on_time,97.99,82.48,78092,
+1916,35,on_time,105.25,86.05,78089,
+1917,36,on_time,97.03,81.83,77942,
+1918,37,on_time,101.71,82.55,78088,
+1919,33,on_time,105.63,81.11,78089,
+1922,36,on_time,108.05,82.42,77942,
+1920,34,on_time,111.87,85.7,78091,
+1921,35,on_time,112.03,85.19,78088,
+1923,37,on_time,113.22,86.16,78092,
+1924,33,on_time,101.49,83.92,78092,
+1925,34,on_time,102.4,85.08,78089,
+1926,35,on_time,103.33,84.43,78088,
+1927,36,on_time,103.92,85.88,78091,
+1928,37,on_time,98.56,82.28,78090,
+1929,33,on_time,98.61,82.68,78092,
+1930,34,on_time,99.68,82.22,78089,
+1931,35,on_time,97.59,83.01,78091,
+1932,36,on_time,99.49,83.83,78088,
+1933,37,on_time,101.56,81.74,78090,
+1934,33,on_time,101.09,81.93,78090,
+1935,34,on_time,101.99,81.7,78091,
+1936,35,on_time,103.87,82.52,78092,
+1937,36,on_time,103.23,81.66,78088,
+1938,37,on_time,105.57,82.05,77942,
+1939,33,on_time,103.06,85.33,78092,
+1940,34,on_time,104.49,82.93,78090,
+1941,35,on_time,99.63,81.62,78091,
+1942,36,on_time,100.76,81.11,78089,
+1943,37,on_time,103.34,83.34,77942,
+1945,34,on_time,99.71,83.31,78089,
+1944,33,on_time,100.47,82.49,77942,
+1946,35,on_time,105.44,87.36,78092,
+1947,36,on_time,102.1,85.84,78088,
+1948,37,on_time,101.09,81.41,78090,
+1949,33,on_time,98.42,82.95,78091,
+1950,34,on_time,98.71,84.72,78088,
+1951,35,on_time,101.94,86.37,78090,
+1952,36,on_time,102.21,86.15,78092,
+1953,37,on_time,101.01,86.34,78089,
+1954,38,on_time,135.8,81.48,78091,
+1955,39,on_time,142.22,84.65,77942,
+1956,40,on_time,138.1,81.88,78088,
+1957,41,on_time,139.17,81.86,78090,
+1958,38,on_time,102.93,77.93,78091,
+1959,39,on_time,103.11,77.41,78088,
+1960,40,on_time,106.84,78.67,77942,
+1961,41,on_time,105.43,78.54,78092,
+1962,38,on_time,94.9,78.35,78090,
+1963,39,on_time,95.84,80.45,78091,
+1964,40,on_time,93.49,78.28,78089,
+1965,41,on_time,94.65,78.22,77942,
+1966,38,on_time,94.2,77.26,78092,
+1967,39,on_time,93.72,78.24,78090,
+1968,40,on_time,95.76,78.75,78089,
+1969,41,on_time,95.57,78.2,77942,
+1970,38,on_time,101.42,79.68,78089,
+1971,39,on_time,100.26,79.49,78090,
+1972,40,on_time,102.65,81.53,78091,
+1973,41,on_time,103.58,82.21,78092,
+1974,38,on_time,100.91,78.33,78092,
+1975,39,on_time,104.62,79.03,77942,
+1977,41,on_time,101.96,78.47,78088,
+1976,40,on_time,105.38,81.78,78089,
+1978,38,on_time,99.15,78.19,77942,
+1979,39,on_time,98.17,77.94,78091,
+1980,40,on_time,97.95,79.03,78089,
+1981,41,on_time,99.55,78.04,78088,
+1982,38,on_time,102.63,77.86,78090,
+1983,39,on_time,103.9,77.27,78089,
+1984,40,on_time,104.13,78.47,78092,
+1985,41,on_time,104.99,78.05,77942,
+1986,38,on_time,96.75,79.75,78089,
+1987,39,on_time,93.34,77.72,78088,
+1988,40,on_time,95.24,78.61,78091,
+1989,41,on_time,97.61,80.11,78090,
+1990,38,on_time,98.48,79.74,78088,
+1991,39,on_time,101.62,81.48,78092,
+1992,40,on_time,101.3,81.97,78091,
+1993,41,on_time,107.91,86.92,78090,
+1994,38,on_time,110.69,81.59,78091,
+1995,39,on_time,111.88,83.63,78088,
+1996,40,on_time,112.97,83.31,77942,
+1997,41,on_time,116.2,86.45,78089,
+1998,38,on_time,100.64,77.25,78088,
+1999,39,on_time,104.77,80.11,78091,
+2000,40,on_time,101.66,78.65,78090,
+2001,41,on_time,103.74,79.03,77942,
+2002,38,on_time,111.2,79.63,78092,
+2003,39,on_time,106.83,80.19,77942,
+2004,40,on_time,109.11,82.57,78090,
+2005,41,on_time,107.19,80.95,78088,
+2007,39,on_time,89.84,76.68,78089,
+2006,38,on_time,92.37,78.78,78092,
+2008,40,on_time,91.74,77.77,78088,
+2009,41,on_time,93.29,78.99,78091,
+2010,38,on_time,101.74,78.77,78092,
+2011,39,on_time,105.21,81.23,78088,
+2012,40,on_time,103.54,80.18,78089,
+2013,41,on_time,105.04,81.03,78091,
+2014,38,on_time,93.54,77.98,78089,
+2015,39,on_time,95.32,78.4,77942,
+2016,40,on_time,94.62,78.28,78092,
+2017,41,on_time,96.01,79.21,78088,
+2018,38,on_time,108.14,80.39,78088,
+2019,39,on_time,106.8,79.02,78090,
+2020,40,on_time,108.32,79.4,78091,
+2021,41,on_time,106.48,78.18,78092,
+2022,38,on_time,93.06,77.73,78092,
+2023,39,on_time,93.83,78.48,78089,
+2024,40,on_time,91.95,77.56,78088,
+2025,41,on_time,94.96,79.59,77942,
+2026,38,on_time,98.17,78.83,78088,
+2027,39,on_time,96.01,77.71,78091,
+2028,40,on_time,94.99,77.32,77942,
+2029,41,on_time,98.88,78.97,78092,
+2030,38,on_time,98.45,78.33,78090,
+2031,39,on_time,96.36,77.39,78088,
+2032,40,on_time,96.53,76.86,78091,
+2033,41,on_time,98.86,77.29,77942,
+2034,38,on_time,95.75,76.42,78090,
+2035,39,on_time,100.15,79.19,78088,
+2036,40,on_time,100.84,80.15,77942,
+2037,41,on_time,101.36,79.86,78092,
+2038,38,on_time,98.23,79.2,78088,
+2039,39,on_time,101.49,81.39,78089,
+2040,40,on_time,103.21,82.94,78090,
+2041,41,on_time,101.78,81.46,78091,
+2042,38,on_time,103.25,78.95,77942,
+2043,39,on_time,104.58,79.27,78089,
+2044,40,on_time,105.11,80.47,78088,
+2045,41,on_time,102.99,77.42,78091,
+2046,38,on_time,100.49,79.48,78092,
+2048,40,on_time,100.76,78.36,78090,
+2049,41,on_time,100.9,78.9,78088,
+2047,39,on_time,127.63,74.77,77942,
+2050,38,on_time,93.95,79.02,77942,
+2051,39,on_time,94.42,78.41,78090,
+2052,40,on_time,95.58,78.53,78088,
+2053,41,on_time,94.24,77.61,78089,
+2058,46,on_time,100.54,71.91,77942,
+2057,45,on_time,181.29,69.35,77942,
+2054,42,on_time,265.0,69.55,77942,
+2056,44,on_time,351.54,69.35,77942,
+2061,43,on_time,318.2,69.86,77942,
+2055,43,on_time,531.29,71.04,77942,
+2059,47,on_time,625.48,71.12,77942,
+2062,44,on_time,598.76,71.57,77942,
+2060,42,on_time,693.7,70.98,77942,
+2065,47,on_time,803.57,85.88,77942,
+2064,46,on_time,915.37,89.55,77942,
+2063,45,dropped_deadline,1005.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9936034590937197)"
+2066,42,on_time,915.86,98.02,77942,
+2118,46,dropped_full,,,,
+2119,47,dropped_full,,,,
+2067,43,dropped_deadline,1005.58,,,Frame deadline expired at the server
+2068,44,dropped_deadline,1005.96,,,Frame deadline expired at the server
+2069,45,dropped_deadline,1005.8,,,Frame deadline expired at the server
+2070,46,dropped_deadline,1006.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9953086255118251)"
+2071,47,dropped_deadline,1003.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9949599173851311)"
+2125,47,dropped_full,,,,
+2073,43,dropped_deadline,1005.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9870740422047675)"
+2074,44,dropped_deadline,1004.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9867006675340235)"
+2075,45,dropped_deadline,1004.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9861359591595829)"
+2076,46,dropped_deadline,1004.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9858137094415724)"
+2077,47,dropped_deadline,1004.73,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9854101673699915)"
+2072,42,dropped_deadline,1006.3,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9874334591440856)"
+2078,42,dropped_deadline,1004.17,,,Frame deadline expired at the server
+2079,43,dropped_deadline,1004.44,,,Frame deadline expired at the server
+2080,44,dropped_deadline,1004.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.988898292183876)"
+2081,45,dropped_deadline,1003.47,,,Frame deadline expired at the server
+2082,46,dropped_deadline,1003.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9882975840009749)"
+2083,47,dropped_deadline,1003.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9879149170592427)"
+2088,46,on_time,981.37,72.42,77942,
+2087,45,dropped_deadline,1002.76,,,Frame deadline expired at the server
+2084,42,dropped_deadline,1005.14,,,Frame deadline expired at the server
+2085,43,dropped_deadline,1006.25,,,Frame deadline expired at the server
+2086,44,dropped_deadline,1005.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9946173341013491)"
+2089,47,dropped_deadline,1005.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9930153749883175)"
+2109,43,on_time,609.0,78.13,77942,
+2090,42,dropped_deadline,1010.35,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.99742087488994)"
+2091,43,dropped_deadline,1010.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9973385841585696)"
+2092,44,dropped_deadline,1008.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.996486334130168)"
+2093,45,dropped_deadline,1008.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9959899168461561)"
+2094,46,dropped_deadline,1009.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9954492920078337)"
+2095,47,dropped_deadline,1005.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9949668338522315)"
+2096,42,dropped_deadline,1007.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991924709174782)"
+2097,43,dropped_deadline,1007.9,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991829541977495)"
+2098,44,dropped_deadline,1007.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9912106250412762)"
+2099,45,dropped_deadline,1007.39,,,Frame deadline expired at the server
+2100,46,dropped_deadline,1006.34,,,Frame deadline expired at the server
+2101,47,dropped_deadline,1007.03,,,Frame deadline expired at the server
+2102,42,dropped_deadline,1005.11,,,Frame deadline expired at the server
+2103,43,dropped_deadline,1023.52,,,Frame deadline expired at the server
+2104,44,dropped_deadline,1022.47,,,Frame deadline expired at the server
+2105,45,dropped_deadline,1022.84,,,Frame deadline expired at the server
+2106,46,dropped_deadline,1023.73,,,Frame deadline expired at the server
+2107,47,dropped_deadline,1021.89,,,Frame deadline expired at the server
+2108,42,dropped_deadline,1007.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9963881252333522)"
+2110,44,dropped_deadline,1006.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9958920422941446)"
+2111,45,dropped_deadline,1007.08,,,Frame deadline expired at the server
+2112,46,dropped_deadline,1007.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9951091255061328)"
+2113,47,dropped_deadline,1005.41,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9946438753977418)"
+2116,44,on_time,981.35,79.72,77942,
+2114,42,dropped_deadline,1004.71,,,Frame deadline expired at the server
+2115,43,dropped_deadline,1005.37,,,Frame deadline expired at the server
+2117,45,dropped_deadline,1003.65,,,Frame deadline expired at the server
+2138,42,on_time,612.25,83.39,77942,
+2173,47,dropped_full,,,,
+2120,42,dropped_deadline,1005.16,,,Frame deadline expired at the server
+2121,43,dropped_deadline,1004.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9887346671894193)"
+2122,44,dropped_deadline,1005.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9881726671010256)"
+2123,45,dropped_deadline,1004.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9877681671641767)"
+2124,46,dropped_deadline,1004.66,,,Frame deadline expired at the server
+2179,47,dropped_full,,,,
+2126,42,dropped_deadline,1006.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9951552920974791)"
+2127,43,dropped_deadline,1008.34,,,Frame deadline expired at the server
+2128,44,dropped_deadline,1007.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9945493754930794)"
+2129,45,dropped_deadline,1007.69,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9939383342862129)"
+2130,46,dropped_deadline,1007.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9936652504839003)"
+2131,47,dropped_deadline,1008.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9927887502126396)"
+2164,44,on_time,322.93,96.58,77942,
+2132,42,dropped_deadline,1005.78,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.992952334228903)"
+2133,43,dropped_deadline,1005.99,,,Frame deadline expired at the server
+2134,44,dropped_deadline,1009.3,,,Frame deadline expired at the server
+2135,45,dropped_deadline,1009.56,,,Frame deadline expired at the server
+2136,46,dropped_deadline,1009.03,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9878665842115879)"
+2137,47,dropped_deadline,1007.0,,,Frame deadline expired at the server
+2139,43,dropped_deadline,1006.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9958162093535066)"
+2140,44,dropped_deadline,1010.17,,,Frame deadline expired at the server
+2141,45,dropped_deadline,1008.25,,,Frame deadline expired at the server
+2142,46,dropped_deadline,1005.21,,,Frame deadline expired at the server
+2143,47,dropped_deadline,1005.78,,,Frame deadline expired at the server
+2144,42,dropped_deadline,1011.4,,,Frame deadline expired at the server
+2145,43,dropped_deadline,1011.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9967600000090897)"
+2146,44,dropped_deadline,1011.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.995255125220865)"
+2147,45,dropped_deadline,1008.29,,,Frame deadline expired at the server
+2148,46,dropped_deadline,1009.82,,,Frame deadline expired at the server
+2149,47,dropped_deadline,1008.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9929636670276523)"
+2150,42,dropped_deadline,1009.55,,,Frame deadline expired at the server
+2151,43,dropped_deadline,1011.15,,,Frame deadline expired at the server
+2152,44,dropped_deadline,1009.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9910773341543972)"
+2153,45,dropped_deadline,1008.29,,,Frame deadline expired at the server
+2154,46,dropped_deadline,1008.41,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9887815001420677)"
+2155,47,dropped_deadline,1007.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9878976251929998)"
+2156,42,dropped_deadline,1006.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9892507921904325)"
+2157,43,dropped_deadline,1020.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9888643748126924)"
+2158,44,dropped_deadline,1007.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9885099590755999)"
+2159,45,dropped_deadline,1006.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.987834291998297)"
+2160,46,dropped_deadline,1006.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.987466000020504)"
+2161,47,dropped_deadline,1006.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9867798751220107)"
+2162,42,dropped_deadline,1008.16,,,Frame deadline expired at the server
+2163,43,dropped_deadline,1007.72,,,Frame deadline expired at the server
+2165,45,dropped_deadline,1007.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9863992920145392)"
+2166,46,dropped_deadline,1005.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9861609172075987)"
+2167,47,dropped_deadline,1005.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9846204998902977)"
+2168,42,dropped_deadline,1008.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991279583889991)"
+2169,43,dropped_deadline,1007.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9903713339008391)"
+2170,44,dropped_deadline,1007.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9900086671113968)"
+2171,45,dropped_deadline,1007.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9895921251736581)"
+2172,46,dropped_deadline,1007.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9892336251214147)"
+2174,42,dropped_deadline,1006.03,,,Frame deadline expired at the server
+2175,43,dropped_deadline,1006.93,,,Frame deadline expired at the server
+2176,44,dropped_deadline,1005.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9948502504266798)"
+2177,45,dropped_deadline,1007.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.994015334174037)"
+2178,46,dropped_deadline,1004.94,,,Frame deadline expired at the server
+2180,42,dropped_deadline,1008.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9846590841189027)"
+2181,43,dropped_deadline,1009.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9837124170735478)"
+2182,44,dropped_deadline,1006.14,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9828937090933323)"
+2183,45,dropped_deadline,1007.95,,,Frame deadline expired at the server
+2184,46,dropped_deadline,1010.96,,,Frame deadline expired at the server
+2185,47,dropped_deadline,1008.3,,,Frame deadline expired at the server
+2186,42,dropped_deadline,1005.66,,,Frame deadline expired at the server
+2187,43,dropped_deadline,1006.14,,,Frame deadline expired at the server
+2188,44,dropped_deadline,1004.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9933104594238102)"
+2190,46,dropped_deadline,1004.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9924901253543794)"
+2191,47,dropped_deadline,1004.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9920526673085988)"
+2189,45,dropped_deadline,1006.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9927657921798527)"
+2192,42,late,1000.39,94.35,77942,
+2193,43,dropped_deadline,1010.8,,,Frame deadline expired at the server
+2194,44,dropped_deadline,1008.12,,,Frame deadline expired at the server
+2195,45,dropped_deadline,1008.33,,,Frame deadline expired at the server
+2196,46,dropped_deadline,1007.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.98664675001055)"
+2197,47,dropped_deadline,1007.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9847508752718568)"
+2198,48,on_time,139.65,93.94,78199,
+2199,49,on_time,134.88,88.11,78198,
+2201,51,on_time,138.97,93.48,78197,
+2202,52,on_time,134.41,89.8,78200,
+2203,53,on_time,140.64,93.17,78196,
+2200,50,on_time,236.39,90.68,77942,
+2205,49,on_time,119.65,90.97,78198,
+2206,50,on_time,120.23,88.67,78199,
+2207,51,on_time,114.72,90.74,78200,
+2208,52,on_time,116.59,88.17,78197,
+2209,53,on_time,121.09,91.84,78196,
+2204,48,on_time,229.93,88.88,78199,
+2210,48,on_time,115.25,91.94,78198,
+2211,49,on_time,108.66,89.04,78197,
+2212,50,on_time,109.91,89.58,78196,
+2213,51,on_time,108.51,88.06,77942,
+2215,53,on_time,108.86,87.18,78200,
+2214,52,on_time,234.17,82.86,78200,
+2216,48,on_time,110.76,83.25,78196,
+2221,53,on_time,115.55,84.69,78199,
+2218,50,on_time,116.65,84.49,77942,
+2219,51,on_time,117.89,82.23,78197,
+2217,49,on_time,210.39,88.91,78196,
+2220,52,on_time,208.48,83.25,77942,
+2225,51,on_time,106.88,83.22,78199,
+2227,53,on_time,107.85,85.09,78198,
+2222,48,on_time,112.59,82.88,78200,
+2224,50,on_time,116.23,83.59,78197,
+2223,49,on_time,199.54,82.41,78196,
+2226,52,on_time,203.56,87.32,78198,
+2228,48,on_time,108.5,81.34,78200,
+2229,49,on_time,118.04,82.9,77942,
+2230,50,on_time,116.71,86.41,78197,
+2232,52,on_time,114.29,82.26,78199,
+2231,51,on_time,209.45,87.06,78198,
+2233,53,on_time,202.22,79.81,78200,
+2235,49,on_time,111.43,83.19,78197,
+2237,51,on_time,111.76,80.69,78199,
+2238,52,on_time,117.96,87.47,78196,
+2234,48,on_time,207.87,86.02,77942,
+2236,50,on_time,205.99,84.92,78200,
+2239,53,on_time,206.23,83.73,78198,
+2241,49,on_time,109.6,87.59,78199,
+2242,50,on_time,101.03,82.8,78196,
+2243,51,on_time,110.77,85.93,78197,
+2240,48,on_time,186.65,74.68,77942,
+2244,52,on_time,185.16,74.89,78200,
+2245,53,on_time,186.12,76.2,78198,
+2246,54,on_time,121.3,80.17,78198,
+2247,55,on_time,120.82,81.3,78197,
+2248,56,on_time,122.87,79.6,78196,
+2249,57,on_time,122.55,83.48,78200,
+2250,54,on_time,95.06,78.57,78198,
+2251,55,on_time,97.33,78.12,78199,
+2252,56,on_time,96.0,77.84,78196,
+2253,57,on_time,97.1,79.26,78200,
+2254,54,on_time,93.87,80.73,78199,
+2256,56,on_time,93.05,79.16,78196,
+2257,57,on_time,92.1,77.41,78198,
+2255,55,on_time,97.43,82.92,77942,
+2258,54,on_time,103.0,80.5,78200,
+2260,56,on_time,103.21,80.44,77942,
+2261,57,on_time,101.62,78.68,78197,
+2259,55,on_time,104.99,82.25,78198,
+2263,55,on_time,119.45,89.43,78199,
+2264,56,on_time,119.13,90.62,78197,
+2262,54,on_time,141.09,111.84,77942,
+2265,57,on_time,129.4,98.69,78196,
+2268,56,on_time,112.33,86.37,78200,
+2267,55,on_time,143.76,112.39,78197,
+2269,57,on_time,141.77,100.0,78199,
+2266,54,on_time,153.18,126.04,78196,
+2270,54,on_time,114.23,79.36,77942,
+2271,55,on_time,112.7,80.05,78199,
+2272,56,on_time,112.86,79.03,78197,
+2273,57,on_time,115.07,79.22,78198,
+2274,54,on_time,98.28,78.49,78200,
+2275,55,on_time,97.05,78.47,78198,
+2276,56,on_time,98.89,78.74,77942,
+2277,57,on_time,99.61,79.22,78196,
+2280,56,on_time,106.18,78.08,77942,
+2281,57,on_time,106.77,77.09,78199,
+2278,54,on_time,109.04,80.17,78197,
+2279,55,on_time,109.88,79.95,78200,
+2282,54,on_time,100.02,78.86,78199,
+2283,55,on_time,106.52,81.77,78198,
+2284,56,on_time,105.47,82.24,78197,
+2285,57,on_time,105.31,82.27,77942,
+2286,54,on_time,100.18,78.16,78197,
+2287,55,on_time,101.3,77.57,78200,
+2288,56,on_time,103.12,80.69,78199,
+2289,57,on_time,102.2,79.26,78198,
+2290,54,on_time,91.1,77.45,78200,
+2291,55,on_time,93.12,78.15,78199,
+2292,56,on_time,95.08,79.45,78197,
+2293,57,on_time,93.37,78.86,78196,
+2294,54,on_time,110.44,80.37,78196,
+2295,55,on_time,109.03,78.1,77942,
+2296,56,on_time,109.81,78.55,78198,
+2297,57,on_time,107.94,77.96,78200,
+2298,54,on_time,95.93,78.45,77942,
+2299,55,on_time,94.53,77.6,78196,
+2300,56,on_time,97.01,78.99,78197,
+2301,57,on_time,97.95,79.24,78200,
+2302,54,on_time,93.97,78.33,78198,
+2303,55,on_time,96.69,80.99,77942,
+2304,56,on_time,95.16,78.52,78200,
+2305,57,on_time,95.95,79.21,78197,
+2306,54,on_time,101.9,79.14,78200,
+2307,55,on_time,104.11,79.51,78198,
+2308,56,on_time,102.96,78.07,77942,
+2309,57,on_time,103.25,79.06,78197,
+2311,55,on_time,95.56,77.61,77942,
+2310,54,on_time,98.88,79.6,78200,
+2312,56,on_time,96.8,77.33,78199,
+2313,57,on_time,99.68,80.66,78196,
+2314,58,on_time,109.3,78.96,77942,
+2315,59,on_time,288.52,73.76,77942,
+2318,62,on_time,370.65,70.55,77942,
+2316,60,on_time,457.05,70.18,77942,
+2323,62,on_time,424.96,69.38,77942,
+2319,58,on_time,512.76,69.75,77942,
+2320,59,on_time,603.61,72.58,77942,
+2322,61,on_time,694.38,69.86,77942,
+2321,60,on_time,788.28,70.77,77942,
+2317,61,dropped_deadline,1007.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9949651253409684)"
+2326,60,on_time,759.37,71.32,77942,
+2324,58,on_time,854.49,80.0,77942,
+2328,62,on_time,960.13,83.63,77942,
+2325,59,dropped_deadline,1004.08,,,Frame deadline expired at the server
+2327,61,dropped_deadline,1004.97,,,Frame deadline expired at the server
+2329,58,dropped_deadline,1006.03,,,Frame deadline expired at the server
+2330,59,dropped_deadline,1005.48,,,Frame deadline expired at the server
+2331,60,dropped_deadline,1005.12,,,Frame deadline expired at the server
+2332,61,dropped_deadline,1006.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9940951252356172)"
+2333,62,dropped_deadline,1004.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9940602094866335)"
+2334,58,dropped_deadline,1004.29,,,Frame deadline expired at the server
+2335,59,dropped_deadline,1006.32,,,Frame deadline expired at the server
+2336,60,dropped_deadline,1005.43,,,Frame deadline expired at the server
+2337,61,dropped_deadline,1007.23,,,Frame deadline expired at the server
+2338,62,dropped_deadline,1003.52,,,Frame deadline expired at the server
+2339,58,dropped_deadline,1004.28,,,Frame deadline expired at the server
+2340,59,dropped_deadline,1005.05,,,Frame deadline expired at the server
+2341,60,dropped_deadline,1003.54,,,Frame deadline expired at the server
+2342,61,dropped_deadline,1004.61,,,Frame deadline expired at the server
+2343,62,dropped_deadline,1003.32,,,Frame deadline expired at the server
+2344,58,on_time,974.87,76.52,77942,
+2345,59,dropped_deadline,1003.86,,,Frame deadline expired at the server
+2346,60,dropped_deadline,1004.31,,,Frame deadline expired at the server
+2347,61,dropped_deadline,1003.64,,,Frame deadline expired at the server
+2348,62,dropped_deadline,1003.16,,,Frame deadline expired at the server
+2352,61,on_time,974.99,76.53,77942,
+2349,58,dropped_deadline,1003.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9949807091616094)"
+2350,59,dropped_deadline,1003.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9948377092368901)"
+2351,60,dropped_deadline,1003.69,,,Frame deadline expired at the server
+2353,62,dropped_deadline,1003.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.993514833971858)"
+2358,67,on_time,114.73,83.34,77942,
+2354,63,on_time,122.72,86.56,78274,
+2355,64,on_time,119.35,86.95,78275,
+2356,65,on_time,122.96,88.03,78276,
+2357,66,on_time,121.19,87.86,78273,
+2359,63,on_time,108.27,86.91,78274,
+2360,64,on_time,106.73,87.21,78275,
+2361,65,on_time,103.36,84.72,78276,
+2362,66,on_time,107.25,84.51,78273,
+2363,67,on_time,108.92,85.74,78272,
+2364,63,on_time,113.24,87.69,77942,
+2365,64,on_time,106.39,81.94,78274,
+2366,65,on_time,112.33,86.35,78275,
+2367,66,on_time,111.38,85.07,78276,
+2368,67,on_time,113.11,86.55,78273,
+2369,63,on_time,105.76,84.11,77942,
+2370,64,on_time,104.92,86.59,78272,
+2372,66,on_time,101.6,81.84,78276,
+2373,67,on_time,109.42,87.55,78273,
+2371,65,on_time,130.03,76.42,78275,
+2374,63,on_time,107.93,83.08,77942,
+2375,64,on_time,106.41,82.45,78272,
+2376,65,on_time,112.76,86.66,78276,
+2377,66,on_time,110.7,85.27,78274,
+2378,67,on_time,110.08,83.75,78275,
+2380,64,on_time,109.17,82.69,77942,
+2381,65,on_time,109.44,83.5,78275,
+2379,63,on_time,113.08,84.88,78276,
+2382,66,on_time,112.76,82.19,78273,
+2383,67,on_time,111.89,85.14,78272,
+2387,66,on_time,104.59,80.78,78274,
+2384,63,on_time,109.38,83.37,78276,
+2385,64,on_time,109.55,82.06,77942,
+2386,65,on_time,109.8,83.79,78272,
+2388,67,on_time,137.8,78.09,78275,
+2389,63,on_time,98.47,83.64,78274,
+2390,64,on_time,102.23,83.26,78276,
+2391,65,on_time,100.34,86.49,77942,
+2392,66,on_time,100.78,82.75,78273,
+2393,67,on_time,102.09,80.76,78272,
+2395,69,on_time,105.04,79.44,77942,
+2397,71,on_time,283.22,71.79,77942,
+2396,70,on_time,367.94,70.57,77942,
+2394,68,on_time,457.84,69.05,77942,
+2399,73,on_time,549.35,70.53,77942,
+2400,68,on_time,516.63,70.54,77942,
+2398,72,on_time,732.98,72.69,77942,
+2402,70,on_time,702.56,70.75,77942,
+2405,73,on_time,803.71,72.1,77942,
+2404,72,on_time,900.23,72.9,77942,
+2401,69,late,1000.27,74.46,77942,
+2403,71,dropped_deadline,1003.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9886035420931876)"
+2457,71,dropped_full,,,,
+2458,72,dropped_full,,,,
+2459,73,dropped_full,,,,
+2408,70,on_time,996.22,93.12,77942,
+2406,68,dropped_deadline,1005.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9962545838207006)"
+2407,69,dropped_deadline,1005.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9959013340994716)"
+2409,71,dropped_deadline,1006.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9952536248601973)"
+2410,72,dropped_deadline,1005.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9942708751186728)"
+2411,73,dropped_deadline,1004.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9937504171393812)"
+2412,68,dropped_deadline,1005.89,,,Frame deadline expired at the server
+2413,69,dropped_deadline,1004.63,,,Frame deadline expired at the server
+2415,71,dropped_deadline,1005.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9898732919245958)"
+2416,72,dropped_deadline,1004.11,,,Frame deadline expired at the server
+2417,73,dropped_deadline,1004.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989157416857779)"
+2414,70,dropped_deadline,1006.36,,,Frame deadline expired at the server
+2427,71,on_time,810.94,78.93,77942,
+2418,68,dropped_deadline,1007.39,,,Frame deadline expired at the server
+2419,69,dropped_deadline,1006.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9899347089231014)"
+2420,70,dropped_deadline,1007.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.98967200005427)"
+2421,71,dropped_deadline,1010.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989287958946079)"
+2422,72,dropped_deadline,1005.15,,,Frame deadline expired at the server
+2423,73,dropped_deadline,1005.88,,,Frame deadline expired at the server
+2424,68,dropped_deadline,1005.52,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9892046670429409)"
+2425,69,dropped_deadline,1005.19,,,Frame deadline expired at the server
+2426,70,dropped_deadline,1004.9,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9885479588992894)"
+2428,72,dropped_deadline,1003.38,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9878934998996556)"
+2429,73,dropped_deadline,1004.66,,,Frame deadline expired at the server
+2432,70,on_time,996.22,78.94,77942,
+2430,68,dropped_deadline,1005.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9945640838705003)"
+2431,69,dropped_deadline,1005.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9944929168559611)"
+2433,71,dropped_deadline,1005.14,,,Frame deadline expired at the server
+2434,72,dropped_deadline,1005.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9933979590423405)"
+2435,73,dropped_deadline,1004.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9923197920434177)"
+2468,70,on_time,365.71,73.42,77942,
+2436,68,dropped_deadline,1004.33,,,Frame deadline expired at the server
+2437,69,dropped_deadline,1004.73,,,Frame deadline expired at the server
+2438,70,dropped_deadline,1003.63,,,Frame deadline expired at the server
+2439,71,dropped_deadline,1003.21,,,Frame deadline expired at the server
+2440,72,dropped_deadline,1002.96,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9919243343174458)"
+2441,73,dropped_deadline,1002.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9918917920440435)"
+2442,68,dropped_deadline,1011.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9987280843779445)"
+2443,69,dropped_deadline,1010.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9983324171043932)"
+2444,70,dropped_deadline,1004.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9979881253093481)"
+2445,71,dropped_deadline,1010.06,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9975521671585739)"
+2446,72,dropped_deadline,1006.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9972702502273023)"
+2447,73,dropped_deadline,1008.49,,,Frame deadline expired at the server
+2482,72,on_time,289.3,73.53,77942,
+2449,69,dropped_deadline,1005.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9890547920949757)"
+2450,70,dropped_deadline,1005.07,,,Frame deadline expired at the server
+2451,71,dropped_deadline,1003.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9887375002726912)"
+2452,72,dropped_deadline,1004.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9883299171924591)"
+2453,73,dropped_deadline,1004.62,,,Frame deadline expired at the server
+2448,68,dropped_deadline,1006.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9891340839676559)"
+2456,70,dropped_deadline,1003.94,,,Frame deadline expired at the server
+2454,68,dropped_deadline,1005.3,,,Frame deadline expired at the server
+2455,69,dropped_deadline,1005.86,,,Frame deadline expired at the server
+2513,73,dropped_full,,,,
+2460,68,dropped_deadline,1009.62,,,Frame deadline expired at the server
+2461,69,dropped_deadline,1009.26,,,Frame deadline expired at the server
+2462,70,dropped_deadline,1008.55,,,Frame deadline expired at the server
+2463,71,dropped_deadline,1007.27,,,Frame deadline expired at the server
+2464,72,dropped_deadline,1007.84,,,Frame deadline expired at the server
+2465,73,dropped_deadline,1005.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9897718750871718)"
+2466,68,on_time,984.85,74.72,77942,
+2467,69,dropped_deadline,1010.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9796888339333236)"
+2469,71,dropped_deadline,1010.14,,,Frame deadline expired at the server
+2470,72,dropped_deadline,1010.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9776765420101583)"
+2471,73,dropped_deadline,1007.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.977616666816175)"
+2494,72,on_time,610.29,74.62,77942,
+2472,68,dropped_deadline,1009.58,,,Frame deadline expired at the server
+2473,69,dropped_deadline,1008.76,,,Frame deadline expired at the server
+2474,70,dropped_deadline,1006.2,,,Frame deadline expired at the server
+2475,71,dropped_deadline,1007.46,,,Frame deadline expired at the server
+2476,72,dropped_deadline,1006.63,,,Frame deadline expired at the server
+2477,73,dropped_deadline,1004.87,,,Frame deadline expired at the server
+2483,73,dropped_deadline,1008.4,,,Frame deadline expired at the server
+2478,68,dropped_deadline,1015.77,,,Frame deadline expired at the server
+2479,69,dropped_deadline,1012.76,,,Frame deadline expired at the server
+2480,70,dropped_deadline,1015.92,,,Frame deadline expired at the server
+2481,71,dropped_deadline,1014.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9923348748125136)"
+2509,69,on_time,399.66,86.78,77942,
+2485,69,dropped_deadline,1016.76,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9933124170638621)"
+2484,68,dropped_deadline,1025.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9937736666761339)"
+2486,70,dropped_deadline,1027.68,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9925405001267791)"
+2487,71,dropped_deadline,1027.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9922253340482712)"
+2488,72,dropped_deadline,1027.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9917603749781847)"
+2489,73,dropped_deadline,1027.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9913062499836087)"
+2490,68,dropped_deadline,1010.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9815186248160899)"
+2491,69,dropped_deadline,1011.21,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9813970839604735)"
+2492,70,dropped_deadline,1010.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.979978125076741)"
+2493,71,dropped_deadline,1009.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9787770421244204)"
+2495,73,dropped_deadline,1009.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9780907919630408)"
+2549,73,dropped_full,,,,
+2496,68,dropped_deadline,1011.87,,,Frame deadline expired at the server
+2497,69,dropped_deadline,1008.63,,,Frame deadline expired at the server
+2498,70,dropped_deadline,1008.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.990734166931361)"
+2499,71,dropped_deadline,1008.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.99023058405146)"
+2500,72,dropped_deadline,1007.69,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9897331250831485)"
+2501,73,dropped_deadline,1008.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9890003339387476)"
+2521,69,on_time,560.1,186.58,77942,
+2502,68,dropped_deadline,1012.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9909644173458219)"
+2503,69,dropped_deadline,1011.84,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9908727090805769)"
+2504,70,dropped_deadline,1011.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9898814172483981)"
+2505,71,dropped_deadline,1012.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9891495420597494)"
+2506,72,dropped_deadline,1012.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9882925422862172)"
+2507,73,dropped_deadline,1008.33,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9876631670631468)"
+2508,68,dropped_deadline,1015.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9994585420936346)"
+2510,70,dropped_deadline,1012.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9989996668882668)"
+2511,71,dropped_deadline,1018.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9987496673129499)"
+2512,72,dropped_deadline,1005.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9979122090153396)"
+2567,73,dropped_full,,,,
+2514,68,dropped_deadline,1008.69,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9931212090887129)"
+2515,69,dropped_deadline,1008.07,,,Frame deadline expired at the server
+2516,70,dropped_deadline,1008.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9927934999577701)"
+2517,71,dropped_deadline,1008.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991994250100106)"
+2518,72,dropped_deadline,1009.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9917770843021572)"
+2519,73,dropped_deadline,1009.77,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9912333749234676)"
+2520,68,dropped_deadline,1032.55,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9885946670547128)"
+2525,73,dropped_deadline,1011.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9833516250364482)"
+2522,70,dropped_deadline,1035.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9878188748843968)"
+2523,71,dropped_deadline,1035.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9862122093327343)"
+2524,72,dropped_deadline,1038.18,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9853782500140369)"
+2547,71,on_time,567.86,152.57,77942,
+2526,68,dropped_deadline,1005.81,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9864127500914037)"
+2527,69,dropped_deadline,1005.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9847286669537425)"
+2530,72,dropped_deadline,1002.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9708119169808924)"
+2528,70,dropped_deadline,1018.61,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9781774589791894)"
+2529,71,dropped_deadline,1020.09,,,Frame deadline expired at the server
+2531,73,dropped_deadline,1012.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9701984999701381)"
+2532,68,dropped_deadline,1006.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.99375129211694)"
+2533,69,dropped_deadline,1026.63,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9910692921839654)"
+2536,72,dropped_deadline,1031.06,,,Frame deadline expired at the server
+2537,73,dropped_deadline,1017.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.966815875377506)"
+2534,70,dropped_deadline,1038.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9882363341748714)"
+2535,71,dropped_deadline,1036.15,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9841057923622429)"
+2543,73,dropped_deadline,1004.62,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928223751485348)"
+2538,68,dropped_deadline,1015.67,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9973570425063372)"
+2539,69,dropped_deadline,1006.0,,,Frame deadline expired at the server
+2540,70,dropped_deadline,1005.1,,,Frame deadline expired at the server
+2541,71,dropped_deadline,1005.3,,,Frame deadline expired at the server
+2542,72,dropped_deadline,1005.52,,,Frame deadline expired at the server
+2544,68,dropped_deadline,1010.97,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9896885422058403)"
+2545,69,dropped_deadline,1010.08,,,Frame deadline expired at the server
+2546,70,dropped_deadline,1010.86,,,Frame deadline expired at the server
+2548,72,dropped_deadline,1009.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9876872091554105)"
+2565,71,on_time,686.61,109.35,77942,
+2603,73,dropped_full,,,,
+2552,70,dropped_deadline,1012.5,,,Frame deadline expired at the server
+2550,68,dropped_deadline,1030.39,,,Frame deadline expired at the server
+2551,69,dropped_deadline,1029.6,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9918978344649076)"
+2553,71,dropped_deadline,1027.4,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9892484592273831)"
+2554,72,dropped_deadline,1028.43,,,Frame deadline expired at the server
+2555,73,dropped_deadline,1024.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9842467093840241)"
+2557,69,dropped_deadline,1015.82,,,Frame deadline expired at the server
+2559,71,dropped_deadline,1020.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9826011252589524)"
+2556,68,dropped_deadline,1034.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9908925001509488)"
+2558,70,dropped_deadline,1030.32,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9879124173894525)"
+2560,72,dropped_deadline,1028.85,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9815992922522128)"
+2561,73,dropped_deadline,1025.82,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9783987505361438)"
+2581,69,on_time,555.76,75.23,77942,
+2562,68,dropped_deadline,1008.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9971893751062453)"
+2563,69,dropped_deadline,1009.88,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9960372503846884)"
+2564,70,dropped_deadline,1011.49,,,Frame deadline expired at the server
+2566,72,dropped_deadline,1010.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989205542486161)"
+2621,73,dropped_full,,,,
+2568,68,dropped_deadline,1008.63,,,Frame deadline expired at the server
+2573,73,dropped_deadline,1025.28,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9485897500999272)"
+2571,71,dropped_deadline,1034.99,,,Frame deadline expired at the server
+2572,72,dropped_deadline,1037.83,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9510258752852678)"
+2569,69,dropped_deadline,1064.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9788029589690268)"
+2570,70,dropped_deadline,1057.12,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.971643625292927)"
+2574,68,dropped_deadline,1009.65,,,Frame deadline expired at the server
+2575,69,dropped_deadline,1007.9,,,Frame deadline expired at the server
+2576,70,dropped_deadline,1006.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989853875245899)"
+2577,71,dropped_deadline,1007.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9894693749956787)"
+2578,72,dropped_deadline,1006.13,,,Frame deadline expired at the server
+2579,73,dropped_deadline,1009.1,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9882642920129001)"
+2589,71,on_time,783.47,96.53,77942,
+2580,68,dropped_deadline,1014.45,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9916144171729684)"
+2582,70,dropped_deadline,1009.37,,,Frame deadline expired at the server
+2583,71,dropped_deadline,1011.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989521250128746)"
+2584,72,dropped_deadline,1013.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9881756668910384)"
+2585,73,dropped_deadline,1013.29,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9878227091394365)"
+2588,70,dropped_deadline,1003.82,,,Frame deadline expired at the server
+2590,72,dropped_deadline,1004.18,,,Frame deadline expired at the server
+2586,68,dropped_deadline,1006.58,,,Frame deadline expired at the server
+2587,69,dropped_deadline,1007.08,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9914320418611169)"
+2591,73,dropped_deadline,1006.97,,,Frame deadline expired at the server
+2617,69,on_time,431.99,105.73,77942,
+2596,72,dropped_deadline,1009.46,,,Frame deadline expired at the server
+2597,73,dropped_deadline,1011.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9854427920654416)"
+2592,68,dropped_deadline,1014.11,,,Frame deadline expired at the server
+2593,69,dropped_deadline,1012.95,,,Frame deadline expired at the server
+2594,70,dropped_deadline,1014.23,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9904281250201166)"
+2595,71,dropped_deadline,1013.11,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9876557090319693)"
+2598,68,dropped_deadline,1010.42,,,Frame deadline expired at the server
+2599,69,dropped_deadline,1013.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9886309592984617)"
+2600,70,dropped_deadline,1010.24,,,Frame deadline expired at the server
+2601,71,dropped_deadline,1008.51,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9877592921257019)"
+2602,72,dropped_deadline,1011.58,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9868116672150791)"
+2638,72,on_time,321.32,78.29,77942,
+2604,68,dropped_deadline,1009.66,,,Frame deadline expired at the server
+2605,69,dropped_deadline,1010.53,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9933644174598157)"
+2606,70,dropped_deadline,1010.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9931848342530429)"
+2607,71,dropped_deadline,1009.18,,,Frame deadline expired at the server
+2608,72,dropped_deadline,1009.32,,,Frame deadline expired at the server
+2609,73,dropped_deadline,1007.02,,,Frame deadline expired at the server
+2610,68,dropped_deadline,1008.94,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9897330421954393)"
+2611,69,dropped_deadline,1007.65,,,Frame deadline expired at the server
+2612,70,dropped_deadline,1007.33,,,Frame deadline expired at the server
+2613,71,dropped_deadline,1006.9,,,Frame deadline expired at the server
+2614,72,dropped_deadline,1008.39,,,Frame deadline expired at the server
+2615,73,dropped_deadline,1005.53,,,Frame deadline expired at the server
+2625,71,on_time,814.67,78.84,77942,
+2616,68,dropped_deadline,1004.94,,,Frame deadline expired at the server
+2618,70,dropped_deadline,1005.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.989732792135328)"
+2619,71,dropped_deadline,1004.44,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9895291673019528)"
+2620,72,dropped_deadline,1005.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9891068753786385)"
+2675,73,dropped_full,,,,
+2623,69,dropped_deadline,1004.26,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9879288342781365)"
+2622,68,dropped_deadline,1006.47,,,Frame deadline expired at the server
+2624,70,dropped_deadline,1008.41,,,Frame deadline expired at the server
+2626,72,dropped_deadline,1005.44,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9843160840682685)"
+2627,73,dropped_deadline,1008.72,,,Frame deadline expired at the server
+2681,73,dropped_full,,,,
+2628,68,dropped_deadline,1024.01,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9944564593024552)"
+2629,69,dropped_deadline,1026.93,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9932733750902116)"
+2631,71,dropped_deadline,1022.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9901642925105989)"
+2632,72,dropped_deadline,1013.86,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9887964171357453)"
+2633,73,dropped_deadline,1023.54,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9812874174676836)"
+2630,70,dropped_deadline,1030.76,,,Frame deadline expired at the server
+2634,68,dropped_deadline,1011.27,,,Frame deadline expired at the server
+2635,69,dropped_deadline,1010.24,,,Frame deadline expired at the server
+2636,70,dropped_deadline,1006.04,,,Frame deadline expired at the server
+2637,71,dropped_deadline,1009.3,,,Frame deadline expired at the server
+2639,73,dropped_deadline,1009.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9851727499626577)"
+2693,73,dropped_full,,,,
+2640,68,dropped_deadline,1010.75,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9855005838908255)"
+2641,69,dropped_deadline,1011.4,,,Frame deadline expired at the server
+2642,70,dropped_deadline,1008.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9839166668243706)"
+2643,71,dropped_deadline,1016.33,,,Frame deadline expired at the server
+2644,72,dropped_deadline,1015.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9819180839695036)"
+2645,73,dropped_deadline,1012.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9778617089614272)"
+2646,68,dropped_deadline,1007.19,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9946557092480361)"
+2647,69,dropped_deadline,1006.67,,,Frame deadline expired at the server
+2648,70,dropped_deadline,1007.01,,,Frame deadline expired at the server
+2649,71,dropped_deadline,1006.21,,,Frame deadline expired at the server
+2650,72,dropped_deadline,1005.51,,,Frame deadline expired at the server
+2651,73,dropped_deadline,1005.64,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928102502599359)"
+2652,68,dropped_deadline,1012.51,,,Frame deadline expired at the server
+2653,69,dropped_deadline,1013.09,,,Frame deadline expired at the server
+2654,70,dropped_deadline,1012.79,,,Frame deadline expired at the server
+2655,71,dropped_deadline,1011.14,,,Frame deadline expired at the server
+2656,72,dropped_deadline,1006.27,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9776452500373125)"
+2657,73,dropped_deadline,1005.89,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.976539583876729)"
+2658,68,dropped_deadline,1006.25,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.987301291897893)"
+2659,69,dropped_deadline,1014.34,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9869158752262592)"
+2660,70,dropped_deadline,1008.36,,,Frame deadline expired at the server
+2661,71,dropped_deadline,1008.8,,,Frame deadline expired at the server
+2662,72,dropped_deadline,1009.8,,,Frame deadline expired at the server
+2663,73,dropped_deadline,1008.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9827351248823106)"
+2664,68,dropped_deadline,1005.59,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.993858459405601)"
+2665,69,dropped_deadline,1007.37,,,Frame deadline expired at the server
+2666,70,dropped_deadline,1007.19,,,Frame deadline expired at the server
+2667,71,dropped_deadline,1004.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.991972167044878)"
+2668,72,dropped_deadline,1007.54,,,Frame deadline expired at the server
+2669,73,dropped_deadline,1005.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9906191253103316)"
+2698,72,on_time,461.38,98.68,77942,
+2670,68,dropped_deadline,1005.57,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9916275423020124)"
+2671,69,dropped_deadline,1006.87,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9915242502465844)"
+2672,70,dropped_deadline,1006.72,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9911383343860507)"
+2673,71,dropped_deadline,1006.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9904709593392909)"
+2674,72,dropped_deadline,1005.46,,,Frame deadline expired at the server
+2677,69,dropped_deadline,1004.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9866402503103018)"
+2676,68,dropped_deadline,1023.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9871953343972564)"
+2678,70,dropped_deadline,1017.74,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9856515843421221)"
+2680,72,dropped_deadline,1018.71,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9750403752550483)"
+2679,71,dropped_deadline,1024.98,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9795707920566201)"
+2735,73,dropped_full,,,,
+2683,69,dropped_deadline,1006.7,,,Frame deadline expired at the server
+2687,73,dropped_deadline,1006.2,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9877658751793206)"
+2682,68,dropped_deadline,1007.46,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9928564592264593)"
+2684,70,dropped_deadline,1007.37,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9918484594672918)"
+2685,71,dropped_deadline,1007.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9897823752835393)"
+2686,72,dropped_deadline,1007.56,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9890265841968358)"
+2691,71,on_time,953.37,125.3,77942,
+2688,68,dropped_deadline,1026.71,,,Frame deadline expired at the server
+2689,69,dropped_deadline,1041.79,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.99418287537992)"
+2690,70,dropped_deadline,1004.92,,,Frame deadline expired at the server
+2692,72,dropped_deadline,1028.22,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9918825840577483)"
+2694,68,dropped_deadline,1008.62,,,Frame deadline expired at the server
+2695,69,dropped_deadline,1007.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9957455843687057)"
+2696,70,dropped_deadline,1009.46,,,Frame deadline expired at the server
+2697,71,dropped_deadline,1009.77,,,Frame deadline expired at the server
+2699,73,dropped_deadline,1005.05,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9915395840071142)"
+2700,68,dropped_deadline,1009.8,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9966270001605153)"
+2701,69,dropped_deadline,1009.43,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9957293341867626)"
+2702,70,dropped_deadline,1008.27,,,Frame deadline expired at the server
+2703,71,dropped_deadline,1008.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9946498749777675)"
+2704,72,dropped_deadline,1010.39,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9938409170135856)"
+2705,73,dropped_deadline,1010.9,,,Frame deadline expired at the server
+2730,68,on_time,433.53,115.3,77942,
+2709,71,dropped_deadline,1006.66,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9987698751501739)"
+2706,68,dropped_deadline,1010.7,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9997062501497567)"
+2707,69,dropped_deadline,1009.0,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9995507090352476)"
+2708,70,dropped_deadline,1009.24,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9994294168427587)"
+2710,72,dropped_deadline,1016.42,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9984651249833405)"
+2711,73,dropped_deadline,1015.5,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9980891249142587)"
+2712,68,dropped_deadline,1010.83,,,Frame deadline expired at the server
+2713,69,dropped_deadline,1009.07,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9937577499076724)"
+2714,70,dropped_deadline,1007.95,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9919842500239611)"
+2715,71,dropped_deadline,1007.58,,,Frame deadline expired at the server
+2716,72,dropped_deadline,1004.13,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9889586670324206)"
+2717,73,dropped_deadline,1003.04,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9879319588653743)"
+2721,71,dropped_deadline,1006.09,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9961682921275496)"
+2722,72,dropped_deadline,1009.2,,,Frame deadline expired at the server
+2723,73,dropped_deadline,1008.47,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9925376670435071)"
+2718,68,dropped_deadline,1015.65,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9977471670135856)"
+2719,69,dropped_deadline,1018.92,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9976417920552194)"
+2720,70,dropped_deadline,1018.99,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9967841249890625)"
+2731,69,on_time,834.16,116.04,78333,
+2724,68,dropped_deadline,1006.88,,,Frame deadline expired at the server
+2725,69,dropped_deadline,1006.03,,,Frame deadline expired at the server
+2726,70,dropped_deadline,1007.5,,,Frame deadline expired at the server
+2727,71,dropped_deadline,1006.51,,,Frame deadline expired at the server
+2728,72,dropped_deadline,1007.71,,,Frame deadline expired at the server
+2729,73,dropped_deadline,1005.07,,,Frame deadline expired at the server
+2732,70,dropped_deadline,1010.17,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.988193416967988)"
+2733,71,dropped_deadline,1008.48,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9870321247726679)"
+2734,72,dropped_deadline,1011.36,,,"HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=0.9835549998097122)"
+2737,75,on_time,121.84,83.48,78332,
+2736,74,on_time,128.78,89.76,78333,
+2738,76,on_time,135.61,89.18,78331,
+2739,77,on_time,130.56,84.12,78329,
+2740,78,on_time,135.9,92.65,77942,
+2742,75,on_time,103.0,82.75,78332,
+2744,77,on_time,104.2,83.3,78333,
+2741,74,on_time,107.68,85.27,78330,
+2743,76,on_time,107.45,86.16,77942,
+2745,78,on_time,110.91,88.71,78331,
+2747,75,on_time,102.11,80.71,78333,
+2749,77,on_time,105.06,85.21,78331,
+2746,74,on_time,107.65,85.74,78329,
+2748,76,on_time,108.97,84.94,78330,
+2750,78,on_time,108.83,86.43,78332,
+2751,74,on_time,103.8,82.05,78333,
+2752,75,on_time,110.5,86.72,78329,
+2754,77,on_time,106.95,82.41,78331,
+2755,78,on_time,108.27,84.45,78332,
+2753,76,on_time,111.4,88.18,78330,
+2756,74,on_time,106.71,82.47,78333,
+2757,75,on_time,110.74,82.81,78329,
+2758,76,on_time,109.77,83.16,78331,
+2759,77,on_time,108.57,83.08,77942,
+2760,78,on_time,112.31,85.26,78330,
+2761,74,on_time,103.21,84.17,78331,
+2762,75,on_time,107.33,87.86,78329,
+2763,76,on_time,109.11,88.8,77942,
+2764,77,on_time,107.53,86.17,78330,
+2765,78,on_time,109.42,87.79,78333,
+2768,76,on_time,101.13,82.53,78329,
+2769,77,on_time,100.02,84.9,78332,
+2766,74,on_time,105.86,88.97,77942,
+2767,75,on_time,104.4,87.8,78330,
+2770,78,on_time,101.81,84.34,78333,
+2771,74,on_time,103.51,82.31,78331,
+2772,75,on_time,102.12,80.29,77942,
+2773,76,on_time,99.16,79.56,78332,
+2774,77,on_time,100.98,80.59,78329,
+2775,78,on_time,128.49,77.9,78333,
+2779,77,on_time,103.46,81.39,78330,
+2776,74,on_time,105.22,82.93,78329,
+2777,75,on_time,107.37,83.72,78331,
+2778,76,on_time,108.67,84.47,78332,
+2780,78,on_time,109.58,82.42,77942,
+2781,74,on_time,107.73,82.96,78329,
+2782,75,on_time,107.55,83.24,78332,
+2783,76,on_time,108.75,84.26,77942,
+2784,77,on_time,111.51,85.44,78333,
+2785,78,on_time,110.68,85.02,78330,
+2786,74,on_time,98.27,83.61,78333,
+2789,77,on_time,98.1,83.0,77942,
+2787,75,on_time,101.46,85.1,78329,
+2788,76,on_time,103.14,86.83,78332,
+2790,78,on_time,100.58,84.99,78330,
+2791,74,on_time,101.36,82.24,78329,
+2792,75,on_time,102.83,82.91,78333,
+2793,76,on_time,101.16,82.93,78331,
+2794,77,on_time,107.21,91.02,78330,
+2795,78,on_time,102.68,83.31,77942,
+2796,74,on_time,99.42,83.14,78330,
+2797,75,on_time,99.08,84.23,78329,
+2798,76,on_time,102.34,83.44,78333,
+2799,77,on_time,100.64,85.52,78331,
+2800,78,on_time,103.21,87.11,78332,
+2802,75,on_time,97.03,81.6,78329,
+2803,76,on_time,98.15,81.07,78332,
+2804,77,on_time,100.94,83.7,78333,
+2805,78,on_time,101.66,84.53,78330,
+2801,74,on_time,107.88,90.42,77942,
+2807,75,on_time,104.68,80.61,78329,
+2809,77,on_time,104.97,82.24,78331,
+2806,74,on_time,107.34,83.15,78332,
+2810,78,on_time,107.52,81.55,77942,
+2808,76,on_time,137.09,77.65,78333,
+2811,74,on_time,107.15,85.19,78331,
+2812,75,on_time,103.6,83.64,78332,
+2813,76,on_time,103.01,81.47,78329,
+2814,77,on_time,114.3,90.29,78330,
+2815,78,on_time,108.17,85.42,77942,
+2816,74,on_time,115.04,86.13,78329,
+2817,75,on_time,111.33,83.34,77942,
+2818,76,on_time,110.0,79.55,78332,
+2819,77,on_time,109.79,82.76,78330,
+2820,78,on_time,114.23,84.43,78333,
+2822,75,on_time,108.71,82.87,78332,
+2823,76,on_time,108.39,83.25,78331,
+2821,74,on_time,109.73,85.21,78333,
+2824,77,on_time,110.13,82.61,78329,
+2825,78,on_time,110.92,84.73,78330,
+2829,77,on_time,109.12,80.78,78330,
+2826,74,on_time,124.4,94.55,78331,
+2827,75,on_time,124.76,90.74,78332,
+2828,76,on_time,130.82,100.46,78333,
+2830,78,on_time,132.92,103.36,78329,
+2831,74,on_time,113.19,85.76,78329,
+2832,75,on_time,115.35,86.14,78330,
+2833,76,on_time,118.93,94.05,78331,
+2834,77,on_time,113.69,86.07,78332,
+2836,74,on_time,130.74,88.81,78331,
+2839,77,on_time,130.59,95.81,78330,
+2835,78,on_time,256.92,103.41,77942,
+2837,75,on_time,138.15,103.81,78333,
+2840,78,on_time,149.15,98.58,78332,
+2838,76,on_time,159.03,110.58,78329,
+2841,74,on_time,113.17,86.82,78331,
+2842,75,on_time,105.85,81.34,77942,
+2844,77,on_time,110.2,83.28,78330,
+2843,76,on_time,123.93,80.53,78332,
+2845,78,on_time,122.96,88.87,78333,
+2846,74,on_time,104.47,83.55,78332,
+2847,75,on_time,103.19,81.55,78333,
+2848,76,on_time,104.9,83.2,77942,
+2850,78,on_time,105.96,84.8,78331,
+2849,77,on_time,106.78,85.02,78330,
+2851,74,on_time,106.16,84.13,78329,
+2854,77,on_time,107.07,84.39,78330,
+2855,78,on_time,108.88,83.57,77942,
+2852,75,on_time,110.46,87.24,78331,
+2853,76,on_time,109.91,84.4,78333,
+2856,74,on_time,102.47,83.95,78331,
+2857,75,on_time,103.78,83.18,78332,
+2858,76,on_time,105.12,84.13,78330,
+2859,77,on_time,103.94,82.08,78329,
+2860,78,on_time,106.02,87.0,77942,
+2861,74,on_time,106.47,83.27,77942,
+2862,75,on_time,102.91,81.22,78330,
+2863,76,on_time,100.86,81.43,78333,
+2864,77,on_time,106.25,83.17,78332,
+2865,78,on_time,108.33,85.1,78329,
+2867,75,on_time,99.56,83.32,78331,
+2868,76,on_time,101.29,83.58,78330,
+2869,77,on_time,101.7,82.33,78333,
+2870,78,on_time,101.1,84.1,78329,
+2866,74,on_time,108.48,90.08,78332,
+2871,74,on_time,102.46,84.38,78331,
+2872,75,on_time,104.0,84.63,78329,
+2873,76,on_time,104.74,86.82,78333,
+2874,77,on_time,103.76,84.12,77942,
+2875,78,on_time,105.66,85.24,78332,
+2876,74,on_time,114.28,83.41,78329,
+2877,75,on_time,116.5,86.11,78332,
+2878,76,on_time,114.08,86.31,77942,
+2879,77,on_time,116.2,83.45,78330,
+2880,78,on_time,115.54,84.21,78333,
+2881,74,on_time,108.26,83.37,78333,
+2882,75,on_time,117.41,81.71,78332,
+2883,76,on_time,106.19,82.35,78329,
+2884,77,on_time,110.81,82.67,77942,
+2885,78,on_time,109.43,82.64,78331,
+2886,74,on_time,103.88,82.39,78331,
+2887,75,on_time,107.04,84.74,78329,
+2888,76,on_time,108.2,85.11,77942,
+2889,77,on_time,106.02,83.79,78332,
+2890,78,on_time,108.72,83.73,78330,
+2891,74,on_time,103.65,82.49,78333,
+2892,75,on_time,103.48,84.54,78332,
+2893,76,on_time,102.26,82.07,78331,
+2894,77,on_time,106.01,84.65,78330,
+2895,78,on_time,107.0,84.65,78329,
+2896,74,on_time,110.56,87.06,78332,
+2897,75,on_time,109.91,85.25,78331,
+2898,76,on_time,108.14,86.05,78329,
+2899,77,on_time,109.11,84.2,77942,
+2900,78,on_time,106.55,84.68,78330,
+2901,74,on_time,94.43,80.45,78332,
+2902,75,on_time,97.05,82.61,78331,
+2903,76,on_time,102.02,82.02,77942,
+2904,77,on_time,101.3,84.62,78330,
+2905,78,on_time,98.89,82.47,78329,
+2906,74,on_time,101.39,84.81,78329,
+2907,75,on_time,100.82,82.9,78330,
+2908,76,on_time,99.62,84.07,78331,
+2909,77,on_time,98.98,84.41,77942,
+2910,78,on_time,101.19,82.23,78332,
+2911,74,on_time,113.0,86.73,77942,
+2912,75,on_time,109.84,85.98,78332,
+2913,76,on_time,111.37,85.19,78330,
+2914,77,on_time,111.6,85.39,78331,
+2915,78,on_time,111.98,87.32,78329,
+2917,75,on_time,103.25,80.95,77942,
+2918,76,on_time,114.08,89.7,78329,
+2919,77,on_time,122.2,99.4,78331,
+2916,74,on_time,128.55,83.2,78330,
+2920,78,on_time,133.7,107.71,78333,
+2921,74,on_time,102.02,82.56,78332,
+2922,75,on_time,116.32,93.87,78331,
+2923,76,on_time,115.48,94.49,77942,
+2925,78,on_time,123.11,92.99,78330,
+2924,77,on_time,136.74,109.61,78333,
+2926,74,on_time,108.66,84.59,78329,
+2927,75,on_time,109.01,85.15,78331,
+2928,76,on_time,115.94,90.07,77942,
+2929,77,on_time,112.65,80.85,78332,
+2930,78,on_time,108.82,85.97,78330,
+2931,74,on_time,112.24,85.31,78332,
+2932,75,on_time,110.46,83.87,78331,
+2933,76,on_time,113.65,86.9,78330,
+2934,77,on_time,112.59,84.1,78329,
+2935,78,on_time,110.29,81.45,77942,
+2937,75,on_time,107.17,80.72,78332,
+2936,74,on_time,113.23,82.78,78333,
+2938,76,on_time,111.7,82.03,78329,
+2939,77,on_time,114.02,84.16,78331,
+2940,78,on_time,113.04,84.86,78330,
+2941,74,on_time,105.52,82.74,78332,
+2942,75,on_time,106.43,82.96,78330,
+2943,76,on_time,104.34,81.33,78333,
+2944,77,on_time,108.58,83.92,78331,
+2945,78,on_time,109.52,84.96,77942,
+2947,75,on_time,101.07,83.13,77942,
+2948,76,on_time,103.54,84.48,78332,
+2949,77,on_time,103.35,83.47,78331,
+2950,78,on_time,102.2,81.15,78330,
+2946,74,on_time,110.95,91.08,78329,
+2951,74,on_time,105.09,81.13,78330,
+2952,75,on_time,110.07,83.86,78329,
+2953,76,on_time,111.04,85.55,78331,
+2954,77,on_time,106.33,81.3,78332,
+2955,78,on_time,109.34,84.49,78333,
+2956,74,on_time,103.58,84.5,78331,
+2957,75,on_time,107.18,86.58,77942,
+2958,76,on_time,101.25,83.18,78333,
+2959,77,on_time,106.23,84.35,78332,
+2960,78,on_time,100.53,82.72,78329,
+2961,74,on_time,97.76,79.13,78329,
+2962,75,on_time,100.36,81.91,78332,
+2963,76,on_time,106.8,86.39,77942,
+2964,77,on_time,105.96,87.13,78330,
+2965,78,on_time,103.15,83.6,78331,
+2966,74,on_time,99.74,80.61,78331,
+2967,75,on_time,96.01,82.67,78332,
+2968,76,on_time,98.81,82.59,78330,
+2969,77,on_time,96.72,81.48,78333,
+2970,78,on_time,100.41,83.37,77942,
+2971,74,on_time,98.22,82.01,78329,
+2972,75,on_time,96.89,81.59,78332,
+2973,76,on_time,103.5,86.85,78331,
+2974,77,on_time,96.64,80.47,77942,
+2975,78,on_time,102.08,85.07,78330,
+2976,74,on_time,103.48,80.33,78330,
+2978,76,on_time,107.69,82.32,78329,
+2977,75,on_time,108.93,82.01,78333,
+2979,77,on_time,113.77,82.54,78332,
+2980,78,on_time,112.84,83.54,77942,
+2981,74,on_time,111.43,85.61,78331,
+2982,75,on_time,107.43,81.82,78333,
+2983,76,on_time,109.14,84.44,78330,
+2984,77,on_time,110.59,83.73,78329,
+2985,78,on_time,107.18,80.8,77942,
+2986,74,on_time,129.65,102.12,78329,
+2987,75,on_time,124.5,91.41,78330,
+2988,76,on_time,124.89,98.8,78333,
+2989,77,on_time,128.56,103.06,78332,
+2990,78,on_time,130.77,106.64,77942,
+2991,74,on_time,153.81,111.75,78329,
+2993,76,on_time,156.35,129.55,78333,
+2994,77,on_time,154.16,106.6,78331,
+2995,78,on_time,153.22,105.17,78330,
+2992,75,on_time,160.27,132.41,78332,
+2996,74,on_time,131.75,85.59,77942,
+2999,77,on_time,131.92,83.24,78333,
+2997,75,on_time,137.88,83.63,78330,
+2998,76,on_time,144.94,91.61,78331,
+3000,78,on_time,142.64,82.93,78332,
+3004,77,on_time,106.24,77.88,78333,
+3001,74,on_time,110.08,78.91,78332,
+3002,75,on_time,108.63,78.3,77942,
+3005,78,on_time,108.84,77.14,78330,
+3003,76,on_time,198.22,80.68,78333,
+3007,75,on_time,109.05,78.94,78330,
+3010,78,on_time,106.86,79.69,77942,
+3009,77,on_time,116.18,78.4,78332,
+3006,74,on_time,195.98,77.51,78333,
+3008,76,on_time,194.85,76.43,78330,
+3012,75,on_time,102.5,74.81,78332,
+3014,77,on_time,104.77,75.31,77942,
+3011,74,on_time,188.39,76.66,78332,
+3013,76,on_time,191.93,78.17,77942,
+3015,78,on_time,191.48,78.86,78333,
+3017,75,on_time,98.72,75.68,78330,
+3020,78,on_time,181.77,77.17,78333,
+3016,74,on_time,185.92,78.09,78330,
+3018,76,on_time,185.61,78.89,78332,
+3019,77,on_time,186.88,76.98,77942,
+3022,80,on_time,117.54,84.94,78332,
+3023,81,on_time,120.17,85.59,77942,
+3024,82,on_time,118.87,84.75,78330,
+3021,79,on_time,144.04,77.93,78333,
+3025,79,on_time,92.54,78.14,78332,
+3027,81,on_time,93.13,77.12,78330,
+3028,82,on_time,94.05,78.44,77942,
+3026,80,on_time,124.79,76.08,78333,
+3029,79,on_time,101.64,78.87,78330,
+3030,80,on_time,101.86,77.04,77942,
+3031,81,on_time,100.41,78.8,78333,
+3032,82,on_time,100.13,77.12,78332,
+3033,79,on_time,92.97,79.6,78333,
+3034,80,on_time,94.58,77.6,78332,
+3035,81,on_time,92.36,78.35,78330,
+3036,82,on_time,91.57,78.81,77942,
+3040,82,on_time,95.46,77.07,78332,
+3037,79,on_time,98.97,77.59,78330,
+3038,80,on_time,97.44,78.49,77942,
+3039,81,on_time,98.81,78.63,78333,
+3041,79,on_time,102.04,79.07,78332,
+3042,80,on_time,103.31,80.17,77942,
+3043,81,on_time,99.76,77.78,78330,
+3044,82,on_time,104.17,79.18,78333,
+3045,79,on_time,97.29,78.97,78330,
+3046,80,on_time,97.55,78.33,77942,
+3047,81,on_time,99.53,78.58,78332,
+3048,82,on_time,98.79,78.25,78333,
+3049,79,on_time,86.52,74.52,78332,
+3050,80,on_time,87.66,74.64,78333,
+3051,81,on_time,88.85,75.23,77942,
+3052,82,on_time,170.21,73.75,77942,
+3053,79,on_time,98.79,75.59,78333,
+3055,81,on_time,98.51,73.29,78330,
+3054,80,on_time,104.3,76.22,78332,
+3056,82,on_time,180.22,73.42,77942,
+3059,81,on_time,94.33,75.83,78332,
+3058,80,on_time,96.32,77.54,78333,
+3060,82,on_time,97.53,77.41,78330,
+3057,79,on_time,177.16,74.26,77942,
+3062,80,on_time,91.83,77.24,78332,
+3063,81,on_time,91.14,75.12,78333,
+3064,82,on_time,92.97,75.31,78330,
+3061,79,on_time,171.9,72.54,78332,
+3066,80,on_time,100.8,76.74,78330,
+3067,81,on_time,97.98,75.78,78333,
+3068,82,on_time,99.56,75.28,77942,
+3065,79,on_time,181.0,73.12,77942,
+3069,79,on_time,98.34,76.3,78330,
+3072,82,on_time,98.55,75.37,78332,
+3071,81,on_time,101.36,78.07,78333,
+3070,80,on_time,180.18,73.72,78330,
+3073,79,on_time,97.69,77.14,78332,
+3074,80,on_time,96.22,75.73,77942,
+3075,81,on_time,96.64,76.88,78333,
+3076,82,on_time,178.47,74.43,78333,
+3077,79,on_time,99.57,77.91,78330,
+3079,81,on_time,97.82,75.19,77942,
+3080,82,on_time,101.31,78.46,78332,
+3078,80,on_time,180.79,74.43,78333,
+3081,79,on_time,94.16,77.6,77942,
+3082,80,on_time,92.3,77.56,78330,
+3083,81,on_time,90.62,77.61,78332,
+3084,82,on_time,180.25,79.75,78333,
+3085,79,on_time,93.04,77.96,77942,
+3086,80,on_time,99.3,81.35,78332,
+3087,81,on_time,98.71,83.75,78330,
+3088,82,on_time,222.05,83.03,77942,
+3089,79,on_time,98.2,80.21,78330,
+3092,82,on_time,103.67,84.7,78333,
+3090,80,on_time,106.33,90.32,78332,
+3091,81,on_time,220.87,77.42,78333,
+3093,79,on_time,99.79,78.91,78330,
+3094,80,on_time,101.44,78.39,78332,
+3095,81,on_time,101.61,78.83,77942,
+3096,82,on_time,181.3,74.05,78333,
+3097,79,on_time,100.42,77.62,78330,
+3098,80,on_time,101.45,78.27,78332,
+3100,82,on_time,99.06,77.08,77942,
+3099,81,on_time,184.23,75.62,78333,
+3101,79,on_time,106.45,79.31,78332,
+3102,80,on_time,101.33,76.6,77942,
+3104,82,on_time,102.77,78.96,78330,
+3103,81,on_time,186.79,77.49,77942,
+3106,80,on_time,92.96,78.04,78330,
+3105,79,on_time,96.46,80.48,78332,
+3107,81,on_time,96.21,79.48,78333,
+3108,82,on_time,177.08,75.35,78330,
+3110,80,on_time,100.2,82.2,77942,
+3111,81,on_time,99.53,82.2,78333,
+3112,82,on_time,97.47,77.22,78332,
+3109,79,on_time,224.28,81.01,77942,
+3113,79,on_time,102.16,79.5,78332,
+3114,80,on_time,103.27,81.9,78333,
+3115,81,on_time,103.44,80.0,78330,
+3116,82,on_time,224.81,80.42,78332,
+3118,80,on_time,103.34,81.4,78330,
+3119,81,on_time,103.12,80.65,78333,
+3120,82,on_time,102.05,78.61,77942,
+3117,79,on_time,224.65,82.67,78332,
+3121,79,on_time,100.48,81.11,77942,
+3123,81,on_time,101.92,81.52,78333,
+3124,82,on_time,104.99,78.22,78330,
+3122,80,on_time,218.11,80.27,77942,
+3125,79,on_time,96.22,78.76,78332,
+3126,80,on_time,96.52,80.53,78330,
+3127,81,on_time,102.83,78.67,78333,
+3128,82,on_time,180.7,77.1,77942,
+3129,79,on_time,91.84,77.36,78330,
+3130,80,on_time,95.24,79.63,78332,
+3131,81,on_time,94.38,76.84,78333,
+3132,82,on_time,220.2,79.89,78333,
+3133,79,on_time,106.43,85.94,78330,
+3134,80,on_time,98.74,78.23,77942,
+3136,82,on_time,99.48,80.0,78332,
+3135,81,on_time,182.57,74.91,78333,
+3137,79,on_time,106.96,78.72,77942,
+3138,80,on_time,105.15,78.29,78332,
+3139,81,on_time,107.34,77.86,78330,
+3140,82,on_time,190.39,76.68,78332,
+3141,79,on_time,102.38,78.23,77942,
+3142,80,on_time,103.91,77.98,78330,
+3144,82,on_time,104.82,79.73,78333,
+3143,81,on_time,192.88,81.4,77942,
+3148,82,on_time,93.27,78.49,78333,
+3145,79,on_time,94.36,79.44,78332,
+3147,81,on_time,95.18,79.92,78330,
+3146,80,on_time,243.1,87.82,78332,
+3149,79,on_time,122.49,91.81,77942,
+3151,81,on_time,122.22,89.82,78330,
+3152,82,on_time,123.79,92.63,78333,
+3150,80,on_time,230.61,83.12,78333,
+3154,80,on_time,108.7,81.73,77942,
+3153,79,on_time,116.06,94.44,78330,
+3156,82,on_time,113.94,80.94,78332,
+3155,81,on_time,210.22,89.04,78333,
+3158,80,on_time,109.88,90.36,78330,
+3160,82,on_time,112.54,90.05,77942,
+3159,81,on_time,126.89,106.57,78332,
+3157,79,on_time,223.72,80.25,78332,
+3161,79,on_time,105.78,83.24,78330,
+3162,80,on_time,103.81,80.95,78333,
+3164,82,on_time,110.79,86.67,77942,
+3163,81,on_time,188.58,77.25,78332,
+3165,79,on_time,102.44,79.62,78333,
+3166,80,on_time,101.03,80.74,78330,
+3168,82,on_time,102.24,77.56,77942,
+3167,81,on_time,181.44,74.7,78332,
+3170,80,on_time,95.9,78.38,77942,
+3171,81,on_time,98.29,79.37,78333,
+3172,82,on_time,96.82,78.74,78330,
+3169,79,on_time,221.11,78.33,78330,
+3174,80,on_time,100.39,80.28,78333,
+3176,82,on_time,101.22,79.14,77942,
+3173,79,on_time,109.21,79.08,78332,
+3175,81,on_time,182.45,73.95,78333,
+3177,79,on_time,99.44,78.37,78330,
+3179,81,on_time,99.0,77.34,78332,
+3180,82,on_time,99.15,76.29,77942,
+3178,80,on_time,182.16,74.03,77942,
+3181,79,on_time,114.69,78.99,78330,
+3182,80,on_time,112.91,80.58,78332,
+3183,81,on_time,113.74,80.61,78333,
+3184,82,on_time,144.03,75.28,77942,
+3185,79,on_time,93.88,77.84,78332,
+3186,80,on_time,94.76,78.72,78330,
+3187,81,on_time,92.53,77.34,78333,
+3188,82,on_time,124.41,75.82,77942,
+3189,79,on_time,102.94,79.04,78330,
+3190,80,on_time,106.44,81.52,77942,
+3191,81,on_time,105.63,79.47,78333,
+3192,82,on_time,107.19,82.19,78332,
+3194,80,on_time,106.39,80.93,78332,
+3196,82,on_time,106.08,79.49,78333,
+3193,79,on_time,108.41,82.16,78330,
+3195,81,on_time,109.4,83.43,77942,
+3197,79,on_time,106.32,80.74,78332,
+3198,80,on_time,109.63,83.42,77942,
+3199,81,on_time,105.06,79.74,78330,
+3200,82,on_time,111.37,85.11,78333,
+3201,79,on_time,106.55,85.64,78333,
+3202,80,on_time,100.03,77.96,78330,
+3203,81,on_time,103.07,83.67,78332,
+3204,82,on_time,105.48,81.3,77942,
+3205,79,on_time,110.49,89.56,77942,
+3206,80,on_time,110.05,90.63,78332,
+3207,81,on_time,114.1,94.18,78333,
+3208,82,on_time,140.86,101.62,78330,
+3209,79,on_time,145.22,111.53,78332,
+3210,80,on_time,144.85,113.47,78333,
+3211,81,on_time,146.14,95.46,78330,
+3212,82,on_time,140.95,106.02,77942,
+3214,80,on_time,110.56,78.52,77942,
+3215,81,on_time,114.34,77.05,78332,
+3213,79,on_time,120.97,76.42,78330,
+3216,82,on_time,120.38,82.24,78333,
+3217,79,on_time,107.34,82.96,78330,
+3218,80,on_time,108.06,83.44,78333,
+3219,81,on_time,102.33,79.17,78332,
+3220,82,on_time,104.06,78.67,77942,
+3222,80,on_time,93.68,78.63,78332,
+3223,81,on_time,97.49,81.18,77942,
+3224,82,on_time,96.29,80.4,78330,
+3221,79,on_time,98.75,79.98,78333,
+3225,79,on_time,97.02,83.53,78332,
+3226,80,on_time,99.79,84.59,77942,
+3227,81,on_time,98.6,81.03,78333,
+3228,82,on_time,100.0,85.63,78330,
+3229,79,on_time,102.94,80.27,78332,
+3230,80,on_time,104.3,81.79,77942,
+3231,81,on_time,103.14,81.76,78333,
+3232,82,on_time,103.28,80.29,78330,
+3233,79,on_time,98.74,75.95,78332,
+3234,80,on_time,104.84,82.16,78330,
+3235,81,on_time,105.94,80.44,77942,
+3236,82,on_time,106.64,82.11,78448,
+3237,79,on_time,101.36,79.09,78332,
+3238,80,on_time,102.91,80.04,77942,
+3239,81,on_time,102.71,78.55,78448,
+3240,82,on_time,104.3,81.41,78330,
+3241,79,on_time,99.07,77.82,78332,
+3242,80,on_time,100.33,79.09,78448,
+3243,81,on_time,101.65,78.4,78330,
+3244,82,on_time,99.25,78.92,77942,
+3245,79,on_time,105.19,78.26,78330,
+3246,80,on_time,106.83,78.13,78448,
+3247,81,on_time,103.71,78.04,78332,
+3248,82,on_time,106.04,79.5,78333,
+3249,79,on_time,93.12,78.04,78332,
+3250,80,on_time,91.5,77.42,78333,
+3252,82,on_time,92.25,77.1,78330,
+3251,81,on_time,121.09,74.44,78448,
+3253,79,on_time,105.37,78.07,78332,
+3254,80,on_time,106.68,78.34,78330,
+3255,81,on_time,106.95,79.62,78333,
+3256,82,on_time,105.01,77.88,78448,
+3257,79,on_time,98.51,77.4,77942,
+3260,82,on_time,100.21,78.98,78330,
+3258,80,on_time,101.2,78.96,78332,
+3259,81,on_time,101.7,80.25,78448,
+3261,79,on_time,95.88,80.41,77942,
+3262,80,on_time,96.79,81.24,78448,
+3263,81,on_time,93.38,79.05,78333,
+3264,82,on_time,95.69,80.05,78332,
+3265,79,on_time,98.21,78.52,78332,
+3266,80,on_time,99.36,77.76,78448,
+3267,81,on_time,99.18,78.39,78330,
+3268,82,on_time,100.12,78.45,77942,
+3269,79,on_time,98.49,78.25,78448,
+3270,80,on_time,97.63,78.61,78332,
+3271,81,on_time,99.0,78.2,78330,
+3272,82,on_time,99.8,79.75,78333,
+3273,79,on_time,96.74,80.16,78330,
+3274,80,on_time,92.82,77.11,78332,
+3275,81,on_time,94.39,78.22,78333,
+3276,82,on_time,95.32,78.15,78448,
+3277,79,on_time,92.14,77.98,77942,
+3278,80,on_time,90.83,78.31,78332,
+3279,81,on_time,93.22,79.38,78448,
+3280,82,on_time,93.99,79.68,78333,
+3281,83,on_time,123.5,96.48,78332,
+3283,85,on_time,121.58,89.41,78333,
+3282,84,on_time,139.45,105.37,78448,
+3284,86,on_time,137.65,105.5,77942,
+3285,83,on_time,111.78,81.12,78333,
+3287,85,on_time,113.35,88.08,78332,
+3286,84,on_time,114.3,80.99,78448,
+3288,86,on_time,130.74,87.19,78330,
+3289,83,on_time,99.46,80.44,78448,
+3290,84,on_time,97.82,78.97,78333,
+3291,85,on_time,96.31,78.4,77942,
+3292,86,on_time,98.75,79.79,78330,
+3293,83,on_time,98.1,78.49,77942,
+3294,84,on_time,98.27,77.55,78330,
+3295,85,on_time,99.8,77.04,78333,
+3296,86,on_time,101.98,77.88,78332,
+3297,83,on_time,100.51,78.96,78332,
+3298,84,on_time,102.04,76.88,77942,
+3299,85,on_time,101.88,77.9,78330,
+3300,86,on_time,100.67,78.25,78333,
+3301,83,on_time,109.04,82.2,78330,
+3302,84,on_time,110.55,83.04,78448,
+3303,85,on_time,108.7,81.48,78333,
+3304,86,on_time,109.18,81.46,77942,
+3305,83,on_time,98.49,77.95,78332,
+3306,84,on_time,97.22,77.6,78448,
+3307,85,on_time,96.83,77.74,78330,
+3308,86,on_time,98.73,77.78,78333,
+3309,83,on_time,101.76,77.81,78448,
+3310,84,on_time,104.88,79.39,77942,
+3311,85,on_time,103.39,78.16,78330,
+3312,86,on_time,103.89,79.06,78332,
+3313,83,on_time,98.85,77.82,78448,
+3314,84,on_time,97.28,80.06,78330,
+3315,85,on_time,98.21,78.36,77942,
+3316,86,on_time,95.94,77.3,78333,
+3317,83,on_time,98.0,78.33,78332,
+3318,84,on_time,97.8,78.74,78330,
+3319,85,on_time,99.17,78.23,77942,
+3320,86,on_time,99.63,77.89,78448,
+3321,83,on_time,93.49,79.11,77942,
+3322,84,on_time,92.14,78.51,78448,
+3323,85,on_time,94.12,78.42,78333,
+3324,86,on_time,92.5,77.94,78330,
+3325,83,on_time,91.74,77.39,78448,
+3326,84,on_time,94.73,78.5,78333,
+3327,85,on_time,96.02,77.39,77942,
+3328,86,on_time,95.13,78.9,78330,
+3329,83,on_time,96.26,78.86,78332,
+3330,84,on_time,95.25,78.1,78330,
+3331,85,on_time,94.35,78.43,78448,
+3332,86,on_time,95.85,76.82,77942,
+3333,83,on_time,101.14,79.21,78330,
+3334,84,on_time,99.9,78.68,78333,
+3335,85,on_time,101.36,78.35,77942,
+3336,86,on_time,102.33,77.93,78332,
+3337,83,on_time,99.11,78.61,78330,
+3338,84,on_time,99.35,79.3,78333,
+3339,85,on_time,100.18,79.38,78332,
+3340,86,on_time,95.7,76.86,77942,
+3341,83,on_time,99.72,76.81,78330,
+3342,84,on_time,104.08,79.1,78332,
+3343,85,on_time,102.64,79.26,78448,
+3344,86,on_time,103.86,78.96,78333,
+3346,88,on_time,109.47,81.13,78332,
+3345,87,on_time,113.54,83.26,78448,
+3347,89,on_time,112.07,82.7,77942,
+3348,90,on_time,112.77,82.61,78333,
+3349,87,on_time,92.19,77.69,78332,
+3350,88,on_time,93.1,77.64,78448,
+3351,89,on_time,95.0,79.55,78333,
+3352,90,on_time,94.6,78.05,77942,
+3353,87,on_time,96.38,79.67,77942,
+3354,88,on_time,89.66,73.08,78333,
+3356,90,on_time,95.27,78.99,78332,
+3355,89,on_time,171.73,73.0,78330,
+3358,88,on_time,94.45,76.99,78333,
+3360,90,on_time,95.52,76.48,78332,
+3359,89,on_time,126.98,74.65,78448,
+3357,87,on_time,129.19,74.18,77942,
+3361,87,on_time,100.44,80.89,78332,
+3362,88,on_time,99.27,79.84,78448,
+3363,89,on_time,98.96,79.98,77942,
+3364,90,on_time,99.14,77.7,78333,
+3365,87,on_time,99.32,80.05,77942,
+3366,88,on_time,98.05,78.97,78330,
+3367,89,on_time,95.86,77.44,78332,
+3368,90,on_time,99.1,79.41,78448,
+3369,87,on_time,97.77,78.27,78332,
+3370,88,on_time,99.93,77.73,78330,
+3371,89,on_time,99.08,78.75,78333,
+3372,90,on_time,100.6,76.68,78448,
+3373,87,on_time,101.46,77.19,77942,
+3374,88,on_time,103.32,77.4,78332,
+3375,89,on_time,104.01,78.33,78330,
+3376,90,on_time,102.34,78.98,78333,
+3378,88,on_time,101.42,77.53,78333,
+3377,87,on_time,103.68,78.7,78332,
+3379,89,on_time,104.34,78.51,78330,
+3380,90,on_time,102.72,77.45,77942,
+3381,87,on_time,93.65,78.26,77942,
+3382,88,on_time,95.69,80.37,78333,
+3383,89,on_time,95.5,79.48,78330,
+3384,90,on_time,93.33,78.48,78332,
+3385,87,on_time,96.99,74.19,78333,
+3386,88,on_time,97.51,75.95,78330,
+3388,90,on_time,96.06,75.96,78332,
+3387,89,on_time,178.75,74.0,78332,
+3392,90,on_time,95.39,74.93,78333,
+3389,87,on_time,98.1,76.47,77942,
+3391,89,on_time,102.11,76.92,78330,
+3390,88,on_time,182.51,74.26,77942,
+3394,88,on_time,91.62,76.61,78330,
+3396,90,on_time,92.84,76.48,78333,
+3393,87,on_time,93.98,75.57,78332,
+3395,89,on_time,176.3,74.52,77942,
+3397,87,on_time,101.71,76.56,78330,
+3398,88,on_time,108.51,82.24,78332,
+3400,90,on_time,103.11,76.76,78333,
+3399,89,on_time,187.05,75.61,77942,
+3401,87,on_time,106.32,78.43,78332,
+3403,89,on_time,107.94,78.32,78330,
+3402,88,on_time,112.2,81.71,78333,
+3404,90,on_time,192.05,76.62,77942,
+3405,87,on_time,104.47,79.16,78330,
+3407,89,on_time,104.2,79.02,78332,
+3408,90,on_time,106.46,78.34,78333,
+3406,88,on_time,187.03,74.89,77942,
+3410,88,on_time,98.63,77.41,78333,
+3411,89,on_time,98.88,77.39,78330,
+3412,90,on_time,96.72,77.6,78332,
+3409,87,on_time,179.11,73.7,78332,
+3413,87,on_time,95.64,76.54,77942,
+3414,88,on_time,95.86,75.43,78330,
+3416,90,on_time,98.69,76.33,78333,
+3415,89,on_time,180.51,74.43,77942,
+3418,88,on_time,99.43,76.34,78330,
+3420,90,on_time,100.87,76.69,78332,
+3417,87,on_time,101.36,76.17,78333,
+3419,89,on_time,183.07,75.27,78330,
+3422,88,on_time,92.09,78.05,78333,
+3423,89,on_time,90.99,77.51,77942,
+3424,90,on_time,88.82,76.67,78332,
+3421,87,on_time,174.02,76.34,78330,
+3426,88,on_time,98.47,78.68,77942,
+3427,89,on_time,95.64,77.65,78333,
+3428,90,on_time,94.09,77.12,78332,
+3425,87,on_time,178.18,75.16,78332,
+3429,87,on_time,101.11,78.52,77942,
+3431,89,on_time,101.51,76.87,78330,
+3432,90,on_time,105.89,80.84,78333,
+3430,88,on_time,188.21,78.39,78330,
+3433,87,on_time,99.51,80.34,78333,
+3434,88,on_time,98.44,78.2,77942,
+3435,89,on_time,99.91,81.41,78332,
+3436,90,on_time,181.83,77.37,78330,
+3437,87,on_time,102.7,79.33,78332,
+3438,88,on_time,112.34,87.97,78333,
+3439,89,on_time,101.88,79.98,77942,
+3440,90,on_time,186.01,76.17,78330,
+3441,87,on_time,103.15,77.65,77942,
+3442,88,on_time,104.24,78.38,78333,
+3443,89,on_time,101.12,76.76,78332,
+3444,90,on_time,219.18,79.57,77942,
+3445,87,on_time,96.4,79.6,78332,
+3446,88,on_time,98.57,78.44,78333,
+3448,90,on_time,104.82,87.86,78330,
+3447,89,on_time,208.33,88.53,77942,
+3450,88,on_time,143.93,104.23,78332,
+3449,87,on_time,156.17,121.48,78333,
+3452,90,on_time,167.74,100.19,78330,
+3451,89,on_time,261.97,97.16,77942,
+3454,88,on_time,145.34,97.77,78332,
+3455,89,on_time,157.17,89.39,78330,
+3456,90,on_time,193.78,130.81,78333,
+3453,87,on_time,235.86,79.09,77942,
+3458,88,on_time,124.77,76.34,78330,
+3459,89,on_time,125.19,80.28,78332,
+3457,87,on_time,218.27,81.31,78332,
+3461,87,on_time,98.05,80.62,78333,
+3463,89,on_time,97.41,81.71,78330,
+3464,90,on_time,99.83,81.39,77942,
+3460,90,on_time,304.33,75.35,78332,
+3462,88,on_time,183.3,77.37,78333,
+3465,87,on_time,98.11,78.18,78330,
+3468,90,on_time,96.29,76.61,77942,
+3466,88,on_time,181.62,76.49,77942,
+3467,89,on_time,178.34,74.24,78332,
+3469,87,on_time,102.74,74.01,78333,
+3471,89,on_time,102.37,76.38,78330,
+3470,88,on_time,188.36,76.4,78333,
+3472,90,on_time,189.77,78.03,78330,
+3474,88,on_time,104.51,76.09,78332,
+3475,89,on_time,113.56,78.62,77942,
+3473,87,on_time,191.3,78.03,78330,
+3476,90,on_time,191.56,78.27,78332,
+3477,87,on_time,97.78,76.6,78333,
+3479,89,on_time,95.81,76.85,77942,
+3478,88,on_time,184.04,76.96,78332,
+3480,90,on_time,183.75,77.87,78330,
+3482,88,on_time,107.8,74.97,78333,
+3484,90,on_time,102.71,74.96,77942,
+3481,87,on_time,192.8,78.56,78330,
+3483,89,on_time,193.02,78.98,78332,
+3486,88,on_time,103.61,78.77,77942,
+3487,89,on_time,101.91,76.04,78333,
+3485,87,on_time,189.8,80.46,78330,
+3488,90,on_time,188.12,78.11,78332,
+3490,88,on_time,93.24,77.18,78333,
+3489,87,on_time,96.75,77.98,77942,
+3491,89,on_time,178.91,76.55,78333,
+3492,90,on_time,186.44,82.74,78332,
+3494,88,on_time,104.52,78.19,78330,
+3496,90,on_time,109.12,85.19,77942,
+3493,87,on_time,190.38,76.61,78333,
+3495,89,on_time,187.66,77.58,78332,
+3498,88,on_time,95.29,76.08,78330,
+3499,89,on_time,94.45,75.9,77942,
+3497,87,on_time,180.89,77.42,77942,
+3500,90,on_time,185.65,81.44,78330,
+3501,87,on_time,93.59,77.01,78333,
+3502,88,on_time,91.83,77.04,78332,
+3503,89,on_time,185.31,81.03,78333,
+3504,90,on_time,193.25,89.88,78330,
+3507,89,on_time,99.3,81.31,77942,
+3508,90,on_time,108.81,86.66,78332,
+3505,87,on_time,201.83,91.11,77942,
+3506,88,on_time,194.67,85.93,78330,
+3510,88,on_time,103.74,81.1,78333,
+3511,89,on_time,106.77,83.19,78332,
+3509,87,on_time,190.64,78.63,78333,
+3512,90,on_time,190.33,79.9,77942,
+3516,90,on_time,99.42,75.99,78332,
+3515,89,on_time,101.31,75.36,78330,
+3513,87,on_time,192.86,82.77,78333,
+3514,88,on_time,199.18,86.83,78332,
+3519,89,on_time,99.11,78.76,77942,
+3520,90,on_time,101.91,78.0,78330,
+3517,87,on_time,186.1,76.76,78332,
+3518,88,on_time,190.6,81.66,77942,
+3522,88,on_time,95.67,78.43,78333,
+3524,90,on_time,102.12,78.22,78330,
+3521,87,on_time,187.94,78.7,78332,
+3523,89,on_time,188.97,79.55,78333,
+3526,88,on_time,98.05,76.31,78330,
+3527,89,on_time,95.64,75.3,77942,
+3525,87,on_time,183.02,77.87,77942,
+3528,90,on_time,186.6,79.87,78333,
+3530,88,on_time,105.71,78.27,78332,
+3531,89,on_time,103.23,76.4,78330,
+3529,87,on_time,189.45,76.48,78330,
+3532,90,on_time,193.69,79.43,78332,
+3533,87,on_time,92.4,77.5,77942,
+3536,90,on_time,95.0,77.03,78333,
+3534,88,on_time,179.82,77.68,78332,
+3535,89,on_time,178.64,76.25,78330,
+3537,87,on_time,102.14,77.95,78333,
+3538,88,on_time,102.76,74.9,77942,
+3539,89,on_time,189.39,77.58,77942,
+3540,90,on_time,186.53,75.83,78330,
+3542,88,on_time,102.31,77.09,78332,
+3543,89,on_time,105.44,76.75,78333,
+3541,87,on_time,191.02,78.98,78332,
+3544,90,on_time,192.26,78.5,77942,
+3545,87,on_time,98.89,77.4,78330,
+3548,90,on_time,99.61,76.86,78333,
+3546,88,on_time,189.36,80.84,78330,
+3547,89,on_time,188.22,79.94,78333,
+3549,87,on_time,105.87,77.87,77942,
+3551,89,on_time,103.89,82.3,78332,
+3550,88,on_time,195.42,81.87,77942,
+3552,90,on_time,189.42,79.43,78330,
+3554,88,on_time,106.64,76.89,78332,
+3555,89,on_time,105.32,78.03,78333,
+3556,90,on_time,194.35,81.24,78330,
+3553,87,on_time,195.53,80.71,77942,
+3557,87,on_time,102.23,78.96,78332,
+3558,88,on_time,109.51,83.57,78479,
+3559,89,on_time,103.59,78.29,78333,
+3560,90,on_time,190.13,78.62,78333,
+3561,87,on_time,99.93,85.2,78479,
+3562,88,on_time,97.3,83.21,77942,
+3563,89,on_time,98.96,82.73,78332,
+3564,90,on_time,97.48,80.26,78330,
+3566,88,on_time,99.21,77.23,78330,
+3565,87,on_time,102.56,79.32,78333,
+3567,89,on_time,101.57,78.97,78479,
+3568,90,on_time,102.71,78.77,77942,
+3569,87,on_time,92.93,79.05,77942,
+3570,88,on_time,88.28,76.49,78479,
+3571,89,on_time,92.71,79.5,78332,
+3572,90,on_time,92.48,78.55,78330,
+3574,88,on_time,93.93,77.65,77942,
+3576,90,on_time,95.43,78.96,78332,
+3573,87,on_time,96.46,79.46,78333,
+3575,89,on_time,97.17,79.74,78330,
+3577,87,on_time,92.74,79.03,78330,
+3578,88,on_time,90.94,77.64,77942,
+3579,89,on_time,94.44,80.14,78332,
+3580,90,on_time,94.24,79.61,78333,
+3581,87,on_time,104.92,81.08,78333,
+3582,88,on_time,103.3,79.82,77942,
+3583,89,on_time,103.45,78.35,78330,
+3584,90,on_time,105.21,81.14,78332,
+3585,87,on_time,94.39,78.58,78333,
+3588,90,on_time,92.27,77.35,78332,
+3586,88,on_time,97.52,81.19,78479,
+3587,89,on_time,96.59,78.96,78330,
+3589,87,on_time,99.09,77.87,78332,
+3590,88,on_time,102.61,80.52,77942,
+3591,89,on_time,101.38,80.1,78330,
+3592,90,on_time,102.43,79.75,78333,
+3593,87,on_time,104.68,80.23,77942,
+3594,88,on_time,102.34,79.21,78330,
+3595,89,on_time,103.61,80.29,78479,
+3596,90,on_time,104.06,79.77,78332,
+3597,87,on_time,94.39,78.77,77942,
+3598,88,on_time,95.27,77.96,78333,
+3599,89,on_time,95.59,77.08,78479,
+3600,90,on_time,94.02,78.07,78330,
+3601,87,on_time,97.83,77.78,78479,
+3602,88,on_time,102.15,80.57,78332,
+3603,89,on_time,101.25,79.86,78330,
+3604,90,on_time,100.34,79.62,78333,

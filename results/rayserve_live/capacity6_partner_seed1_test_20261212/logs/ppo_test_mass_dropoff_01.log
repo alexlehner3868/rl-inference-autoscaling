@@ -1,0 +1,14 @@
+Controller: ppo Duration: 300 Frames: 9326
+
+Validation Summary
+On-time: 94.54 %
+On-time frames: 8817 / 9326
+Completed late: 13
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 4.99
+Total reward: 6300.02
+Average ready workers: 4.94
+Dropped (full/deadline): 9 / 487
+Scaling changes: 4
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/ppo/test/mass_dropoff_01

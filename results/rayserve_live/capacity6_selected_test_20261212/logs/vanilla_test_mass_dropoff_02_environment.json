@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 42.7,
+  "available_memory_bytes": 5036097536,
+  "busiest_processes": [
+    {
+      "pid": 90565,
+      "name": "duetexpertd",
+      "cpu_percent": 71.2
+    },
+    {
+      "pid": 8883,
+      "name": "knowledgeconstructiond",
+      "cpu_percent": 46.5
+    },
+    {
+      "pid": 16457,
+      "name": "contactsd",
+      "cpu_percent": 33.1
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 4.2
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 3.6
+    }
+  ]
+}

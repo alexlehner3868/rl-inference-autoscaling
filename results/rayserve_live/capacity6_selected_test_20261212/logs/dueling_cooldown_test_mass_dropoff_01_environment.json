@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 31.7,
+  "available_memory_bytes": 4902666240,
+  "busiest_processes": [
+    {
+      "pid": 17411,
+      "name": "spotlightknowledged",
+      "cpu_percent": 51.4
+    },
+    {
+      "pid": 17194,
+      "name": "siriactionsd",
+      "cpu_percent": 49.6
+    },
+    {
+      "pid": 19900,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 24.8
+    },
+    {
+      "pid": 18542,
+      "name": "ModelCatalogAgent",
+      "cpu_percent": 6.6
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 5.2
+    }
+  ]
+}

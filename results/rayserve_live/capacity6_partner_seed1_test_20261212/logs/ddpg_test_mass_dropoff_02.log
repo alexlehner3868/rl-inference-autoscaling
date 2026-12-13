@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 8193
+
+Validation Summary
+On-time: 73.73 %
+On-time frames: 6041 / 8193
+Completed late: 55
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.75
+Total reward: 8.03
+Average ready workers: 5.59
+Dropped (full/deadline): 13 / 2084
+Scaling changes: 12
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/ddpg/test/mass_dropoff_02

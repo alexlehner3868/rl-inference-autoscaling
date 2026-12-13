@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 8289
+
+Validation Summary
+On-time: 73.49 %
+On-time frames: 6092 / 8289
+Completed late: 34
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.19
+Total reward: 129.29
+Average ready workers: 4.75
+Dropped (full/deadline): 51 / 2112
+Scaling changes: 47
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/predictive/test/mixed_churn_01

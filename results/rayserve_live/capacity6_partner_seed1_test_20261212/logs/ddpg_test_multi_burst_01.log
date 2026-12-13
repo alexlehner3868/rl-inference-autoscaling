@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 3605
+
+Validation Summary
+On-time: 100.0 %
+On-time frames: 3605 / 3605
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.93
+Total reward: 1821.27
+Average ready workers: 5.77
+Dropped (full/deadline): 0 / 0
+Scaling changes: 17
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/ddpg/test/multi_burst_01

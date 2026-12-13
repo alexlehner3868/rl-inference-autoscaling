@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 9326
+
+Validation Summary
+On-time: 56.11 %
+On-time frames: 5233 / 9326
+Completed late: 9
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 3.64
+Total reward: -4049.24
+Average ready workers: 3.51
+Dropped (full/deadline): 92 / 3992
+Scaling changes: 15
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/dueling/test/mass_dropoff_01

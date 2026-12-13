@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 16.1,
+  "available_memory_bytes": 5300977664,
+  "busiest_processes": [
+    {
+      "pid": 51010,
+      "name": "Python",
+      "cpu_percent": 6.7
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 4.1
+    },
+    {
+      "pid": 1015,
+      "name": "WiFiAgent",
+      "cpu_percent": 3.7
+    },
+    {
+      "pid": 77936,
+      "name": "Python",
+      "cpu_percent": 3.3
+    },
+    {
+      "pid": 50989,
+      "name": "gcs_server",
+      "cpu_percent": 2.6
+    }
+  ]
+}

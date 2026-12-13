@@ -1,143 +1,180 @@
-from __future__ import annotations
-
-import argparse
-import hashlib
 import json
-import math
 from pathlib import Path
+import random
 
-DEMAND_UNITS = 6
-CAPACITY_REFERENCE_WORKERS = 6
+
+MAX_CAMERAS = 6
+CAMERA_FPS = 48.8 / MAX_CAMERAS
+DECISION_SECONDS = 1.0
+DURATION_SECONDS = 300
 WORKLOAD_COUNTS = {"train": 30, "validation": 20, "test": 10}
+SPLIT_SEEDS = {"train": 1, "validation": 2, "test": 3}
 OUTPUT_DIR = Path(__file__).resolve().parent
 
-
-def validate_schedule(schedule):
-    decision, duration = schedule["decision_seconds"], schedule["duration_seconds"]
-    if any(not math.isfinite(value) or value <= 0
-           for value in (decision, duration, schedule["camera_fps"])):
-        raise ValueError("Frame rate and times must be positive and finite")
-    previous_end = 0
-    maximum = schedule["generation_settings"]["max_cameras"]
-    for interval in schedule["intervals"]:
-        start, end = interval["start_seconds"], interval["end_seconds"]
-        if start != previous_end or not start < end <= duration:
-            raise ValueError("Intervals must connect without gaps or overlaps")
-        ids = interval["camera_ids"]
-        if len(ids) > maximum or len(set(ids)) != len(ids):
-            raise ValueError("Invalid demand-unit count or duplicate IDs")
-        for boundary in (start, end):
-            if not math.isclose(boundary / decision, round(boundary / decision), rel_tol=0, abs_tol=1e-9):
-                raise ValueError("Changes must occur on decision boundaries")
-        previous_end = end
-    if previous_end != duration:
-        raise ValueError("Intervals must cover the full workload duration")
+# Change the demand for a range of decision intervals
+def adjust_demand(counts, start, end, cameras):
+    for step in range(start, min(end, len(counts))):
+        counts[step] = cameras
 
 
-def demand_signature(schedule):
-    points = []
-    for interval in schedule["intervals"]:
-        count = len(interval["camera_ids"])
-        if not points or points[-1][1] != count:
-            points.append((interval["start_seconds"], count))
-    return json.dumps([schedule["duration_seconds"], schedule["camera_fps"], points])
+def multi_burst(rng, steps):
+    counts = [rng.randint(0, 1)] * steps
+    start = rng.randint(5, 12)
+    first = True
+
+    while start < steps - 10:
+        width = rng.randint(1, 8)
+        height = MAX_CAMERAS if first else rng.randint(3, MAX_CAMERAS)
+        adjust_demand(counts, start, start + width, height)
+        first = False
+        start += width + rng.randint(3, 15)
+
+    return counts
 
 
+def flash_crowds(rng, steps):
+    counts = [rng.randint(0, 1)] * steps
+    start = rng.randint(8, 15)
 
-ROOT = Path(__file__).resolve().parent
-DEFAULT_SOURCE = ROOT / "archive/old_workloads_20261211"
-DEFAULT_CALIBRATION = ROOT.parent / "results/calibration/simulator_parameters.json"
+    while start < steps - 20:
+        end = min(start + rng.randint(15, 35), steps - 8)
+        adjust_demand(counts, start, end, rng.randint(3, MAX_CAMERAS - 1))
+        spike = rng.randint(start + 2, end - 2)
+        adjust_demand(counts, spike, min(spike + rng.randint(1, 5), end), MAX_CAMERAS)
+        start = end + rng.randint(8, 20)
+
+    return counts
 
 
-def scale_schedule(source, peak_fps, units=DEMAND_UNITS):
-    source_peak = max(len(i["camera_ids"]) for i in source["intervals"])
-    if source_peak <= 0 or not math.isfinite(peak_fps) or peak_fps <= 0:
-        raise ValueError("Positive source peak and target rate required")
-    result = json.loads(json.dumps(source))
+def ramp_with_spikes(rng, steps):
+    counts = []
+    cameras, direction = 0, 1
+
+    while len(counts) < steps:
+        counts.extend([cameras] * rng.randint(5, 12))
+
+        if cameras == MAX_CAMERAS:
+            direction = -1
+        elif cameras == 0:
+            direction = 1
+        cameras += direction
+    counts = counts[:steps]
+
+    for _ in range(rng.randint(6, 12)):
+        start = rng.randint(5, steps - 8)
+        adjust_demand(counts, start, start + rng.randint(1, 4), MAX_CAMERAS)
+
+    return counts
+
+
+def mass_dropoff(rng, steps):
+    counts = []
+
+    while len(counts) < steps:
+        counts.extend([MAX_CAMERAS] * rng.randint(12, 25))
+        low = rng.randint(0, 1)
+        counts.extend([low] * rng.randint(8, 18))
+
+        for cameras in range(low + 1, MAX_CAMERAS + 1):
+            counts.extend([cameras] * rng.randint(3, 7))
+
+    return counts[:steps]
+
+
+def mixed_churn(rng, steps):
+    counts = []
+    cameras = rng.randint(0, 2)
+
+    while len(counts) < steps:
+        event = rng.random()
+        if event < 0.2:
+            cameras = MAX_CAMERAS
+        elif event < 0.4:
+            cameras = 0
+        else:
+            cameras = max(0, min(MAX_CAMERAS, cameras + rng.randint(-3, 3)))
+        counts.extend([cameras] * rng.randint(2, 10))
+
+    counts = counts[:steps]
+    start = rng.randint(steps // 3, 2 * steps // 3)
+    adjust_demand(counts, start, start + rng.randint(2, 6), MAX_CAMERAS)
+
+    return counts
+
+
+PATTERNS = {"multi_burst": multi_burst, "flash_crowds": flash_crowds, "ramp_with_spikes": ramp_with_spikes, "mass_dropoff": mass_dropoff, "mixed_churn": mixed_churn}
+
+
+def make_schedule(pattern, seed):
+    rng = random.Random(seed)
+    counts = PATTERNS[pattern](rng, round(DURATION_SECONDS / DECISION_SECONDS))
     active, next_id, intervals = [], 0, []
-    previous_source = set()
-    for interval in source["intervals"]:
-        original = set(interval["camera_ids"])
-        count = math.floor(len(original) * units / source_peak + .5)
-        # Retain active identities where possible; preserve complete camera replacements.
-        if previous_source and original and not (previous_source & original):
-            active = []
-        active = active[:count]
+
+    # Cameras that stay active retain their IDs - New sessions get new IDs
+    for step, count in enumerate(counts):
+        previous_count = len(active)
+
+        if count < len(active):
+            active = rng.sample(active, count)
         added = count - len(active)
         active.extend(range(next_id, next_id + added))
         next_id += added
-        intervals.append(dict(start_seconds=interval["start_seconds"],
-                              end_seconds=interval["end_seconds"], camera_ids=active.copy()))
-        previous_source = original
-    result.update(generator_version=3, load_level="regular", camera_fps=peak_fps / units,
-                  generation_settings=dict(min_cameras=0, max_cameras=units,
-                      demand_units=units, capacity_reference_workers=CAPACITY_REFERENCE_WORKERS,
-                      peak_demand_fps=peak_fps),
-                  peak_demand_fps=peak_fps, intervals=intervals,
-                  demand_changes=sum(len(a["camera_ids"]) != len(b["camera_ids"])
-                                     for a, b in zip(intervals, intervals[1:])),
-                  camera_session_changes=sum(a["camera_ids"] != b["camera_ids"]
-                                             for a, b in zip(intervals, intervals[1:])),
-                  total_camera_sessions=next_id)
-    validate_schedule(result)
-    return result
 
+        if pattern == "mixed_churn" and active and count == previous_count and rng.random() < .12:
+            replacements = rng.randint(1, max(1, count // 2))
+            active = rng.sample(active, count - replacements)
+            active.extend(range(next_id, next_id + replacements))
+            next_id += replacements
+        active.sort()
 
-def regenerate(source=DEFAULT_SOURCE, output=ROOT, calibration_path=DEFAULT_CALIBRATION, *, write_manifest=False):
-    source, output, calibration_path = Path(source), Path(output), Path(calibration_path)
-    calibration = json.loads(calibration_path.read_text())
-    peak = next(r["measured_throughput_fps"] for r in calibration["service_curve"] if r["workers"] == CAPACITY_REFERENCE_WORKERS)
-    records, signatures = [], set()
-    prepared = []
-    for split, expected in WORKLOAD_COUNTS.items():
-        paths = sorted((source / split).glob("*.json"))
-        if len(paths) != expected:
-            raise ValueError(f"Expected {expected} {split} templates")
-        for path in paths:
-            original = json.loads(path.read_text())
-            scaled = scale_schedule(original, peak)
-            signature = json.dumps([(i["start_seconds"], i["end_seconds"], len(i["camera_ids"]))
-                                    for i in scaled["intervals"]])
-            if signature in signatures:
-                raise ValueError("Scaling created duplicate demand timelines across splits")
-            signatures.add(signature)
-            relative = Path(split) / path.name
-            content = json.dumps(scaled, indent=2, allow_nan=False) + "\n"
-            prepared.append((output / relative, content))
-            records.append(dict(path=str(relative), source_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                                sha256=hashlib.sha256(content.encode()).hexdigest()))
-    for path, content in prepared:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(content)
-    manifest = dict(schema_version=1, source_directory=str(source.resolve().relative_to(ROOT.parent))
-                    if source.resolve().is_relative_to(ROOT.parent) else str(source.resolve()),
-                    calibration_file=str(calibration_path.resolve().relative_to(ROOT.parent))
-                    if calibration_path.resolve().is_relative_to(ROOT.parent) else str(calibration_path.resolve()), capacity_reference_workers=CAPACITY_REFERENCE_WORKERS,
-                    peak_demand_fps=peak, demand_units=DEMAND_UNITS, fps_per_unit=peak / DEMAND_UNITS,
-                    counts=WORKLOAD_COUNTS, load_level="regular", files=records,
-                    method="Each source peak maps to six units; counts use nearest-integer rounding. "
-                           "Interval boundaries and split membership are preserved. "
-                           "Original workloads remain archived. Some small level changes merge after rounding.")
-    if write_manifest:
-        (output / "capacity_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    print(f"Regenerated {len(records)} regular workloads; peak {peak:.3f} fps", flush=True)
-    return manifest
+        # Combine consecutive decisions that have the same active camera sessions.
+        if not intervals or active != intervals[-1]["camera_ids"]:
+            boundary = round(step * DECISION_SECONDS, 9)
 
+            if intervals:
+                intervals[-1]["end_seconds"] = boundary
+            intervals.append(dict(start_seconds=boundary, end_seconds=DURATION_SECONDS, camera_ids=active.copy()))
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
-    parser.add_argument("--output", type=Path, default=ROOT)
-    parser.add_argument("--calibration", type=Path, default=DEFAULT_CALIBRATION)
-    parser.add_argument("--manifest", action="store_true", help="Also save a provenance manifest")
-    args = parser.parse_args()
-    regenerate(args.source, args.output, args.calibration, write_manifest=args.manifest)
+    return dict(generator_version=4, pattern=pattern, seed=seed, load_level="regular",
+        camera_fps=CAMERA_FPS, duration_seconds=DURATION_SECONDS, decision_seconds=DECISION_SECONDS,
+        generation_settings=dict(min_cameras=0, max_cameras=MAX_CAMERAS),
+        peak_demand_fps=max(counts) * CAMERA_FPS,
+        demand_changes=sum(a != b for a, b in zip(counts, counts[1:])),
+        camera_session_changes=len(intervals) - 1, total_camera_sessions=next_id, intervals=intervals)
 
+# Used to compare demand patterns
+def demand_signature(schedule):
+    points = []
+
+    for interval in schedule["intervals"]:
+        count = len(interval["camera_ids"])
+
+        if not points or points[-1][1] != count:
+            points.append((interval["start_seconds"], count))
+
+    return json.dumps([schedule["duration_seconds"], schedule["camera_fps"], points])
 
 
 def generate(output_dir=OUTPUT_DIR):
-    return regenerate(output=output_dir)
+    output_dir = Path(output_dir)
+    schedules = {}
+
+    for split, total in WORKLOAD_COUNTS.items():
+        (output_dir / split).mkdir(parents=True, exist_ok=True)
+
+        # Each split, pattern, and variation gets a repeatable random seed
+        for pattern_index, pattern in enumerate(PATTERNS):
+            for variation in range(total // len(PATTERNS)):
+                seed = SPLIT_SEEDS[split] + pattern_index * 10_000 + variation * 1_000
+                name = f"{pattern}_{variation + 1:02d}"
+                schedule = make_schedule(pattern, seed)
+                schedule.update(name=name, split=split)
+                relative = f"{split}/{name}.json"
+                (output_dir / relative).write_text(json.dumps(schedule, indent=2) + "\n")
+                schedules[relative] = schedule
+        print(f"{split}: {total} workloads")
+    return schedules
 
 
 if __name__ == "__main__":
-    main()
+    generate()

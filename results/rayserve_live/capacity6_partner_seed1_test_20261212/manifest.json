@@ -1,0 +1,530 @@
+{
+  "plan": {
+    "methods": [
+      {
+        "name": "dueling",
+        "controller": "dqn",
+        "seed": 1,
+        "model_path": "results/capacity6/dueling_seed1/model.zip",
+        "model_sha256": "3bc4878ff936406784d8e308693b39c4db4527c76c3ee1b184e93d59738568cc",
+        "initial_workers": 1
+      },
+      {
+        "name": "dueling_nstep",
+        "controller": "dqn",
+        "seed": 1,
+        "model_path": "results/capacity6/dueling_nstep_seed1/model.zip",
+        "model_sha256": "6aacf4a0da07a804b5e30b17663f62894444036d06612dc2fb444ad58b3cb996",
+        "initial_workers": 1
+      },
+      {
+        "name": "ppo",
+        "controller": "ppo",
+        "seed": 1,
+        "model_path": "results/capacity6/ppo_seed1/model.zip",
+        "model_sha256": "9734c986861164cc6985d2decbb251fa098e8c34ac2ddb16535207765175b01c",
+        "initial_workers": 1
+      },
+      {
+        "name": "ddpg",
+        "controller": "ddpg",
+        "seed": 1,
+        "model_path": "results/capacity6/ddpg_seed1/model.zip",
+        "model_sha256": "ed60d4d86046c4b455597388058cc556f305fbe776d1ed7cad6ac6fd049f0f6f",
+        "initial_workers": 1
+      }
+    ],
+    "settings": [
+      "--duration",
+      "0",
+      "--workers",
+      "6",
+      "--min-workers",
+      "0",
+      "--max-workers",
+      "6",
+      "--queue-size",
+      "50",
+      "--deadline",
+      "1",
+      "--request-timeout",
+      "4",
+      "--add-threshold",
+      "3",
+      "--remove-threshold",
+      "1",
+      "--patience",
+      "10",
+      "--forecast-window",
+      "5",
+      "--predictive-down-steps",
+      "5",
+      "--calibration-file",
+      "/Users/alex/Documents/Programming/rl-inference-autoscaling/results/calibration/simulator_parameters.json"
+    ],
+    "input_sha256": {
+      "results/calibration/simulator_parameters.json": "8f39ca1c66cae766a121078713c648af8291103198ba57e04caf28a4e95149cb",
+      "Rayserve/live_autoscale.py": "0601c1064ce4eae35d9eccfcf2cf0959b535c58d1d898d1eb1b720a87324eb44",
+      "Rayserve/serve_yolo.py": "0e64bc1c281372771b84f19a1332072f1b1ca275b5978a6892d9471406651f36",
+      "Rayserve/serve_config.yaml": "86d8140aa0237ef78d309430af394a173d0459b85e7f63e479a1b0f9af4fd825",
+      "Rayserve/serve_autoscaling_capacity6.yaml": "25722a1db69a8332832e9c7dfd9271f5812c4d6d7bba3aa36cdca6524e29bfd3",
+      "TrafficCamData/Dataset_A/cam_1.mp4": "391d9a32dad1d047cbb5538f180415386d81eee508db2d4cf64d538bc40874b8",
+      "yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "workloads/test/flash_crowds_01.json": "85a03e1e606c2925631f7fff0e0e66438d68c422e90f85f4c0b9d354bc22822f",
+      "workloads/test/flash_crowds_02.json": "74a7fdd3e20c10c055831864d5d0a99a309a6074bf8c0316791d55ea922e2000",
+      "workloads/test/mass_dropoff_01.json": "aaa907d87bc6249f8efa0e1ed3c4d5df43fc2f65505606e1da4f52d6267c25fe",
+      "workloads/test/mass_dropoff_02.json": "a89bb5c1dddb07c3c88d86c8d4136c508e736c94f9e04ccd9388c9698e447a05",
+      "workloads/test/mixed_churn_01.json": "220f2bb6ca88d46b19ed32b275fc658244b01a130884a62f57919fd7e415e370",
+      "workloads/test/mixed_churn_02.json": "900373f2e28d00723a6f65e56bc7f498b9e322450b89feb809bae914ec08bc27",
+      "workloads/test/multi_burst_01.json": "a5c184eb68c1400f2e7266d9f922c99646b1d2e07b3bd225b6c819704c4ed6b5",
+      "workloads/test/multi_burst_02.json": "89986ee873d3575fc1146afa8944b3c39cb01cb3b4c0e3454ac187d0c6b31ba5",
+      "workloads/test/ramp_with_spikes_01.json": "13cb76793e290bcad04d4f6cabf2a261f1283df908b34bf748ce39406cc2194f",
+      "workloads/test/ramp_with_spikes_02.json": "b3be789cec8161a11df509d1b1444706f6bae6ebb66dca822dfc95441dc22256",
+      "results/capacity6/dueling_seed1/model.zip": "3bc4878ff936406784d8e308693b39c4db4527c76c3ee1b184e93d59738568cc",
+      "results/capacity6/dueling_nstep_seed1/model.zip": "6aacf4a0da07a804b5e30b17663f62894444036d06612dc2fb444ad58b3cb996",
+      "results/capacity6/ppo_seed1/model.zip": "9734c986861164cc6985d2decbb251fa098e8c34ac2ddb16535207765175b01c",
+      "results/capacity6/ddpg_seed1/model.zip": "ed60d4d86046c4b455597388058cc556f305fbe776d1ed7cad6ac6fd049f0f6f",
+      "results/capacity6/dueling_seed1/model.json": "9542294895bb13a3c32d076d4be0e27d3ef8da0bec02b36dfc3830ecf123462f",
+      "results/capacity6/dueling_nstep_seed1/model.json": "15368abd6cae9e48c3bdef1679ca706ced4ef75a38c52351f40adddb1c1cb095",
+      "results/capacity6/ppo_seed1/model.json": "deb44e5db7bcec3494ac01f770fb3757660890fba2d4267768171cd4d94f2462",
+      "results/capacity6/ddpg_seed1/model.json": "72668054b8a357a4eae3823c921b874707e441b91d383e2e2e52f45c82fcf4e5"
+    },
+    "selection": {
+      "selection": "User requested training seed 1 for all four partner models; no test-based selection.",
+      "test_used_for_selection": false,
+      "calibration_sha256": "3a4da175f61f64fdb1dd30518b8015b94fa87618809e44802013192af426aa35",
+      "source_git_commit": "bbb2285cd9c4c5751b93ab17483004b5c08e60cf",
+      "runner_sha256": "db3df6d05f0c768aa010c76d6bb5cccd66dd56c24a79bd1a33e493b1122ec25d",
+      "protocol_deviation": "These checkpoints trained with zero initially ready workers. Live evaluation starts with one ready worker as explicitly requested; timing/service calibration is otherwise identical. Original model metadata is preserved.",
+      "models": [
+        {
+          "model": "dueling",
+          "seed": 1,
+          "model_path": "results/capacity6/dueling_seed1/model.zip",
+          "model_sha256": "3bc4878ff936406784d8e308693b39c4db4527c76c3ee1b184e93d59738568cc",
+          "training_metadata": {
+            "calibration": {
+              "schema_version": 3,
+              "service_time_mean_seconds": 0.08241758241758242,
+              "service_time_std_seconds": 0.0021660678439104236,
+              "startup_mean_seconds": 5.437895070309578,
+              "startup_time_std_seconds": 1.1107194102667326,
+              "service_curve": [
+                {
+                  "workers": 1,
+                  "mean_seconds": 0.08241758241758242,
+                  "std_seconds": 0.0021660678439104236,
+                  "measured_throughput_fps": 12.133333333333333
+                },
+                {
+                  "workers": 2,
+                  "mean_seconds": 0.08486562942008487,
+                  "std_seconds": 0.004934813751899858,
+                  "measured_throughput_fps": 23.566666666666666
+                },
+                {
+                  "workers": 3,
+                  "mean_seconds": 0.09316770186335403,
+                  "std_seconds": 0.009243804324205799,
+                  "measured_throughput_fps": 32.2
+                },
+                {
+                  "workers": 4,
+                  "mean_seconds": 0.09852216748768472,
+                  "std_seconds": 0.009994999647781683,
+                  "measured_throughput_fps": 40.6
+                },
+                {
+                  "workers": 5,
+                  "mean_seconds": 0.111358574610245,
+                  "std_seconds": 0.01797760956449255,
+                  "measured_throughput_fps": 44.9
+                },
+                {
+                  "workers": 6,
+                  "mean_seconds": 0.12295081967213116,
+                  "std_seconds": 0.02249618602340677,
+                  "measured_throughput_fps": 48.8
+                },
+                {
+                  "workers": 7,
+                  "mean_seconds": 0.1360103626943005,
+                  "std_seconds": 0.02388649786465377,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 8,
+                  "mean_seconds": 0.15463917525773196,
+                  "std_seconds": 0.03087852081650157,
+                  "measured_throughput_fps": 51.733333333333334
+                },
+                {
+                  "workers": 9,
+                  "mean_seconds": 0.1748704663212435,
+                  "std_seconds": 0.04011224031933175,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 10,
+                  "mean_seconds": 0.1924310455420141,
+                  "std_seconds": 0.04694382971332408,
+                  "measured_throughput_fps": 51.96666666666667
+                }
+              ],
+              "profile_directory": "results/rayserve_calibration/run_20261211_attached",
+              "measurement_sha256": "06295e16e324807344027d00d7bc8f16a568aee1dea172b7deb4bf2ddb234a53",
+              "timing_model": "Service is sampled at dispatch using the estimated concurrent busy count. HTTP effective service includes deployed serving overhead. Startup is pooled scale-request-to-ready latency; it is not just model loading. In-flight frame durations are not rescaled when contention changes.",
+              "protocol": "capacity6_measured_v1",
+              "worker_limits": {
+                "min": 0,
+                "max": 6,
+                "initial": 0
+              }
+            },
+            "calibration_sha256": "12e050e777a852c41976163bdab40039f911aca89f0c144beac2ae0a4214454c",
+            "protocol": "capacity6_measured_v1",
+            "min_workers": 0,
+            "max_workers": 6,
+            "initial_workers": 0,
+            "action_mode": "target_0_to_max",
+            "normalized_observation": true,
+            "service_noise_std_ms": 2.1660678439104237,
+            "startup_noise_std_seconds": 1.1107194102667326,
+            "variant": "dueling",
+            "algorithm": "DQN",
+            "timesteps": 61440,
+            "seed": 1,
+            "n_steps": 1,
+            "scaling_cooldown_seconds": 0,
+            "training_reward_scale": 1,
+            "on_time_reward": 1,
+            "failed_frame_penalty": 2,
+            "worker_cost": 1,
+            "scaling_penalty": 0.25
+          }
+        },
+        {
+          "model": "dueling_nstep",
+          "seed": 1,
+          "model_path": "results/capacity6/dueling_nstep_seed1/model.zip",
+          "model_sha256": "6aacf4a0da07a804b5e30b17663f62894444036d06612dc2fb444ad58b3cb996",
+          "training_metadata": {
+            "calibration": {
+              "schema_version": 3,
+              "service_time_mean_seconds": 0.08241758241758242,
+              "service_time_std_seconds": 0.0021660678439104236,
+              "startup_mean_seconds": 5.437895070309578,
+              "startup_time_std_seconds": 1.1107194102667326,
+              "service_curve": [
+                {
+                  "workers": 1,
+                  "mean_seconds": 0.08241758241758242,
+                  "std_seconds": 0.0021660678439104236,
+                  "measured_throughput_fps": 12.133333333333333
+                },
+                {
+                  "workers": 2,
+                  "mean_seconds": 0.08486562942008487,
+                  "std_seconds": 0.004934813751899858,
+                  "measured_throughput_fps": 23.566666666666666
+                },
+                {
+                  "workers": 3,
+                  "mean_seconds": 0.09316770186335403,
+                  "std_seconds": 0.009243804324205799,
+                  "measured_throughput_fps": 32.2
+                },
+                {
+                  "workers": 4,
+                  "mean_seconds": 0.09852216748768472,
+                  "std_seconds": 0.009994999647781683,
+                  "measured_throughput_fps": 40.6
+                },
+                {
+                  "workers": 5,
+                  "mean_seconds": 0.111358574610245,
+                  "std_seconds": 0.01797760956449255,
+                  "measured_throughput_fps": 44.9
+                },
+                {
+                  "workers": 6,
+                  "mean_seconds": 0.12295081967213116,
+                  "std_seconds": 0.02249618602340677,
+                  "measured_throughput_fps": 48.8
+                },
+                {
+                  "workers": 7,
+                  "mean_seconds": 0.1360103626943005,
+                  "std_seconds": 0.02388649786465377,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 8,
+                  "mean_seconds": 0.15463917525773196,
+                  "std_seconds": 0.03087852081650157,
+                  "measured_throughput_fps": 51.733333333333334
+                },
+                {
+                  "workers": 9,
+                  "mean_seconds": 0.1748704663212435,
+                  "std_seconds": 0.04011224031933175,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 10,
+                  "mean_seconds": 0.1924310455420141,
+                  "std_seconds": 0.04694382971332408,
+                  "measured_throughput_fps": 51.96666666666667
+                }
+              ],
+              "profile_directory": "results/rayserve_calibration/run_20261211_attached",
+              "measurement_sha256": "06295e16e324807344027d00d7bc8f16a568aee1dea172b7deb4bf2ddb234a53",
+              "timing_model": "Service is sampled at dispatch using the estimated concurrent busy count. HTTP effective service includes deployed serving overhead. Startup is pooled scale-request-to-ready latency; it is not just model loading. In-flight frame durations are not rescaled when contention changes.",
+              "protocol": "capacity6_measured_v1",
+              "worker_limits": {
+                "min": 0,
+                "max": 6,
+                "initial": 0
+              }
+            },
+            "calibration_sha256": "12e050e777a852c41976163bdab40039f911aca89f0c144beac2ae0a4214454c",
+            "protocol": "capacity6_measured_v1",
+            "min_workers": 0,
+            "max_workers": 6,
+            "initial_workers": 0,
+            "action_mode": "target_0_to_max",
+            "normalized_observation": true,
+            "service_noise_std_ms": 2.1660678439104237,
+            "startup_noise_std_seconds": 1.1107194102667326,
+            "variant": "dueling_nstep",
+            "algorithm": "DQN",
+            "timesteps": 61440,
+            "seed": 1,
+            "n_steps": 3,
+            "scaling_cooldown_seconds": 0,
+            "training_reward_scale": 1,
+            "on_time_reward": 1,
+            "failed_frame_penalty": 2,
+            "worker_cost": 1,
+            "scaling_penalty": 0.25
+          }
+        },
+        {
+          "model": "ppo",
+          "seed": 1,
+          "model_path": "results/capacity6/ppo_seed1/model.zip",
+          "model_sha256": "9734c986861164cc6985d2decbb251fa098e8c34ac2ddb16535207765175b01c",
+          "training_metadata": {
+            "calibration": {
+              "schema_version": 3,
+              "service_time_mean_seconds": 0.08241758241758242,
+              "service_time_std_seconds": 0.0021660678439104236,
+              "startup_mean_seconds": 5.437895070309578,
+              "startup_time_std_seconds": 1.1107194102667326,
+              "service_curve": [
+                {
+                  "workers": 1,
+                  "mean_seconds": 0.08241758241758242,
+                  "std_seconds": 0.0021660678439104236,
+                  "measured_throughput_fps": 12.133333333333333
+                },
+                {
+                  "workers": 2,
+                  "mean_seconds": 0.08486562942008487,
+                  "std_seconds": 0.004934813751899858,
+                  "measured_throughput_fps": 23.566666666666666
+                },
+                {
+                  "workers": 3,
+                  "mean_seconds": 0.09316770186335403,
+                  "std_seconds": 0.009243804324205799,
+                  "measured_throughput_fps": 32.2
+                },
+                {
+                  "workers": 4,
+                  "mean_seconds": 0.09852216748768472,
+                  "std_seconds": 0.009994999647781683,
+                  "measured_throughput_fps": 40.6
+                },
+                {
+                  "workers": 5,
+                  "mean_seconds": 0.111358574610245,
+                  "std_seconds": 0.01797760956449255,
+                  "measured_throughput_fps": 44.9
+                },
+                {
+                  "workers": 6,
+                  "mean_seconds": 0.12295081967213116,
+                  "std_seconds": 0.02249618602340677,
+                  "measured_throughput_fps": 48.8
+                },
+                {
+                  "workers": 7,
+                  "mean_seconds": 0.1360103626943005,
+                  "std_seconds": 0.02388649786465377,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 8,
+                  "mean_seconds": 0.15463917525773196,
+                  "std_seconds": 0.03087852081650157,
+                  "measured_throughput_fps": 51.733333333333334
+                },
+                {
+                  "workers": 9,
+                  "mean_seconds": 0.1748704663212435,
+                  "std_seconds": 0.04011224031933175,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 10,
+                  "mean_seconds": 0.1924310455420141,
+                  "std_seconds": 0.04694382971332408,
+                  "measured_throughput_fps": 51.96666666666667
+                }
+              ],
+              "profile_directory": "results/rayserve_calibration/run_20261211_attached",
+              "measurement_sha256": "06295e16e324807344027d00d7bc8f16a568aee1dea172b7deb4bf2ddb234a53",
+              "timing_model": "Service is sampled at dispatch using the estimated concurrent busy count. HTTP effective service includes deployed serving overhead. Startup is pooled scale-request-to-ready latency; it is not just model loading. In-flight frame durations are not rescaled when contention changes.",
+              "protocol": "capacity6_measured_v1",
+              "worker_limits": {
+                "min": 0,
+                "max": 6,
+                "initial": 0
+              }
+            },
+            "calibration_sha256": "12e050e777a852c41976163bdab40039f911aca89f0c144beac2ae0a4214454c",
+            "protocol": "capacity6_measured_v1",
+            "min_workers": 0,
+            "max_workers": 6,
+            "initial_workers": 0,
+            "action_mode": "target_0_to_max",
+            "normalized_observation": true,
+            "service_noise_std_ms": 2.1660678439104237,
+            "startup_noise_std_seconds": 1.1107194102667326,
+            "variant": "ppo",
+            "algorithm": "PPO",
+            "timesteps": 61440,
+            "seed": 1,
+            "n_steps": 1024,
+            "scaling_cooldown_seconds": 0,
+            "training_reward_scale": 1,
+            "on_time_reward": 1,
+            "failed_frame_penalty": 2,
+            "worker_cost": 1,
+            "scaling_penalty": 0.25
+          }
+        },
+        {
+          "model": "ddpg",
+          "seed": 1,
+          "model_path": "results/capacity6/ddpg_seed1/model.zip",
+          "model_sha256": "ed60d4d86046c4b455597388058cc556f305fbe776d1ed7cad6ac6fd049f0f6f",
+          "training_metadata": {
+            "calibration": {
+              "schema_version": 3,
+              "service_time_mean_seconds": 0.08241758241758242,
+              "service_time_std_seconds": 0.0021660678439104236,
+              "startup_mean_seconds": 5.437895070309578,
+              "startup_time_std_seconds": 1.1107194102667326,
+              "service_curve": [
+                {
+                  "workers": 1,
+                  "mean_seconds": 0.08241758241758242,
+                  "std_seconds": 0.0021660678439104236,
+                  "measured_throughput_fps": 12.133333333333333
+                },
+                {
+                  "workers": 2,
+                  "mean_seconds": 0.08486562942008487,
+                  "std_seconds": 0.004934813751899858,
+                  "measured_throughput_fps": 23.566666666666666
+                },
+                {
+                  "workers": 3,
+                  "mean_seconds": 0.09316770186335403,
+                  "std_seconds": 0.009243804324205799,
+                  "measured_throughput_fps": 32.2
+                },
+                {
+                  "workers": 4,
+                  "mean_seconds": 0.09852216748768472,
+                  "std_seconds": 0.009994999647781683,
+                  "measured_throughput_fps": 40.6
+                },
+                {
+                  "workers": 5,
+                  "mean_seconds": 0.111358574610245,
+                  "std_seconds": 0.01797760956449255,
+                  "measured_throughput_fps": 44.9
+                },
+                {
+                  "workers": 6,
+                  "mean_seconds": 0.12295081967213116,
+                  "std_seconds": 0.02249618602340677,
+                  "measured_throughput_fps": 48.8
+                },
+                {
+                  "workers": 7,
+                  "mean_seconds": 0.1360103626943005,
+                  "std_seconds": 0.02388649786465377,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 8,
+                  "mean_seconds": 0.15463917525773196,
+                  "std_seconds": 0.03087852081650157,
+                  "measured_throughput_fps": 51.733333333333334
+                },
+                {
+                  "workers": 9,
+                  "mean_seconds": 0.1748704663212435,
+                  "std_seconds": 0.04011224031933175,
+                  "measured_throughput_fps": 51.46666666666667
+                },
+                {
+                  "workers": 10,
+                  "mean_seconds": 0.1924310455420141,
+                  "std_seconds": 0.04694382971332408,
+                  "measured_throughput_fps": 51.96666666666667
+                }
+              ],
+              "profile_directory": "results/rayserve_calibration/run_20261211_attached",
+              "measurement_sha256": "06295e16e324807344027d00d7bc8f16a568aee1dea172b7deb4bf2ddb234a53",
+              "timing_model": "Service is sampled at dispatch using the estimated concurrent busy count. HTTP effective service includes deployed serving overhead. Startup is pooled scale-request-to-ready latency; it is not just model loading. In-flight frame durations are not rescaled when contention changes.",
+              "protocol": "capacity6_measured_v1",
+              "worker_limits": {
+                "min": 0,
+                "max": 6,
+                "initial": 0
+              }
+            },
+            "calibration_sha256": "12e050e777a852c41976163bdab40039f911aca89f0c144beac2ae0a4214454c",
+            "protocol": "capacity6_measured_v1",
+            "min_workers": 0,
+            "max_workers": 6,
+            "initial_workers": 0,
+            "action_mode": "continuous_target_0_to_max",
+            "normalized_observation": true,
+            "service_noise_std_ms": 2.1660678439104237,
+            "startup_noise_std_seconds": 1.1107194102667326,
+            "variant": "ddpg",
+            "algorithm": "DDPG",
+            "timesteps": 61440,
+            "seed": 1,
+            "n_steps": 1,
+            "scaling_cooldown_seconds": 0,
+            "training_reward_scale": 1,
+            "on_time_reward": 1,
+            "failed_frame_penalty": 2,
+            "worker_cost": 1,
+            "scaling_penalty": 0.25
+          }
+        }
+      ]
+    },
+    "expected_runs": 40
+  },
+  "started_unix": 1797103509.220268,
+  "note": "One live pass per selected checkpoint. Seeds selected using simulator validation only."
+}

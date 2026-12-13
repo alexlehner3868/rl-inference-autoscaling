@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 24.7,
+  "available_memory_bytes": 4663984128,
+  "busiest_processes": [
+    {
+      "pid": 28271,
+      "name": "Codex (Aperitif)",
+      "cpu_percent": 10.0
+    },
+    {
+      "pid": 1092,
+      "name": "NotificationCenter",
+      "cpu_percent": 9.4
+    },
+    {
+      "pid": 75037,
+      "name": "WeatherWidget",
+      "cpu_percent": 9.1
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 6.2
+    },
+    {
+      "pid": 28334,
+      "name": "Codex (Aperitif Renderer)",
+      "cpu_percent": 5.5
+    }
+  ]
+}

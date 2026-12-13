@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 25.3,
+  "available_memory_bytes": 4955340800,
+  "busiest_processes": [
+    {
+      "pid": 11354,
+      "name": "spotlightknowledged",
+      "cpu_percent": 77.2
+    },
+    {
+      "pid": 1059,
+      "name": "corespotlightd",
+      "cpu_percent": 6.9
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 5.0
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 3.9
+    },
+    {
+      "pid": 8565,
+      "name": "Python",
+      "cpu_percent": 3.8
+    }
+  ]
+}

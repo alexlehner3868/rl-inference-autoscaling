@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 23.8,
+  "available_memory_bytes": 5041553408,
+  "busiest_processes": [
+    {
+      "pid": 71974,
+      "name": "ReportCrash",
+      "cpu_percent": 10.8
+    },
+    {
+      "pid": 75037,
+      "name": "WeatherWidget",
+      "cpu_percent": 8.4
+    },
+    {
+      "pid": 51010,
+      "name": "Python",
+      "cpu_percent": 5.8
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 4.4
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 4.1
+    }
+  ]
+}

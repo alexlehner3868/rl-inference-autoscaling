@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 24.4,
+  "available_memory_bytes": 5303894016,
+  "busiest_processes": [
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 6.0
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 3.9
+    },
+    {
+      "pid": 8532,
+      "name": "gcs_server",
+      "cpu_percent": 2.9
+    },
+    {
+      "pid": 26661,
+      "name": "Google Drive",
+      "cpu_percent": 2.6
+    },
+    {
+      "pid": 8565,
+      "name": "Python",
+      "cpu_percent": 2.5
+    }
+  ]
+}

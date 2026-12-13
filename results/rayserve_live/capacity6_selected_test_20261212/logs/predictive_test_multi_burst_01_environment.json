@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 48.9,
+  "available_memory_bytes": 5445140480,
+  "busiest_processes": [
+    {
+      "pid": 71952,
+      "name": "TrashStorageExtension",
+      "cpu_percent": 56.8
+    },
+    {
+      "pid": 71928,
+      "name": "ApplicationsStorageExtension",
+      "cpu_percent": 39.9
+    },
+    {
+      "pid": 71922,
+      "name": "StorageManagementService",
+      "cpu_percent": 34.5
+    },
+    {
+      "pid": 19803,
+      "name": "Google Chrome",
+      "cpu_percent": 9.0
+    },
+    {
+      "pid": 71950,
+      "name": "MailStorageManagement",
+      "cpu_percent": 9.0
+    }
+  ]
+}

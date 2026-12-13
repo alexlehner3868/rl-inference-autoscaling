@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 36.0,
+  "available_memory_bytes": 5042896896,
+  "busiest_processes": [
+    {
+      "pid": 17411,
+      "name": "spotlightknowledged",
+      "cpu_percent": 30.3
+    },
+    {
+      "pid": 17194,
+      "name": "siriactionsd",
+      "cpu_percent": 12.4
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 6.9
+    },
+    {
+      "pid": 21443,
+      "name": "BackgroundShortcutRunner",
+      "cpu_percent": 5.9
+    },
+    {
+      "pid": 21275,
+      "name": "generativeexperiencesd",
+      "cpu_percent": 5.2
+    }
+  ]
+}

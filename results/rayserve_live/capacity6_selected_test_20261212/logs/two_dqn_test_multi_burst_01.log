@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 3605
+
+Validation Summary
+On-time: 96.62 %
+On-time frames: 3483 / 3605
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.99
+Total reward: 1438.76
+Average ready workers: 5.9
+Dropped (full/deadline): 0 / 122
+Scaling changes: 7
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/two_dqn/test/multi_burst_01

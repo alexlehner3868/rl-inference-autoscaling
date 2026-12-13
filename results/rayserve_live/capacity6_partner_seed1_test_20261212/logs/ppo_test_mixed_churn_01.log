@@ -1,0 +1,14 @@
+Controller: ppo Duration: 300 Frames: 8289
+
+Validation Summary
+On-time: 97.65 %
+On-time frames: 8094 / 8289
+Completed late: 5
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 4.99
+Total reward: 6205.02
+Average ready workers: 4.95
+Dropped (full/deadline): 0 / 190
+Scaling changes: 4
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/ppo/test/mixed_churn_01

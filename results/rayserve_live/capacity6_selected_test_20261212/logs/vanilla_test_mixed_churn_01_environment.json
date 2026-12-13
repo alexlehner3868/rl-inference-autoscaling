@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 33.8,
+  "available_memory_bytes": 4946444288,
+  "busiest_processes": [
+    {
+      "pid": 11131,
+      "name": "XProtectRemediatorPirrit",
+      "cpu_percent": 62.7
+    },
+    {
+      "pid": 8565,
+      "name": "Python",
+      "cpu_percent": 4.0
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 3.8
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 3.2
+    },
+    {
+      "pid": 8532,
+      "name": "gcs_server",
+      "cpu_percent": 2.8
+    }
+  ]
+}

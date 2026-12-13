@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 27.7,
+  "available_memory_bytes": 5487181824,
+  "busiest_processes": [
+    {
+      "pid": 24129,
+      "name": "photoanalysisd",
+      "cpu_percent": 38.3
+    },
+    {
+      "pid": 24128,
+      "name": "siriinferenced",
+      "cpu_percent": 35.4
+    },
+    {
+      "pid": 8563,
+      "name": "Python",
+      "cpu_percent": 4.5
+    },
+    {
+      "pid": 8603,
+      "name": "Python",
+      "cpu_percent": 2.9
+    },
+    {
+      "pid": 8532,
+      "name": "gcs_server",
+      "cpu_percent": 2.3
+    }
+  ]
+}

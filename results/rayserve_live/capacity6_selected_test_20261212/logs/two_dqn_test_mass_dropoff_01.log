@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 9326
+
+Validation Summary
+On-time: 97.01 %
+On-time frames: 9047 / 9326
+Completed late: 6
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.98
+Total reward: 6692.29
+Average ready workers: 5.91
+Dropped (full/deadline): 9 / 264
+Scaling changes: 7
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/two_dqn/test/mass_dropoff_01

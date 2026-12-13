@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 7012
+
+Validation Summary
+On-time: 96.92 %
+On-time frames: 6796 / 7012
+Completed late: 4
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 4.99
+Total reward: 4860.02
+Average ready workers: 4.69
+Dropped (full/deadline): 0 / 212
+Scaling changes: 30
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/queue/test/flash_crowds_01

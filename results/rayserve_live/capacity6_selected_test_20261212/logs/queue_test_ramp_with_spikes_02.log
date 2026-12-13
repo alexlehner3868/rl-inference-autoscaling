@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 7700
+
+Validation Summary
+On-time: 98.4 %
+On-time frames: 7577 / 7700
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 4.96
+Total reward: 5835.54
+Average ready workers: 4.66
+Dropped (full/deadline): 6 / 117
+Scaling changes: 32
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_selected_test_20261212/queue/test/ramp_with_spikes_02

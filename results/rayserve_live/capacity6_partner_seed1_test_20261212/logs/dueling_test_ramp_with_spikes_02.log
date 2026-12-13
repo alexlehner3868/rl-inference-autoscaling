@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 7700
+
+Validation Summary
+On-time: 79.9 %
+On-time frames: 6152 / 7700
+Completed late: 17
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 3.85
+Total reward: 1898.76
+Average ready workers: 3.78
+Dropped (full/deadline): 9 / 1522
+Scaling changes: 7
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/dueling/test/ramp_with_spikes_02

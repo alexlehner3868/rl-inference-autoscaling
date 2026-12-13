@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 8289
+
+Validation Summary
+On-time: 49.66 %
+On-time frames: 4116 / 8289
+Completed late: 6
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 3.67
+Total reward: -5335.7
+Average ready workers: 3.46
+Dropped (full/deadline): 81 / 4086
+Scaling changes: 23
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/dueling/test/mixed_churn_01

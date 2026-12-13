@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 34.1,
+  "available_memory_bytes": 4861771776,
+  "busiest_processes": [
+    {
+      "pid": 51010,
+      "name": "Python",
+      "cpu_percent": 7.6
+    },
+    {
+      "pid": 19815,
+      "name": "Google Chrome Helper (Aperitif)",
+      "cpu_percent": 5.7
+    },
+    {
+      "pid": 1009,
+      "name": "IMDPersistenceAgent",
+      "cpu_percent": 4.1
+    },
+    {
+      "pid": 79739,
+      "name": "Python",
+      "cpu_percent": 3.9
+    },
+    {
+      "pid": 43760,
+      "name": "Google Chrome Helper (Aperitif Renderer)",
+      "cpu_percent": 3.8
+    }
+  ]
+}

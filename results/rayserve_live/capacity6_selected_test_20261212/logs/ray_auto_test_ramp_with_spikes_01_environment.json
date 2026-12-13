@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 9.5,
+  "available_memory_bytes": 4675321856,
+  "busiest_processes": [
+    {
+      "pid": 79116,
+      "name": "icloudmailagent",
+      "cpu_percent": 13.3
+    },
+    {
+      "pid": 636,
+      "name": "loginwindow",
+      "cpu_percent": 7.4
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 4.8
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 4.0
+    },
+    {
+      "pid": 79125,
+      "name": "Python",
+      "cpu_percent": 3.4
+    }
+  ]
+}

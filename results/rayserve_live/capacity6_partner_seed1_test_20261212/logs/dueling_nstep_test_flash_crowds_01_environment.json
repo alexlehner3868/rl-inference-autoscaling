@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 16.0,
+  "available_memory_bytes": 4910071808,
+  "busiest_processes": [
+    {
+      "pid": 85827,
+      "name": "siriinferenced",
+      "cpu_percent": 11.1
+    },
+    {
+      "pid": 51025,
+      "name": "Python",
+      "cpu_percent": 6.6
+    },
+    {
+      "pid": 51010,
+      "name": "Python",
+      "cpu_percent": 5.9
+    },
+    {
+      "pid": 51023,
+      "name": "Python",
+      "cpu_percent": 3.1
+    },
+    {
+      "pid": 79739,
+      "name": "Python",
+      "cpu_percent": 3.0
+    }
+  ]
+}

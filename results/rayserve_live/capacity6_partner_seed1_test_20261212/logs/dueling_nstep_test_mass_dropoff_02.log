@@ -1,0 +1,16 @@
+/Users/alex/Documents/Programming/rl-inference-autoscaling/.venv/lib/python3.11/site-packages/stable_baselines3/common/off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+Controller: dqn Duration: 300 Frames: 8193
+
+Validation Summary
+On-time: 95.89 %
+On-time frames: 7856 / 8193
+Completed late: 10
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.01
+Total reward: 5676.54
+Average ready workers: 4.94
+Dropped (full/deadline): 9 / 318
+Scaling changes: 6
+Results saved in: /Users/alex/Documents/Programming/rl-inference-autoscaling/results/rayserve_live/capacity6_partner_seed1_test_20261212/dueling_nstep/test/mass_dropoff_02
