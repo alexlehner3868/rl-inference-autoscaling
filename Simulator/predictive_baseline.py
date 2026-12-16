@@ -4,9 +4,7 @@ from datetime import datetime
 import json
 import math
 from pathlib import Path
-
 import numpy as np
-
 if __package__:
     from .Simulator_queue import Simulator, SimulatorConfig, calculate_reward
 else:
@@ -14,11 +12,11 @@ else:
 
 
 # Controller settings
-WINDOW = 5 # Selected by validation reward with a 10-worker limit.
-SCALE_DOWN_STEPS = 5 # Consecutive qualifying decisions before removing a worker.
-INITIAL_WORKERS = 1 # Start with 1 worker 
+WINDOW = 5 
+SCALE_DOWN_STEPS = 5 
+INITIAL_WORKERS = 1 
 DEADLINE_SECONDS = 1.0
-QUEUE_SIZE = 50 # Matches fixed baseline 
+QUEUE_SIZE = 50  
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -46,13 +44,9 @@ class PredictiveController:
             horizon = sim.startup_ticks * sim.config.tick_seconds
             self.forecast = max(0.0, float(intercept + slope * (times[-1] + horizon)))
 
-        # Convert demand into required num workers 
+       
         capacity = 1 / (sim.service_ticks * sim.config.tick_seconds)
-
-        # Get target number of workers
         self.target = max(sim.min_serving_workers, min(sim.max_workers, math.ceil(self.forecast / capacity - 1e-9)))
-
-        # Look at the num workers available or soon to be available 
         ready = sum(w["ready_at"] <= sim.tick and not w["retiring"] for w in sim.workers)
         starting = sum(w["ready_at"] > sim.tick and not w["retiring"] for w in sim.workers)
 
@@ -87,13 +81,11 @@ def run_workload(file, output, calibration, *, window=WINDOW, scale_down_steps=S
         service_seconds=calibration["service_time_mean_seconds"],
         startup_seconds=calibration["startup_mean_seconds"],
         deadline_seconds=DEADLINE_SECONDS, queue_capacity_frames=QUEUE_SIZE,
-        initial_workers=INITIAL_WORKERS,
-    )
+        initial_workers=INITIAL_WORKERS)
 
     # Init sim and controller
     sim = Simulator(config)
     controller = PredictiveController(window, scale_down_steps)
-
     decision = sim.decision_ticks * config.tick_seconds
     # Iterate through all the intervals in the workload
     for interval in workload["intervals"]:
@@ -110,7 +102,6 @@ def run_workload(file, output, calibration, *, window=WINDOW, scale_down_steps=S
                                    target_workers=controller.target)
     
     final = sim.history[-1]
-
     # Save results
     if output is not None:
         sim.save_results(output / file.stem, controller="predictive", workload=file.stem)
@@ -132,8 +123,7 @@ def run_workload(file, output, calibration, *, window=WINDOW, scale_down_steps=S
             for row in sim.history) * decision,
         "total_reward": calculate_reward(
             sim.on_time, sim.arrived - sim.on_time,
-            sim.worker_seconds, sim.action_counts["add"] + sim.action_counts["remove"]),
-    }
+            sim.worker_seconds, sim.action_counts["add"] + sim.action_counts["remove"])}
     if output is not None:
         result["result_dir"] = file.stem
     return result, sim.latencies_seconds
@@ -167,8 +157,7 @@ def report_results(output, results, latencies):
             "unfinished_frames": sum(row["unfinished_frames"] for row in rows),
             "p95_latency_seconds": float(np.percentile(samples, 95)) if samples else None,
             "scaling_changes": sum(row["scaling_changes"] for row in rows),
-            "overload_seconds": sum(row["overload_seconds"] for row in rows),
-        })
+            "overload_seconds": sum(row["overload_seconds"] for row in rows)})
     
     write_csv(output / "overall.csv", overall)
 

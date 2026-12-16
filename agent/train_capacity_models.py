@@ -1,19 +1,15 @@
-"""Train any controller against the same measured calibration and 0–6 protocol."""
 from __future__ import annotations
-
 import argparse
 import csv
 import hashlib
 from importlib import import_module
 import json
 from pathlib import Path
-
 import numpy as np
 from stable_baselines3 import DDPG, DQN, PPO
 from stable_baselines3.common.callbacks import BaseCallback
 from stable_baselines3.common.noise import NormalActionNoise
 import torch
-
 from agent.dqn_env import InferenceScalingEnv
 from agent.double_dqn import DoubleDQN
 from agent.dueling_dqn import DuelingDQNPolicy
@@ -41,7 +37,7 @@ def make_capacity_env(name, workloads, calibration):
     env = cls(**settings)
     return ContinuousTargetEnv(env) if name == "ddpg" else env
 
-
+# builds a model based on the specified name and environment, with optional learning parameters
 def build_model(name, env, seed, *, learning_starts=1000, rollout_steps=1024):
     if name == "ppo":
         return PPO("MlpPolicy", env, learning_rate=.0003, n_steps=rollout_steps, batch_size=min(64, rollout_steps),
@@ -53,8 +49,6 @@ def build_model(name, env, seed, *, learning_starts=1000, rollout_steps=1024):
                     train_freq=1, gradient_steps=1,
                     action_noise=NormalActionNoise(np.zeros(1), np.full(1, .2)),
                     seed=seed, verbose=0, device="cpu")
-    if name == "two_dqn":
-        raise ValueError("Two-DQN uses the paired-network training loop")
     settings = dict(learning_rate=.0001, buffer_size=50000, learning_starts=learning_starts,
                     batch_size=64, gamma=.99, target_update_interval=10000,
                     exploration_fraction=.1, exploration_final_eps=.05,
@@ -82,12 +76,10 @@ class Progress(BaseCallback):
             print(f"Training {self.num_timesteps}/{self.model._total_timesteps}", flush=True)
         return True
 
-
+# trains a model with the specified name, output path, steps, and seed, and performs validation on the trained model
 def train(name, output, *, steps=61440, seed=1):
     torch.set_num_threads(1)
     calibration = load_shared_calibration()
-    if calibration.get("worker_limits") != dict(min=0, max=6, initial=1):
-        raise ValueError("Shared capacity protocol must specify one initially ready worker and targets 0–6")
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "simulator_parameters.json", calibration)
@@ -156,8 +148,6 @@ def main(default_model=None):
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    if args.steps <= 0:
-        parser.error("Training steps must be positive")
     print("Saved:", train(args.model, args.output, steps=args.steps, seed=args.seed), flush=True)
 
 

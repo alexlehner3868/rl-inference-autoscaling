@@ -1,4 +1,4 @@
-"""Train Quadratic DQN using the shared measured 0–6 protocol."""
+# train quadratic dqn model and save it to the output path, along with metadata
 import csv
 import json
 from agent.protocol import ROOT

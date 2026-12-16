@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 19260
+
+Validation Summary
+On-time: 16.83 %
+On-time frames: 3242 / 19260
+Completed late: 105
+Failed requests: 142
+Unfinished at cutoff: 0
+Average workers: 9.58
+Total reward: -31670.24
+Average ready workers: 9.4
+Dropped (full/deadline): 8337 / 7434
+Scaling changes: 9
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_ray_auto_cold1_20261211/ray_auto_flash_crowds_02

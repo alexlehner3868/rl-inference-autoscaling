@@ -39,13 +39,10 @@ for file in workload_files:
         log_file = output_folder / (controller + '_' + file.stem + '.log')
         with open(log_file, 'w') as log:
             result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT)
-
         if result.returncode == 0:
             print('Completed:', controller, file.stem, flush=True)
         else:
             print('FAILED:', controller, file.stem, '- See:', log_file, flush=True)
-
         time.sleep(2)
-
 print('Finished all experiments')
 print('Results saved in:', output_folder)

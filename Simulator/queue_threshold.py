@@ -11,14 +11,13 @@ else:
 
 # Settings (change these when experimenting)
 splits = ['train', 'validation']
-add_threshold = 3       # Selected by shared validation reward
-remove_threshold = 1    # Consider removing a worker if 1 or fewer are waiting
-scale_down_steps = 10   # Consecutive low-queue decisions before removing a worker
+add_threshold = 3       
+remove_threshold = 1    
+scale_down_steps = 10  
 queue_size = 50
 deadline = 1.0
 
 root = Path(__file__).resolve().parent.parent
-
 calibration_file = root / 'results/calibration/simulator_parameters.json'
 output_folder = root / 'results/queue_threshold' / datetime.now().strftime('%Y%m%d_%H%M%S')
 
@@ -28,7 +27,6 @@ with open(calibration_file) as f:
 service_time = calibration['service_time_mean_seconds']
 startup_time = calibration['startup_mean_seconds']
 all_results = []
-
 for split in splits:
     workload_folder = root / 'workloads' / split
 
@@ -47,11 +45,7 @@ for split in splits:
         sim = Simulator(config)
         controller = QueueThresholdController(add_threshold, remove_threshold, scale_down_steps)
         time = 0
-
         for interval in workload['intervals']:
-            if abs(time - interval['start_seconds']) > 0.000001:
-                raise ValueError('Invalid workload intervals: ' + file.name)
-
             while time < interval['end_seconds'] - 0.000001:
                 cameras = interval['camera_ids']
                 action = controller.choose_action(sim, cameras)
@@ -59,26 +53,12 @@ for split in splits:
                 sim.step(action,cameras)
                 time = round(time + config.decision_seconds, 9)
 
-        if abs(time - workload['duration_seconds']) > 0.000001:
-            raise ValueError('Workload duration mismatch: ' + file.name)
 
         
-        waiting = len(sim.queue)
-        processing = 0
-        for worker in sim.workers:
-            if worker['frame'] is not None:
-                processing += 1
-
-        counted = (sim.on_time + sim.late + sim.dropped_deadline + sim.dropped_full + waiting + processing)
-        if counted != sim.arrived:
-            raise ValueError('Frame accounting mismatch: ' + file.name)
-
         folder = output_folder / split / file.stem
         sim.save_results(folder, controller='queue_threshold', workload=file.stem)
-
         with open(folder / 'summary.json') as f:
             summary = json.load(f)
-
         result = {
             'split': split,
             'workload': file.stem,

@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 8560
+
+Validation Summary
+On-time: 58.54 %
+On-time frames: 5011 / 8560
+Completed late: 85
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.68
+Total reward: -5002.72
+Average ready workers: 9.07
+Dropped (full/deadline): 35 / 3429
+Scaling changes: 41
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_ray_auto_cold1_20261211/ray_auto_mixed_churn_01

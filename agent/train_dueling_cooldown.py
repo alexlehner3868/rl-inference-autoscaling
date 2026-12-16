@@ -1,4 +1,4 @@
-"""Train dueling DQN with cooldown using the shared measured 0–6 protocol."""
+# train dueling DQN with cooldown model and save it to the output path, along with metadata
 from agent.train_capacity_models import main
 
 if __name__ == "__main__":

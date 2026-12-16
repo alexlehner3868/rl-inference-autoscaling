@@ -1,0 +1,14 @@
+Controller: ray_auto Duration: 300 Frames: 12130
+
+Validation Summary
+On-time: 48.47 %
+On-time frames: 5879 / 12130
+Completed late: 72
+Failed requests: 37
+Unfinished at cutoff: 0
+Average workers: 9.28
+Total reward: -9416.23
+Average ready workers: 8.66
+Dropped (full/deadline): 1048 / 5094
+Scaling changes: 41
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_ray_auto_cold1_20261211/ray_auto_ramp_with_spikes_02

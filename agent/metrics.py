@@ -1,7 +1,4 @@
-PRIMARY_METRICS = [
-    "on_time_percentage",
-    "worker_seconds",
-]
+PRIMARY_METRICS = ["on_time_percentage", "worker_seconds"]
 
 
 SECONDARY_METRICS = [
@@ -18,11 +15,7 @@ SECONDARY_METRICS = [
     "scaling_changes",
     "blocked_actions",
     "average_workers",
-    "per_camera",
-]
+    "per_camera"]
 
 
-SHARED_METRICS = (
-    PRIMARY_METRICS
-    + SECONDARY_METRICS
-)
+SHARED_METRICS = (PRIMARY_METRICS + SECONDARY_METRICS)

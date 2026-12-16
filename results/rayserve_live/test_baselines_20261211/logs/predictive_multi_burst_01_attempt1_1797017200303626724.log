@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 3560
+
+Validation Summary
+On-time: 53.2 %
+On-time frames: 1894 / 3560
+Completed late: 0
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 5.72
+Total reward: -3168.98
+Average ready workers: 5.0
+Dropped (full/deadline): 0 / 1666
+Scaling changes: 62
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/predictive_multi_burst_01

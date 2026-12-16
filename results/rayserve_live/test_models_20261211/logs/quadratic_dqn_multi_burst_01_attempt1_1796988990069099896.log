@@ -1,0 +1,16 @@
+/home/jasba/ECERL/Ass2/.venv/lib/python3.12/site-packages/stable_baselines3/common/off_policy_algorithm.py:182: UserWarning: `n_steps=5` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 5, "gamma": 0.97}`.
+  warnings.warn(
+Controller: dqn Duration: 300 Frames: 3560
+
+Validation Summary
+On-time: 49.58 %
+On-time frames: 1765 / 3560
+Completed late: 16
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 6.51
+Total reward: -3809.99
+Average ready workers: 5.21
+Dropped (full/deadline): 0 / 1779
+Scaling changes: 128
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_models_20261211/quadratic_dqn_multi_burst_01

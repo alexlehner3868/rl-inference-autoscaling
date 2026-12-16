@@ -1,15 +1,12 @@
-
 import argparse
 import csv
 from pathlib import Path
 from stable_baselines3 import PPO
-from stable_baselines3.common.env_checker import check_env
 import json
 from agent.dqn_env import InferenceScalingEnv
 from agent.ppo_observation import NormalizedPPOEnv, TargetPPOEnv, TargetPPOHistoryEnv
 from agent.train_dqn import load_workloads, load_calibration
 from agent.protocol import environment_metadata
-
 root = Path(__file__).resolve().parent.parent
 default_output = root / 'results/models/ppo_autoscaler'
 validation_folder = root / 'results/ppo_validation'
@@ -19,12 +16,9 @@ def model_base(output):
     path = Path(output)
     return path.with_suffix('') if path.suffix == '.zip' else path
 
-
 def make_ppo_env(split, worker_cost, normalized, target_actions=True, service_noise_std_ms=None,
                  calibration_dir=None, startup_noise_std_seconds=None, demand_history_steps=0,
                  calibration_override=None):
-    if demand_history_steps < 0:
-        raise ValueError('demand_history_steps must be nonnegative')
     if calibration_override is not None:
         calibration = calibration_override
     elif calibration_dir is None:
@@ -47,8 +41,6 @@ def make_ppo_env(split, worker_cost, normalized, target_actions=True, service_no
                     service_time_std_seconds=service_noise_std_ms / 1000 if service_noise_std_ms is not None else None,
                     startup_time_std_seconds=startup_noise_std_seconds)
     if demand_history_steps:
-        if not target_actions:
-            raise ValueError('Demand history requires target actions')
         return TargetPPOHistoryEnv(**settings, demand_history_steps=demand_history_steps)
     if target_actions:
         return TargetPPOEnv(**settings)
@@ -63,7 +55,6 @@ def train_ppo(timesteps=30000, seed=0, output=default_output, worker_cost=1, nor
     
     env = make_ppo_env('train', worker_cost, normalize_observation, target_actions, service_noise_std_ms,
                        calibration_dir, startup_noise_std_seconds, demand_history_steps)
-    check_env(env, warn=True)
 
     model = PPO('MlpPolicy', env,
         learning_rate=learning_rate,
@@ -119,8 +110,7 @@ def validate_ppo(model, output, worker_cost=1, normalize_observation=False, targ
             sim = env.simulator
             on_time_percentage = 100 * sim.on_time / sim.arrived if sim.arrived else 0
             average_workers = sim.worker_seconds / env.workload['duration_seconds']
-            result = {
-                'total_reward': env.total_reward,
+            result = {'total_reward': env.total_reward,
                 'validation_seed': validation_seed,
                 'service_noise_seed': sim.seed,
                 'workload': file.stem,
@@ -146,7 +136,6 @@ def validate_ppo(model, output, worker_cost=1, normalize_observation=False, targ
     total_worker_seconds = sum(row['worker_seconds'] for row in all_results)
     total_scaling = sum(row['scaling_changes'] for row in all_results)
     total_duration = sum(300 for row in all_results)
-
     overall_on_time = 100 * total_on_time / total_arrived if total_arrived else 0
     average_workers = total_worker_seconds / total_duration
     average_scaling = total_scaling / len(all_results)
@@ -169,7 +158,7 @@ def validate_ppo(model, output, worker_cost=1, normalize_observation=False, targ
     print('Results saved in:', validation_folder / 'comparison.csv')
 
 
-if __name__ == '__main__':
+def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--timesteps', type=int, default=30000)
     parser.add_argument('--learning-rate', type=float, default=0.0003)
@@ -187,55 +176,33 @@ if __name__ == '__main__':
     parser.add_argument('--validation-seeds', default='0')
     parser.add_argument('--eval-split', choices=['validation', 'test'], default='validation')
     args = parser.parse_args()
-    if args.learning_rate <= 0:
-        parser.error('--learning-rate must be positive')
-    if args.n_steps < 64 or args.n_steps % 64:
-        parser.error('--n-steps must be at least 64 and divisible by the batch size (64)')
-    if args.demand_history_steps < 0:
-        parser.error('--demand-history-steps must be nonnegative')
-    try:
-        validation_seeds = [int(value) for value in args.validation_seeds.split(',')]
-    except ValueError:
-        parser.error('--validation-seeds must be comma-separated integers')
-    if not validation_seeds or len(set(validation_seeds)) != len(validation_seeds):
-        parser.error('--validation-seeds must be distinct integers')
+
+    metadata_file = Path(str(model_base(args.output)) + '.json')
+    settings = json.loads(metadata_file.read_text()) if args.eval_only and metadata_file.exists() else {}
+    if settings:
+        args.target_actions = settings.get('action_mode') in ('target_1_to_10', 'target_0_to_max')
+        args.normalize_observation = settings.get('normalized_observation', False)
+        args.service_noise_std_ms = settings.get('service_noise_std_ms')
+        args.startup_noise_std_seconds = settings.get('startup_noise_std_seconds')
+        args.calibration_dir = settings.get('calibration_dir', args.calibration_dir)
+        args.worker_cost = settings.get('worker_cost', args.worker_cost)
+        args.demand_history_steps = settings.get('demand_history_steps', 0)
+
+    validation_seeds = [int(value) for value in args.validation_seeds.split(',')]
+
+    options = dict(worker_cost=args.worker_cost, normalize_observation=args.normalize_observation,
+                   target_actions=args.target_actions, service_noise_std_ms=args.service_noise_std_ms,
+                   calibration_dir=args.calibration_dir,
+                   startup_noise_std_seconds=args.startup_noise_std_seconds,
+                   demand_history_steps=args.demand_history_steps)
     if args.eval_only:
-        metadata_file = Path(str(model_base(args.output)) + '.json')
-        if metadata_file.exists():
-            settings = json.loads(metadata_file.read_text())
-            args.target_actions = settings.get('action_mode') in ('target_1_to_10', 'target_0_to_max')
-            args.normalize_observation = settings.get('normalized_observation', False)
-            args.service_noise_std_ms = settings.get('service_noise_std_ms')
-            args.startup_noise_std_seconds = settings.get('startup_noise_std_seconds')
-            args.calibration_dir = settings.get('calibration_dir', args.calibration_dir)
-            args.worker_cost = settings.get('worker_cost', args.worker_cost)
-            args.demand_history_steps = settings.get('demand_history_steps', 0)
         model = PPO.load(str(model_base(args.output)) + '.zip')
-        limits = load_calibration().get('worker_limits', dict(min=1, max=10))
-        expected_actions = limits['max'] - limits['min'] + 1 if args.target_actions else 3
-        if model.action_space.n != expected_actions:
-            parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
     else:
-        if args.demand_history_steps and not args.target_actions:
-            parser.error('--demand-history-steps requires --target-actions')
-        model = train_ppo(args.timesteps, args.seed, args.output, args.worker_cost, args.normalize_observation,
-                          target_actions=args.target_actions, service_noise_std_ms=args.service_noise_std_ms,
-                          calibration_dir=args.calibration_dir,
-                          startup_noise_std_seconds=args.startup_noise_std_seconds,
-                          learning_rate=args.learning_rate, n_steps=args.n_steps,
-                          demand_history_steps=args.demand_history_steps)
+        model = train_ppo(args.timesteps, args.seed, args.output,
+                          learning_rate=args.learning_rate, n_steps=args.n_steps, **options)
 
-    if args.demand_history_steps and not args.target_actions:
-        parser.error('--demand-history-steps requires --target-actions')
-    if args.demand_history_steps < 0:
-        parser.error('--demand-history-steps must be nonnegative')
-    expected_inputs = 5 + args.demand_history_steps
-    if model.observation_space.shape != (expected_inputs,):
-        parser.error(f'Model has observation shape {model.observation_space.shape}; expected ({expected_inputs},)')
+    validate_ppo(model, args.output, validation_seeds=validation_seeds, split=args.eval_split, **options)
 
-    validate_ppo(model, args.output, args.worker_cost, args.normalize_observation,
-                 target_actions=args.target_actions, service_noise_std_ms=args.service_noise_std_ms,
-                 calibration_dir=args.calibration_dir,
-                 startup_noise_std_seconds=args.startup_noise_std_seconds,
-                 validation_seeds=validation_seeds, split=args.eval_split,
-                 demand_history_steps=args.demand_history_steps)
+
+if __name__ == '__main__':
+    main()

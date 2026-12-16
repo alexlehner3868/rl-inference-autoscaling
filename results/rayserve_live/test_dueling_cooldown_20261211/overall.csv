@@ -1,0 +1,2 @@
+controller,completed_workloads,complete,on_time_percentage,total_reward,worker_seconds,dropped_frames,failed_requests,late_frames,scaling_changes
+dqn_dueling_cooldown,10,True,32.97526695263302,-135702.8349549417,24796.334954941703,72755,0,684,638

@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 15110
+
+Validation Summary
+On-time: 18.11 %
+On-time frames: 2737 / 15110
+Completed late: 87
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.5
+Total reward: -24271.22
+Average ready workers: 6.89
+Dropped (full/deadline): 6393 / 5893
+Scaling changes: 47
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/predictive_mixed_churn_02

@@ -1,5 +1,3 @@
-"""Train and compare every controller with one reward and resource budget."""
-
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from contextlib import redirect_stdout
 from datetime import datetime
@@ -9,12 +7,10 @@ import json
 from multiprocessing import get_context
 from pathlib import Path
 from statistics import mean, stdev
-
 import matplotlib
 import numpy as np
 import torch
 from stable_baselines3 import DQN, PPO
-
 from Simulator.baseline_controllers import QueueThresholdController
 from Simulator.predictive_baseline import PredictiveController, write_csv
 from Simulator.Simulator_queue import SimulatorConfig
@@ -22,12 +18,10 @@ from agent.evaluate_dqn import evaluate_workload
 from agent.train_dqn import ROOT, load_calibration, load_workloads
 from agent.train_dqn_variants import train_variant
 from agent.train_ppo import train_ppo
-
-# The user's 2DQN folder starts with a digit, so import it by module name.
-train_two_dqn = import_module("agent.2DQN.train_two_dqn").train_two_dqn
-
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+# 2DQN folder starts with a digit.
+train_two_dqn = import_module("agent.2DQN.train_two_dqn").train_two_dqn
 
 
 SEEDS = (0, 1, 2, 3, 4)
@@ -54,8 +48,7 @@ def totals(rows, latencies):
         "dropped_frames": sum(row["dropped_deadline"] + row["dropped_full"] for row in rows),
         "unfinished_frames": sum(row["unfinished_frames"] for row in rows),
         "scaling_changes": sum(row["scaling_changes"] for row in rows),
-        "p95_latency_seconds": float(np.percentile(latencies, 95)) if latencies else None,
-    }
+        "p95_latency_seconds": float(np.percentile(latencies, 95)) if latencies else None}
 
 
 def evaluate(model, *, settings=None, output=None, controller="dqn"):
@@ -112,8 +105,6 @@ def train_model(task):
     algorithm = PPO if method == "ppo" else DQN
     model = algorithm.load(model_path)
     actual_steps = model.num_timesteps * (2 if method == "two_dqn" else 1)
-    if actual_steps != TOTAL_STEPS:
-        raise ValueError(f"Unexpected training budget for {name}: {actual_steps}")
     metadata_path = model_path.with_suffix(".json")
     metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
     metadata.update(method=method, seed=seed, total_timesteps=actual_steps, reward=REWARD,

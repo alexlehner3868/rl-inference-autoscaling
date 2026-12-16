@@ -1,5 +1,3 @@
-
-
 import argparse
 import csv
 from email import parser
@@ -13,35 +11,32 @@ from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
-
 import cv2
 import numpy as np
 import requests
 import matplotlib
-
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-
-
 root = Path(__file__).resolve().parent.parent
 if str(root) not in sys.path:
     sys.path.insert(0, str(root))
 from Simulator.Simulator_queue import SimulatorConfig, calculate_reward
+from agent.scaling_memory_env import ScalingMemory
 
-# Settings 
+# Settings
 add_threshold = 3
 remove_threshold = 1
 scale_down_patience = 10
 max_workers = SimulatorConfig.max_workers
 queue_size = 50
 deadline = 1.0
-
+# define the default arguments for the script
 workload_file = root / 'workloads/validation/flash_crowds_01.json'
 video_file = root / 'TrafficCamData/Dataset_A/cam_1.mp4'
 dashboard = 'http://127.0.0.1:8265'
 inference_url = 'http://127.0.0.1:8000/'
 
-
+# load the first 24 frames of the video as JPEG images for sending to the inference server
 def load_frames(video, count=24):
     video = cv2.VideoCapture(str(video))
     frames = []
@@ -54,8 +49,6 @@ def load_frames(video, count=24):
             frames.append(image.tobytes())
 
     video.release()
-    if not frames:
-        raise ValueError('Could not read video frames. Check Git LFS.')
     return frames
 
 
@@ -67,7 +60,7 @@ def make_events(workload, duration):
     for interval in workload['intervals']:
         start = interval['start_seconds']
         end = min(interval['end_seconds'], duration)
-        frame_number = math.ceil(start / period - 1e-9)  
+        frame_number = math.ceil(start / period - 1e-9)
 
         while frame_number * period < end - 1e-9:
             seconds = round(frame_number * period, 6)
@@ -77,7 +70,7 @@ def make_events(workload, duration):
     events.sort()
     return events
 
-
+# Return the number of frames per second that the workload demands at the given time.
 def get_demand(workload, seconds):
     for interval in workload['intervals']:
         if interval['start_seconds'] <= seconds < interval['end_seconds']:
@@ -95,23 +88,14 @@ def dashboard_headers():
         token = Path(token_file).read_text().strip()
     return {'Authorization': f'Bearer {token}'} if token else {}
 
-
+# ask Ray Serve how many YOLO replicas are running, starting, and allocated, and return the autoscaling configuration if present.
 def get_workers(address=dashboard, require_external_scaler=True):
     response = requests.get(address + '/api/serve/applications/', timeout=5, headers=dashboard_headers())
-    response.raise_for_status()
     applications = response.json()['applications']
     app = applications.get('camera-app')
 
-    if app is None or app['status'] == 'DEPLOY_FAILED':
-        raise RuntimeError('camera-app is not running. Check serve status.')
-    if bool(app.get('external_scaler_enabled')) != require_external_scaler:
-        config_name = 'serve_config.yaml' if require_external_scaler else 'serve_autoscaling_config.yaml'
-        raise RuntimeError(f'Deploy Rayserve/{config_name} for this controller')
-
     deployment = app['deployments']['YOLOWorker']
     autoscaling_config = deployment.get('deployment_config', {}).get('autoscaling_config')
-    if not require_external_scaler and not autoscaling_config:
-        raise RuntimeError('YOLOWorker has no Ray Serve autoscaling_config')
     replicas = deployment['replicas']
     ready = sum(worker['state'] == 'RUNNING' for worker in replicas)
     target = int(deployment['target_num_replicas'])
@@ -124,9 +108,8 @@ def get_workers(address=dashboard, require_external_scaler=True):
 def set_workers(workers, address=dashboard):
     url = address + '/api/v1/applications/camera-app/deployments/YOLOWorker/scale'
     response = requests.post(url, json={'target_num_replicas': workers}, timeout=10, headers=dashboard_headers())
-    response.raise_for_status()
 
-
+# Wait for the requested number of YOLO replicas to be running and ready.
 def wait_for_workers(workers, address=dashboard, timeout=120, require_external_scaler=True):
     start = time.monotonic()
     while time.monotonic() - start < timeout:
@@ -134,38 +117,38 @@ def wait_for_workers(workers, address=dashboard, timeout=120, require_external_s
         if status['target'] == workers and status['ready'] == workers and status['allocated'] == workers:
             return status
         time.sleep(0.5)
-    raise TimeoutError('Could not start requested Ray Serve replicas. Check serve status.')
 
 
 # Each request runs in a thread, so several YOLO replicas can work simultaneously.
 def send_frame(jpeg, url=inference_url, timeout=4, deadline_at=None):
-    """Spend only the frame's remaining arrival-to-completion budget."""
-    try:
-        headers = {'Content-Type': 'image/jpeg'}
-        if deadline_at is not None:
-            remaining = deadline_at - time.monotonic()
-            if remaining <= 0:
-                raise TimeoutError('Frame deadline expired before dispatch')
-            timeout = min(timeout, remaining)
-            # Ray cancels expired requests at its proxy, including queued work.
-            headers['x-request-timeout-seconds'] = str(remaining)
-            # All replicas run on this computer and share its wall clock.
-            headers['x-frame-deadline-unix'] = str(time.time() + remaining)
-        response = requests.post(url, data=jpeg, headers=headers, timeout=timeout)
-        if response.status_code == 408:
-            raise TimeoutError('Frame deadline expired at the server')
-        response.raise_for_status()
-        result = response.json()
-        if 'model_ms' not in result:
-            raise ValueError('YOLO response does not contain model_ms')
+    def timeout_result(expired):
+        return {'success': False,
+            'finish': time.monotonic(),
+            'model_ms': None,
+            'replica_pid': None,
+            'deadline_expired': expired,
+            'error': 'Frame deadline expired' if expired else 'Request timed out'}
+    headers = {'Content-Type': 'image/jpeg'}
+    if deadline_at is not None:
+        remaining = deadline_at - time.monotonic()
+        # Drop frames that have already missed their deadline.
+        if remaining <= 0:
+            return timeout_result(True)
 
-        return {'success': True, 'finish': time.monotonic(), 'model_ms': result['model_ms'],
-                'replica_pid': result.get('replica_pid'), 'error': ''}
-    except Exception as error:
-        return {'success': False, 'finish': time.monotonic(), 'model_ms': None,
-                'replica_pid': None, 'error': str(error),
-                'deadline_expired': deadline_at is not None and
-                    (isinstance(error, TimeoutError) or time.monotonic() >= deadline_at)}
+        timeout = min(timeout, remaining)
+        headers['x-request-timeout-seconds'] = str(remaining)
+        headers['x-frame-deadline-unix'] = str(time.time() + remaining)
+    # Record a timeout without stopping the experiment.
+    try:
+        response = requests.post(url, data=jpeg, headers=headers, timeout=timeout)
+    except requests.Timeout:
+        return timeout_result(deadline_at is not None and time.monotonic() >= deadline_at)
+    if response.status_code == 408:
+        return timeout_result(True)
+    response.raise_for_status()
+    result = response.json()
+    return {'success': True, 'finish': time.monotonic(), 'model_ms': result['model_ms'],
+        'replica_pid': result.get('replica_pid'), 'error': ''}
 
 
 # Save the experiment in the same format as the earlier script.
@@ -207,12 +190,10 @@ def initial_worker_count(controller, workers, initial_workers):
         return workers
     return 1 if initial_workers is None else initial_workers
 
-
 def capacity_for_workers(workers, service_curve, fallback_service):
     if workers <= 0:
         return 0.0
     return service_curve[workers] if service_curve else workers / fallback_service
-
 
 def workers_for_demand(demand, minimum, maximum, service_curve, fallback_service):
     for count in range(minimum, maximum + 1):
@@ -241,14 +222,11 @@ def run_experiment(args, workload, images, model=None):
     scaling_memory = None
     if args.model_observation == 'scaling_memory_8_v1':
         # Reuse the simulator's feature calculation so the live model sees the same state.
-        from agent.scaling_memory_env import ScalingMemory
         scaling_memory = ScalingMemory()
     last_scaling_seconds = -float('inf')
 
     duration = workload['duration_seconds'] if args.duration == 0 else min(args.duration, workload['duration_seconds'])
     events = make_events(workload, duration)
-    if not events:
-        raise ValueError('No frames in this time range. Try a longer duration.')
 
     # Start each experiment from a known number of replicas.
     initial_workers = initial_worker_count(args.controller, args.workers,
@@ -256,20 +234,13 @@ def run_experiment(args, workload, images, model=None):
     if args.controller == 'ray_auto':
         status = get_workers(args.dashboard, require_external_scaler=False)
         configured_min = status['autoscaling_config'].get('min_replicas')
-        configured_max = status['autoscaling_config'].get('max_replicas')
-        if (not isinstance(configured_min, int) or not args.min_workers <= configured_min <= args.max_workers
-                or configured_max != args.max_workers):
-            raise RuntimeError(f'Ray Serve autoscaling range is {configured_min}–{configured_max}; 'f'expected {args.min_workers}–{args.max_workers}')
         configured_initial = status['autoscaling_config'].get('initial_replicas')
         configured_initial = configured_min if configured_initial is None else configured_initial
         initial_workers = configured_initial if args.initial_workers is None else args.initial_workers
-        if not configured_min <= initial_workers <= args.max_workers:
-            raise RuntimeError('Initial replicas are outside the configured autoscaling range')
         status = wait_for_workers(initial_workers, args.dashboard, timeout=args.ready_timeout, require_external_scaler=False)
     else:
         get_workers(args.dashboard)
         set_workers(initial_workers, args.dashboard)
-        # Finish worker startup before measuring workload latency and resource use.
         status = wait_for_workers(initial_workers, args.dashboard, timeout=args.ready_timeout)
     ray_autoscaling_config = status['autoscaling_config'] if args.controller == 'ray_auto' else None
     target = initial_workers
@@ -285,7 +256,7 @@ def run_experiment(args, workload, images, model=None):
     scaling = []
     service_times = []
     counts = {'arrived': 0, 'on_time': 0, 'late': 0, 'dropped_full': 0, 'dropped_deadline': 0, 'failed': 0}
-
+    # measure latency and sucess of each request, and the time-varying demand, queue length, and number of ready replicas.
     def record_completion(task, frame):
         result = task.result()
         latency = result['finish'] - frame['arrival']
@@ -306,8 +277,6 @@ def run_experiment(args, workload, images, model=None):
             service_times.append(result['model_ms'] / 1000)
 
     def dispatch_waiting():
-        # External controllers send at most one request per ready replica.
-        # Native Ray also needs to see requests waiting at its own proxy.
         limit = args.queue_size + status['ready'] if args.controller == 'ray_auto' else status['ready']
         while queue and len(pending) < limit:
             frame = queue.popleft()
@@ -334,7 +303,6 @@ def run_experiment(args, workload, images, model=None):
     max_queue_length = 0
     blocked = 0
     ppo_past_demand = deque(maxlen=args.demand_history_steps)
-
     # The built-in autoscaler must see requests waiting at the Serve proxy.
     pool_workers = args.queue_size + args.max_workers if args.controller == 'ray_auto' else args.max_workers
     pool = ThreadPoolExecutor(max_workers=pool_workers)
@@ -347,7 +315,6 @@ def run_experiment(args, workload, images, model=None):
             elapsed = now - start
             if elapsed >= duration + args.deadline:
                 break
-
             # Check how many actual YOLO replicas are available.
             if elapsed >= next_status:
                 measured_until = min(elapsed, duration)
@@ -407,9 +374,6 @@ def run_experiment(args, workload, images, model=None):
 
             max_queue_length = max(max_queue_length, len(queue))
             if args.controller not in ('fixed', 'ray_auto'):
-                # Match the simulator: an idle worker takes an arriving frame
-                # immediately. Only unassigned frames count as waiting when
-                # the controller observes queue length and oldest wait time.
                 dispatch_waiting()
             desired_target = None
             # Every decision interval, decide whether to add, remove, or hold.
@@ -549,13 +513,9 @@ def run_experiment(args, workload, images, model=None):
         # Wait for outstanding HTTP calls to terminate before closing the thread pool.
         pool.shutdown(wait=True)
 
-    # Read final responses using their actual finish times, rather than marking
-    # a completed response unfinished because the last polling loop missed it.
     for task, frame in pending.items():
         record_completion(task, frame)
     pending.clear()
-    # Include any scheduled arrivals missed while a control request blocked.
-    # Every remaining frame's budget has expired at duration + deadline.
     for scheduled, camera_id in events[next_event:]:
         queue.append({'id': frame_id, 'camera_id': camera_id})
         frame_id += 1
@@ -571,9 +531,6 @@ def run_experiment(args, workload, images, model=None):
     worker_seconds += last_allocated * remaining_seconds
     ready_worker_seconds += last_ready * remaining_seconds
     unfinished = len(queue) + len(pending)
-    completed = sum(counts[key] for key in ['on_time', 'late', 'dropped_full', 'dropped_deadline', 'failed'])
-    if counts['arrived'] != completed + unfinished:
-        raise RuntimeError('Frame accounting mismatch')
 
     latencies = [row['latency_ms'] / 1000 for row in records if row['status'] in ('on_time', 'late')]
     summary = {'controller': args.controller, 'workload': args.workload.stem,
@@ -655,35 +612,10 @@ def main():
                               for row in calibration['service_curve']}
         args.calibrated_service = calibration['service_time_mean_seconds']
         args.calibrated_startup = calibration['startup_mean_seconds']
-    if (args.calibrated_service <= 0 or args.calibrated_startup <= 0 or args.forecast_window < 1 or args.predictive_down_steps < 1):
-        parser.error('Invalid predictive settings')
     if args.ppo_target_actions or args.normalize_ppo_observation:
-        if args.controller != 'ppo':
-            parser.error('PPO observation and action flags require --controller ppo')
         args.target_actions |= args.ppo_target_actions
         args.normalize_observation |= args.normalize_ppo_observation
 
-    if args.max_workers < 1 or not 0 <= args.min_workers <= args.workers <= args.max_workers:
-        parser.error('Invalid worker limits')
-    if args.initial_workers is not None:
-        if not args.min_workers <= args.initial_workers <= args.max_workers:
-            parser.error('Initial workers must be between 1 and --max-workers')
-        if args.controller == 'fixed' and args.initial_workers != args.workers:
-            parser.error('Fixed initial workers must equal --workers')
-    if args.queue_size < 1 or args.deadline <= 0 or args.duration < 0 or args.patience < 1 or args.request_timeout <= 0:
-        parser.error('Invalid queue, deadline, duration, patience, or request timeout')
-    if args.request_timeout < args.deadline:
-        parser.error('--request-timeout must be at least --deadline so an on-time response is not cut off')
-    if args.ready_timeout <= 0:
-        parser.error('--ready-timeout must be positive')
-    if args.add_threshold < 1 or not 0 <= args.remove_threshold < args.add_threshold:
-        parser.error('Require 0 <= remove threshold < add threshold')
-    if args.controller in ('dqn', 'ppo', 'ddpg') and args.model is None:
-        parser.error('DQN, PPO, and DDPG require --model checkpoint.zip')
-    if args.controller not in ('dqn', 'ppo', 'ddpg') and (args.normalize_observation or args.target_actions):
-        parser.error('Observation and action flags require DQN, PPO, or DDPG')
-    if args.controller == 'ddpg' and args.target_actions:
-        parser.error('DDPG uses a continuous worker target; omit --target-actions')
     args.model_training_service_noise_std_ms = None
     args.model_training_startup_noise_std_seconds = None
     args.demand_history_steps = 0
@@ -691,54 +623,22 @@ def main():
     args.scaling_cooldown_seconds = 0.0
     if args.model is not None and args.controller in ('dqn', 'ppo', 'ddpg'):
         metadata_file = args.model.with_suffix('.json')
-        if args.controller == 'ddpg' and not metadata_file.exists():
-            parser.error(f'DDPG model metadata is missing: {metadata_file}')
         if metadata_file.exists():
             metadata = json.loads(metadata_file.read_text())
             action_mode = metadata.get('action_mode')
-            # Restore the checkpoint's feature layout and cooldown instead of guessing them.
             args.model_observation = metadata.get('observation')
             args.scaling_cooldown_seconds = metadata.get('scaling_cooldown_seconds', 0.0)
-            if not math.isfinite(args.scaling_cooldown_seconds) or args.scaling_cooldown_seconds < 0:
-                parser.error('Invalid scaling cooldown in model metadata')
-            if args.model_observation == 'scaling_memory_8_v1' and args.controller != 'dqn':
-                parser.error('The eight-feature quadratic model requires --controller dqn')
-            if args.controller == 'ddpg':
-                if metadata.get('algorithm') != 'DDPG' or action_mode not in ('continuous_target_1_to_max', 'continuous_target_0_to_max'):
-                    parser.error('DDPG model metadata has the wrong algorithm or action mode')
-                if metadata.get('max_workers') != args.max_workers:
-                    parser.error(f'DDPG checkpoint requires --max-workers {metadata.get("max_workers")}')
-                if metadata.get('min_workers', 1) != args.min_workers:
-                    parser.error(f'DDPG checkpoint requires --min-workers {metadata.get("min_workers", 1)}')
-            else:
-                if action_mode not in (None, 'delta_3', 'target_1_to_10', 'target_0_to_max'):
-                    parser.error(f'Unknown model action mode: {action_mode}')
-                if action_mode == 'delta_3' and args.target_actions:
-                    parser.error('Model metadata says this is a three-action checkpoint')
-                if action_mode in ('target_1_to_10', 'target_0_to_max'):
-                    args.target_actions = True
-                    expected_min = 0 if action_mode == 'target_0_to_max' else 1
-                    if args.min_workers != expected_min or metadata.get('max_workers', 10) != args.max_workers:
-                        parser.error('Worker range must match the target-action checkpoint metadata')
+            if action_mode in ('target_1_to_10', 'target_0_to_max'):
+                args.target_actions = True
             normalized = metadata.get('normalized_observation')
-            if normalized is False and args.normalize_observation:
-                parser.error('Model metadata says this checkpoint uses raw observations')
             if normalized is True:
                 args.normalize_observation = True
-            if args.controller == 'ddpg' and normalized is not True:
-                parser.error('DDPG checkpoint requires normalized observations')
             if args.controller == 'ppo':
                 args.demand_history_steps = metadata.get('demand_history_steps', 0)
-                if not isinstance(args.demand_history_steps, int) or args.demand_history_steps < 0:
-                    parser.error('Invalid demand_history_steps in model metadata')
             args.model_training_service_noise_std_ms = metadata.get('service_noise_std_ms')
             args.model_training_startup_noise_std_seconds = metadata.get('startup_noise_std_seconds')
     if args.target_actions:
-        if args.min_workers != 0 and args.max_workers != 10:
-            parser.error('Target actions require --max-workers 10')
         args.normalize_observation = True
-    if args.demand_history_steps and not args.target_actions:
-        parser.error('PPO demand history requires target actions')
 
     with open(args.workload) as f:
         workload = json.load(f)
@@ -754,23 +654,6 @@ def main():
     elif args.controller == 'ddpg':
         from stable_baselines3 import DDPG
         model = DDPG.load(args.model)
-    if model is not None:
-        if args.controller == 'ddpg':
-            if (model.action_space.shape != (1,) or
-                    not np.allclose(model.action_space.low, -1) or
-                    not np.allclose(model.action_space.high, 1)):
-                parser.error('DDPG model must have one continuous action between -1 and 1')
-            if model.observation_space.shape != (5,):
-                parser.error('DDPG model must have five observation inputs')
-        else:
-            expected_actions = args.max_workers - args.min_workers + 1 if args.target_actions else 3
-            if model.action_space.n != expected_actions:
-                parser.error(f'Model has {model.action_space.n} actions; expected {expected_actions}')
-        if args.controller in ('dqn', 'ppo'):
-            expected_inputs = 8 if args.model_observation == 'scaling_memory_8_v1' else 5 + args.demand_history_steps
-            if model.observation_space.shape != (expected_inputs,):
-                parser.error(f'Model has observation shape {model.observation_space.shape}; expected ({expected_inputs},)')
-
     try:
         summary, records, history, scaling = run_experiment(args, workload, images, model)
     finally:

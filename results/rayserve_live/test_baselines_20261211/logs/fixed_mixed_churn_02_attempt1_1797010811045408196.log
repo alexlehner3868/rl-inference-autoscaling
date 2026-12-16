@@ -1,0 +1,14 @@
+Controller: fixed Duration: 300 Frames: 15110
+
+Validation Summary
+On-time: 18.87 %
+On-time frames: 2852 / 15110
+Completed late: 89
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.0
+Total reward: -23764.0
+Average ready workers: 7.0
+Dropped (full/deadline): 6510 / 5659
+Scaling changes: 0
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/fixed_mixed_churn_02

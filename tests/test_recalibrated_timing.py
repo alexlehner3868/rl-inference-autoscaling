@@ -1,6 +1,6 @@
 from Simulator.Simulator_queue import Simulator, SimulatorConfig
-from agent.recalibrate_nstep import MeasuredSimulator
-from agent.recalibrate_nstep import MeasuredScalingEnv
+from Simulator.measured_timing import MeasuredSimulator
+from agent.dqn_env import InferenceScalingEnv
 
 
 def curve(value=None):
@@ -40,7 +40,7 @@ def test_zero_to_six_targets_can_sleep_wake_and_return_to_zero():
                     intervals=[dict(start_seconds=0, end_seconds=5, camera_ids=[])])
     calibration = dict(service_time_mean_seconds=.1, service_time_std_seconds=0,
                        startup_mean_seconds=.1, startup_time_std_seconds=0, service_curve=curve(.1))
-    env = MeasuredScalingEnv([workload], calibration, initial_workers=0, min_workers=0,
+    env = InferenceScalingEnv([workload], calibration, initial_workers=0, min_workers=0,
                              max_workers=6, target_actions=True)
     env.reset(seed=1)
     assert env.action_space.n == 7

@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 12130
+
+Validation Summary
+On-time: 36.62 %
+On-time frames: 4442 / 12130
+Completed late: 141
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.69
+Total reward: -13550.5
+Average ready workers: 8.27
+Dropped (full/deadline): 1513 / 6034
+Scaling changes: 34
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_models_20261211/two_dqn_ramp_with_spikes_02

@@ -1,0 +1,14 @@
+Controller: ddpg Duration: 300 Frames: 8010
+
+Validation Summary
+On-time: 78.35 %
+On-time frames: 6276 / 8010
+Completed late: 52
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.17
+Total reward: 628.39
+Average ready workers: 5.9
+Dropped (full/deadline): 0 / 1682
+Scaling changes: 118
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_models_20261211/ddpg_ramp_with_spikes_01

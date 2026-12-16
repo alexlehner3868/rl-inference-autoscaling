@@ -1,0 +1,74 @@
+{
+  "plan": {
+    "methods": {
+      "fixed": [
+        "fixed",
+        null
+      ],
+      "queue": [
+        "queue",
+        null
+      ],
+      "predictive": [
+        "predictive",
+        null
+      ]
+    },
+    "models": {},
+    "settings": [
+      "--duration",
+      "0",
+      "--workers",
+      "7",
+      "--max-workers",
+      "10",
+      "--queue-size",
+      "50",
+      "--deadline",
+      "1",
+      "--request-timeout",
+      "4",
+      "--add-threshold",
+      "3",
+      "--remove-threshold",
+      "1",
+      "--patience",
+      "10",
+      "--forecast-window",
+      "5",
+      "--predictive-down-steps",
+      "5"
+    ],
+    "workloads": {
+      "flash_crowds_01.json": "088ef3dcfd5440a15e6b11f5f401feaf9882e45b795a0db48cf64a3b60d2f357",
+      "flash_crowds_02.json": "ef986cb9ba6cd009687e73537f9f517939219cfc60bf3ddab842f9482165980a",
+      "mass_dropoff_01.json": "0ea9d01026d890f0b4219abae27dd5856078f3ffd46f2d687f89e3d0309ebf54",
+      "mass_dropoff_02.json": "c21f215c17cdb236c2613aabffc26c5a16b39abb8849636ddd4f9bb7fbb3ef88",
+      "mixed_churn_01.json": "966eb8d8f98385e2df62d98513ec9debb51d58b3e683802223c617e77ab0b041",
+      "mixed_churn_02.json": "d10d49834e2221814a8cd5de62e16f0d7bb2bf7c6d878dba2f3c6102d0740d04",
+      "multi_burst_01.json": "6dc5d740a8b51cc5da0380fa3de14788c57a68069f0e6ecf1fe588649d9d3582",
+      "multi_burst_02.json": "ed9fbe68a9ca3d9ae6f421998b5be0e835c7fde0b787821f4daa61169a56d887",
+      "ramp_with_spikes_01.json": "a43afa7a7baf9c29fa97b91571837e413b8d19dc4273d37831192ac45073edcc",
+      "ramp_with_spikes_02.json": "b199c5ee0f02107f0191a1eb40dc15e440d1d3a31531e563398ca1cd03ea71a5"
+    },
+    "video_sha256": "391d9a32dad1d047cbb5538f180415386d81eee508db2d4cf64d538bc40874b8",
+    "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "live_runner_sha256": "693aeecf375a433716b202d3334447b021918eeaab2567f494169fa0be1e3b5c",
+    "service_sha256": "0e64bc1c281372771b84f19a1332072f1b1ca275b5978a6892d9471406651f36",
+    "batch_runner_sha256": "d9f4ec3580aba8416a36367d35f38c8dc5480c585fa31c6f0b1d0f08c2167d44",
+    "service_config_sha256": "86d8140aa0237ef78d309430af394a173d0459b85e7f63e479a1b0f9af4fd825",
+    "autoscaler_config_sha256": "1912970d4c96755731933e44c163dc8c0f2acc83d5dc6fbca1d43080bb52b89f",
+    "reward": "on_time - 2*failed_frames - worker_seconds - 0.25*scaling_changes",
+    "split": "test"
+  },
+  "started": "2026-12-11T12:14:10.589148",
+  "machine": "Linux-6.6.87.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "logical_cpus": 32,
+  "versions": {
+    "ray": "2.60.0",
+    "torch": "2.15.0",
+    "ultralytics": "8.4.216",
+    "stable-baselines3": "2.9.2"
+  },
+  "ppo_note": "Selected existing 10-worker PPO trained with cost 2; live evaluation uses cost 1."
+}

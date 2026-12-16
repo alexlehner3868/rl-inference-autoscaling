@@ -1,0 +1,14 @@
+Controller: predictive Duration: 300 Frames: 16620
+
+Validation Summary
+On-time: 17.32 %
+On-time frames: 2878 / 16620
+Completed late: 142
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 8.16
+Total reward: -27064.68
+Average ready workers: 7.6
+Dropped (full/deadline): 5355 / 8245
+Scaling changes: 41
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/predictive_mass_dropoff_02

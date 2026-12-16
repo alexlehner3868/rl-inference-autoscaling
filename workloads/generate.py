@@ -2,7 +2,6 @@ import json
 from pathlib import Path
 import random
 
-
 MAX_CAMERAS = 6
 CAMERA_FPS = 48.8 / MAX_CAMERAS
 DECISION_SECONDS = 1.0
@@ -16,7 +15,7 @@ def adjust_demand(counts, start, end, cameras):
     for step in range(start, min(end, len(counts))):
         counts[step] = cameras
 
-
+# Demand patterns are generated as a list of camera counts for each decision interval. 
 def multi_burst(rng, steps):
     counts = [rng.randint(0, 1)] * steps
     start = rng.randint(5, 12)
@@ -31,7 +30,7 @@ def multi_burst(rng, steps):
 
     return counts
 
-
+# Flash crowds are periods of high demand that occur in bursts, with a few cameras active at other times.
 def flash_crowds(rng, steps):
     counts = [rng.randint(0, 1)] * steps
     start = rng.randint(8, 15)
@@ -45,7 +44,7 @@ def flash_crowds(rng, steps):
 
     return counts
 
-
+# Ramp with spikes is a gradual increase and decrease in demand, with occasional spikes to maximum demand.
 def ramp_with_spikes(rng, steps):
     counts = []
     cameras, direction = 0, 1
@@ -66,7 +65,7 @@ def ramp_with_spikes(rng, steps):
 
     return counts
 
-
+# Mass dropoff is a period of high demand followed by a sudden drop to low demand, with a gradual increase back to high demand.
 def mass_dropoff(rng, steps):
     counts = []
 
@@ -80,7 +79,7 @@ def mass_dropoff(rng, steps):
 
     return counts[:steps]
 
-
+# Mixed churn is a random walk of camera counts, with occasional sudden changes to maximum or minimum demand.
 def mixed_churn(rng, steps):
     counts = []
     cameras = rng.randint(0, 2)
@@ -104,7 +103,7 @@ def mixed_churn(rng, steps):
 
 PATTERNS = {"multi_burst": multi_burst, "flash_crowds": flash_crowds, "ramp_with_spikes": ramp_with_spikes, "mass_dropoff": mass_dropoff, "mixed_churn": mixed_churn}
 
-
+# Generate a schedule of camera counts for each decision interval, with unique IDs for each camera session.
 def make_schedule(pattern, seed):
     rng = random.Random(seed)
     counts = PATTERNS[pattern](rng, round(DURATION_SECONDS / DECISION_SECONDS))

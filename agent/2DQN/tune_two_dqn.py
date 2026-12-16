@@ -1,27 +1,21 @@
-"""Compare worker costs and training budgets using a common validation reward."""
 
-from concurrent.futures import ProcessPoolExecutor, as_completed
 from contextlib import redirect_stdout
 from datetime import datetime
 import json
 from itertools import product
-from multiprocessing import get_context
 from statistics import mean, stdev
-
 import matplotlib
 import torch
 from stable_baselines3 import DQN
-
 from Simulator.predictive_baseline import write_csv
 from Simulator.Simulator_queue import SimulatorConfig, calculate_reward
 from agent.evaluate_dqn import evaluate_workload
 from agent.train_dqn import ROOT, load_calibration, load_workloads
 from .train_two_dqn import train_two_dqn
-
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-
+# settings for the sweep of training configurations to run
 WORKER_COSTS = (0.1, 0.5, 1.0, 2.0)
 STEPS_PER_NETWORK = (15000, 30000)
 SEEDS = (0, 1, 2, 3, 4)
@@ -29,11 +23,10 @@ NORMALIZE_OBSERVATION = True
 TARGET_ACTIONS = True
 SERVICE_NOISE_STD_MS = load_calibration()["service_time_std_seconds"] * 1000
 
-
+# function to summarize the results of evaluating a model on multiple workloads, returning a single summary row
 def summarize(settings, rows):
     arrived = sum(row["arrived"] for row in rows)
-    return {
-        **settings,
+    return {**settings,
         "on_time_percentage": 100 * sum(row["on_time"] for row in rows) / arrived,
         "worker_seconds": sum(row["worker_seconds"] for row in rows),
         "average_workers": sum(row["worker_seconds"] for row in rows) / sum(row["duration_seconds"] for row in rows),
@@ -43,10 +36,9 @@ def summarize(settings, rows):
         "late": sum(row["late"] for row in rows),
         "scaling_changes": sum(row["scaling_changes"] for row in rows),
         "peak_workers": max(row["peak_workers"] for row in rows),
-        "zero_demand_additions": sum(row["zero_demand_additions"] for row in rows),
-    }
+        "zero_demand_additions": sum(row["zero_demand_additions"] for row in rows)}
 
-
+# function to aggregate results across seeds
 def aggregate_seeds(summary):
     grouped = []
     metrics = ("on_time_percentage", "worker_seconds", "common_total_reward",
@@ -65,14 +57,12 @@ def aggregate_seeds(summary):
         grouped.append(result)
     return grouped
 
-
+# plot the results of the sweep of training configurations, showing mean and sample standard deviation across seeds
 def plot_results(output, grouped):
     fig, axes = plt.subplots(1, 3, figsize=(14, 4.8), layout="constrained")
-    metrics = (
-        ("on_time_percentage", "Frames completed on time (%)"),
+    metrics = (("on_time_percentage", "Frames completed on time (%)"),
         ("worker_seconds", "Allocated worker-seconds"),
-        ("common_total_reward", "Common total reward (worker cost 1.0)"),
-    )
+        ("common_total_reward", "Common total reward (worker cost 1.0)"))
     for ax, (metric, title) in zip(axes, metrics):
         for steps, marker in zip(STEPS_PER_NETWORK, ("o", "s")):
             rows = [row for row in grouped if row["steps_per_network"] == steps]
@@ -91,7 +81,7 @@ def plot_results(output, grouped):
 
 def run_configuration(task):
     output, steps, cost, seed = task
-    # Each process has its own random state, models, environments and replay buffers.
+    # Limit CPU threads used by this training run.
     torch.set_num_threads(1)
     name = f"cost_{cost:g}_steps_{steps}_seed_{seed}"
     model_path = output / "models" / f"{name}.zip"
@@ -127,8 +117,7 @@ def run_configuration(task):
 def main():
     output = ROOT / "results" / "two_dqn_tuning" / datetime.now().strftime("multiseed_%Y%m%d_%H%M%S_%f")
     output.mkdir(parents=True)
-    (output / "settings.json").write_text(json.dumps({
-        "worker_costs": WORKER_COSTS, "steps_per_network": STEPS_PER_NETWORK, "seeds": SEEDS,
+    (output / "settings.json").write_text(json.dumps({"worker_costs": WORKER_COSTS, "steps_per_network": STEPS_PER_NETWORK, "seeds": SEEDS,
         "evaluation_reward": {"on_time_reward": 1.0, "failed_frame_penalty": 2.0,
                               "worker_cost": 1.0, "scaling_penalty": 0.25},
         "training_split": "train", "evaluation_split": "validation", "max_workers": load_calibration()["worker_limits"]["max"],
@@ -140,22 +129,20 @@ def main():
     tasks = [(output, steps, cost, seed) for steps, cost, seed in product(STEPS_PER_NETWORK, WORKER_COSTS, SEEDS)]
     summary, per_workload = [], []
     print(f"Running {len(tasks)} experiments. Results: {output}", flush=True)
-    # Independent processes allow four models to train without sharing random state.
-    with ProcessPoolExecutor(max_workers=4, mp_context=get_context("spawn")) as pool:
-        futures = [pool.submit(run_configuration, task) for task in tasks]
-        for future in as_completed(futures):
-            result, rows = future.result()
-            summary.append(result)
-            per_workload.extend(rows)
-            summary.sort(key=lambda row: (row["steps_per_network"], row["worker_cost"], row["seed"]))
-            per_workload.sort(key=lambda row: (row["steps_per_network"], row["worker_cost"], row["seed"], row["workload"]))
-            write_csv(output / "summary.csv", summary)
-            write_csv(output / "per_workload.csv", per_workload)
-            write_csv(output / "seed_summary.csv", aggregate_seeds(summary))
-            print(f"{len(summary)}/{len(tasks)} cost {result['worker_cost']:g}, "
-                  f"steps {result['steps_per_network']}, seed {result['seed']}: "
-                  f"{result['on_time_percentage']:.2f}% on time, "
-                  f"peak {result['peak_workers']}, reward {result['common_total_reward']:,.2f}", flush=True)
+    # Finish each configuration before starting the next one.
+    for task in tasks:
+        result, rows = run_configuration(task)
+        summary.append(result)
+        per_workload.extend(rows)
+        summary.sort(key=lambda row: (row["steps_per_network"], row["worker_cost"], row["seed"]))
+        per_workload.sort(key=lambda row: (row["steps_per_network"], row["worker_cost"], row["seed"], row["workload"]))
+        write_csv(output / "summary.csv", summary)
+        write_csv(output / "per_workload.csv", per_workload)
+        write_csv(output / "seed_summary.csv", aggregate_seeds(summary))
+        print(f"{len(summary)}/{len(tasks)} cost {result['worker_cost']:g}, "
+              f"steps {result['steps_per_network']}, seed {result['seed']}: "
+              f"{result['on_time_percentage']:.2f}% on time, "
+              f"peak {result['peak_workers']}, reward {result['common_total_reward']:,.2f}", flush=True)
     plot_results(output, aggregate_seeds(summary))
     print(f"Saved results to {output}", flush=True)
 

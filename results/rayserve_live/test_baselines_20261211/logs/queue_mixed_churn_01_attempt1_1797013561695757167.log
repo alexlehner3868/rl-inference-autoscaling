@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 8560
+
+Validation Summary
+On-time: 84.74 %
+On-time frames: 7254 / 8560
+Completed late: 33
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.26
+Total reward: 1854.8
+Average ready workers: 8.81
+Dropped (full/deadline): 0 / 1273
+Scaling changes: 31
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/queue_mixed_churn_01

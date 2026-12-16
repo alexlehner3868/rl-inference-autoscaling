@@ -9,8 +9,8 @@ applications:
     max_ongoing_requests: 1
     max_queued_requests: 50
     autoscaling_config:
-      min_replicas: 7
-      initial_replicas: 7
+      min_replicas: 1
+      initial_replicas: 1
       max_replicas: 10
       target_ongoing_requests: 1
       upscale_delay_s: 0

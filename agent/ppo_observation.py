@@ -1,26 +1,19 @@
 from collections import deque
-
 import numpy as np
 from gymnasium import spaces
-
 from agent.dqn_env import InferenceScalingEnv
 from agent.observation import OBSERVATION_SCALE, normalize_observation
-
 PPO_SCALE = OBSERVATION_SCALE
-
 def normalize_ppo_observation(observation):
     return normalize_observation(observation)
 
 class NormalizedPPOEnv(InferenceScalingEnv):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, normalized_observation=True, **kwargs)
-
-
-
+        
 class TargetPPOEnv(NormalizedPPOEnv):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, target_actions=True, **kwargs)
-
 
 def add_demand_history(observation, past_demand, steps):
     history = np.zeros(steps, dtype=np.float32)
@@ -29,20 +22,14 @@ def add_demand_history(observation, past_demand, steps):
         history[-len(values):] = values / PPO_SCALE[2]
     return np.concatenate((observation, history)).astype(np.float32)
 
-
 class TargetPPOHistoryEnv(TargetPPOEnv):
     def __init__(self, *args, demand_history_steps=3, **kwargs):
-        if demand_history_steps < 1:
-            raise ValueError('demand_history_steps must be at least 1')
 
         self.demand_history_steps = demand_history_steps
         self.past_demand = deque(maxlen=demand_history_steps)
         super().__init__(*args, **kwargs)
-        self.observation_space = spaces.Box(
-            low=np.zeros(5 + demand_history_steps, dtype=np.float32),
-            high=np.full(5 + demand_history_steps, np.inf, dtype=np.float32),
-            dtype=np.float32,
-        )
+        self.observation_space = spaces.Box(low=np.zeros(5 + demand_history_steps, dtype=np.float32),
+            high=np.full(5 + demand_history_steps, np.inf, dtype=np.float32), dtype=np.float32)
 
     def reset(self, *, seed=None, options=None):
         self.past_demand.clear()

@@ -1,4 +1,4 @@
-"""One measured calibration and worker range shared by all new training runs."""
+# a Shared calibration file is used to ensure that the same environment parameters are used across different runs and agents. 
 import hashlib
 import json
 from pathlib import Path
@@ -6,10 +6,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CALIBRATION_FILE = ROOT / "results/calibration/simulator_parameters.json"
 
-
 def load_shared_calibration(path=CALIBRATION_FILE):
     return json.loads(Path(path).read_text())
-
 
 def environment_metadata(env):
     env = env.unwrapped

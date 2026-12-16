@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 16620
+
+Validation Summary
+On-time: 22.67 %
+On-time frames: 3767 / 16620
+Completed late: 188
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.44
+Total reward: -24779.71
+Average ready workers: 9.0
+Dropped (full/deadline): 5155 / 7510
+Scaling changes: 29
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/queue_mass_dropoff_02

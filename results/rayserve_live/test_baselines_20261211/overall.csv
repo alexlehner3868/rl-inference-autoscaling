@@ -1,0 +1,4 @@
+controller,completed_workloads,complete,on_time_percentage,total_reward,worker_seconds,dropped_frames,failed_requests,late_frames,scaling_changes
+fixed,10,True,35.54440083964589,-123302.0,21000.0,70015,0,609,0
+queue,10,True,45.03970064798759,-98275.29645048446,27106.546450484457,59272,0,948,315
+predictive,10,True,30.255544400839646,-141055.6006123609,21259.600612360897,75748,0,671,436

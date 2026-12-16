@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 15110
+
+Validation Summary
+On-time: 18.44 %
+On-time frames: 2786 / 15110
+Completed late: 116
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 6.9
+Total reward: -23959.0
+Average ready workers: 5.79
+Dropped (full/deadline): 6368 / 5840
+Scaling changes: 112
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_models_20261211/dqn_vanilla_mixed_churn_02

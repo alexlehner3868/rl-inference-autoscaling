@@ -1,0 +1,14 @@
+Controller: queue Duration: 300 Frames: 19260
+
+Validation Summary
+On-time: 7.0 %
+On-time frames: 1348 / 19260
+Completed late: 239
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 9.36
+Total reward: -37289.21
+Average ready workers: 9.07
+Dropped (full/deadline): 9154 / 8519
+Scaling changes: 19
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_baselines_20261211/queue_flash_crowds_02

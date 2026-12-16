@@ -16,7 +16,6 @@ def calculate_reward(on_time, failed, worker_seconds, scaling_changes, *,
     return (on_time_reward * on_time - failed_frame_penalty * failed
             - worker_cost * worker_seconds - scaling_penalty * scaling_changes)
 
-
 @dataclass(frozen=True)
 class SimulatorConfig:
     camera_fps: float = 10.0
@@ -44,27 +43,6 @@ class Simulator:
         self.random = random.Random(seed)
         self.startup_random = random.Random(f"{seed}:startup" if seed is not None else None)
 
-
-        if not (0 <= self.config.min_serving_workers <= self.config.initial_workers):
-            raise ValueError("Invalid worker limits")
-
-        if self.config.max_workers is not None and self.config.initial_workers > self.config.max_workers:
-            raise ValueError("Initial workers exceed worker limit")
-
-        if min(
-            self.config.camera_fps,
-            self.config.service_seconds,
-            self.config.startup_seconds,
-            self.config.deadline_seconds,
-            self.config.decision_seconds,
-            self.config.tick_seconds,
-            self.config.queue_capacity_frames) <= 0:
-
-            raise ValueError("Times, frame rate, and queue capacity must be positive")
-
-        if self.config.service_time_std_seconds < 0 or self.config.startup_time_std_seconds < 0:
-            raise ValueError("Service and startup time spreads must be nonnegative")
-
         def ticks(seconds):
             return max(1, round(seconds / self.config.tick_seconds))
 
@@ -77,19 +55,15 @@ class Simulator:
         self.startup_ticks = ticks(self.config.startup_seconds)
         self.deadline_ticks = ticks(self.config.deadline_seconds)
         self.decision_ticks = ticks(self.config.decision_seconds)
-
         self.tick = 0
         self.queue = deque()
         self.workers = [self._new_worker(ready_at=0) for _ in range(self.config.initial_workers)]
-
         self.arrived = 0
         self.on_time = 0
         self.late = 0
         self.dropped_deadline = 0
         self.dropped_full = 0
         self.worker_seconds = 0.0
-
-        # Stats for final simulator performance reporting
         self.history = []
         self.capacity_timeline = []
         self.latencies_seconds = []
@@ -129,7 +103,6 @@ class Simulator:
                 return False
             self.workers.append(self._new_worker(self.tick + self._sample_startup_ticks()))
             return True
-
         if action == "remove":
             # Do not cancel a starting worker or remove the last worker that can serve frames.
             serving = []
@@ -138,8 +111,6 @@ class Simulator:
                     serving.append(worker)
             if len(serving) <= self.min_serving_workers:
                 return False
-
-
             # Remove an idle worker first.
             idle_worker = None
 
@@ -156,11 +127,8 @@ class Simulator:
 
             return True
 
-        raise ValueError("Action must be 'add', 'hold', or 'remove'")
 
     def _scale_to_target(self, target):
-        if self.max_workers is None or not self.min_serving_workers <= target <= self.max_workers:
-            raise ValueError("Invalid target worker count")
 
         # Retiring workers are already scheduled to leave.
         current_target = sum(not w["retiring"] for w in self.workers)
@@ -184,16 +152,14 @@ class Simulator:
         self.action_counts["blocked"] += blocked
         if added == removed == blocked == 0:
             self.action_counts["hold"] += 1
-
         return added, removed, blocked
-
+    
     def _serving_workers(self):
         return sum(worker["ready_at"] <= self.tick and not worker["retiring"]
                    for worker in self.workers)
 
     def _advance_tick(self, camera_ids):
         now = self.tick
-
         # Finish frames whose processing ends now.
         for worker in self.workers[:]:
             if (worker["finish_at"] is not None and worker["finish_at"] <= now):
@@ -210,7 +176,6 @@ class Simulator:
 
                 worker["finish_at"] = None
                 worker["frame"] = None
-
                 if worker["retiring"]:
                     self.workers.remove(worker)
 
@@ -223,10 +188,8 @@ class Simulator:
         # Each active camera sends one frame every period seconds.
         if now % self.frame_period_ticks == 0:
             for camera_id in camera_ids:
-                camera = self.camera_stats.setdefault(camera_id, {
-                    "arrived": 0, "on_time": 0, "late": 0,
-                    "dropped_deadline": 0, "dropped_full": 0,
-                })
+                camera = self.camera_stats.setdefault(camera_id, {"arrived": 0, "on_time": 0, "late": 0,
+                    "dropped_deadline": 0, "dropped_full": 0})
                 self.arrived += 1
                 camera["arrived"] += 1
                 service_ticks = self._sample_service_ticks()
@@ -279,8 +242,7 @@ class Simulator:
 
         interval_seconds = self.decision_ticks * self.config.tick_seconds
         serving = self._serving_workers()
-        result = {
-            "interval_start_seconds": start_seconds,
+        result = {"interval_start_seconds": start_seconds,
             "time_seconds": self.tick * self.config.tick_seconds,
             "action": action,
             "action_applied": action_applied,
@@ -307,8 +269,6 @@ class Simulator:
 
     def save_results(self, output, controller="manual_example", workload="one_three_one_cameras"):
         """Save one summary, one row per decision, and a demand/capacity graph."""
-        if not self.history:
-            raise ValueError("Run at least one step before saving results")
         import numpy as np
         import matplotlib
         matplotlib.use("Agg")
@@ -319,25 +279,20 @@ class Simulator:
         final = self.history[-1]
         per_camera = {}
         for camera_id, counts in self.camera_stats.items():
-            per_camera[str(camera_id)] = {
-                **counts,
+            per_camera[str(camera_id)] = {**counts,
                 "on_time_percentage": 100 * counts["on_time"] / counts["arrived"],
                 "waiting": sum(frame[0] == camera_id for frame in self.queue),
                 "processing": sum(w["frame"] is not None and w["frame"][0] == camera_id
-                                  for w in self.workers),
-            }
+                                  for w in self.workers)}
         latencies = self.latencies_seconds
-        latency_stats = {
-            "count": len(latencies),
+        latency_stats = {"count": len(latencies),
             "mean": float(np.mean(latencies)) if latencies else None,
             "p50": float(np.percentile(latencies, 50)) if latencies else None,
             "p95": float(np.percentile(latencies, 95)) if latencies else None,
             "p99": float(np.percentile(latencies, 99)) if latencies else None,
-            "max": max(latencies) if latencies else None,
-        }
+            "max": max(latencies) if latencies else None}
         scaling_changes = self.action_counts["add"] + self.action_counts["remove"]
-        summary = {
-            "controller": controller, "workload": workload,
+        summary = {"controller": controller, "workload": workload,
             "total_reward": sum(row["reward"] for row in self.history) if "reward" in final else calculate_reward(
                 self.on_time, self.arrived - self.on_time,
                 self.worker_seconds, scaling_changes),
@@ -358,15 +313,7 @@ class Simulator:
             "action_counts": self.action_counts, "scaling_changes": scaling_changes,
             "scaling_changes_per_minute": scaling_changes * 60 / final["time_seconds"],
             "capacity_timeline": [{"time_seconds": t, "capacity_fps": rate}
-                                  for t, rate in self.capacity_timeline],
-            "notes": ["On-time percentage uses all arrived frames, including drops and unfinished work.",
-                      "Reward penalizes unfinished frames once at the cutoff, at the failed-frame rate.",
-                      "Latency statistics include completed frames only. No drain period is added.",
-                      "Service times use the configured Gaussian spread at arrival and are rounded to at least one tick.",
-                      "New workers use the configured Gaussian startup spread and are ready after at least one tick.",
-                      "Capacity uses ready, non-retiring workers and the tick-rounded mean service time.",
-                      "Starting workers consume worker-seconds but provide no serving capacity."],
-        }
+                                  for t, rate in self.capacity_timeline]}
         (output / "summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
         with (output / "history.csv").open("w", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=list(final))
@@ -394,23 +341,18 @@ class Simulator:
 
 if __name__ == "__main__":
 # Small example: demand rises to three cameras, then falls to one.
-    config = SimulatorConfig(
-        deadline_seconds=5.0,
+    config = SimulatorConfig(deadline_seconds=5.0,
         decision_seconds=2.0,
-        queue_capacity_frames=100,
-    )
+        queue_capacity_frames=100)
     sim = Simulator(config)
-
     for interval in range(10):
         cameras = range(3) if 3 <= interval < 7 else range(1)
-
         if interval in (3, 4):
             action = "add"
         elif interval in (7, 8):
             action = "remove"
         else:
             action = "hold"
-
         result = sim.step(action, cameras)
         print(result)
 

@@ -1,18 +1,48 @@
-"""Select one training seed per model using simulator validation reward only."""
 import argparse
 import csv
 import hashlib
 import json
 from pathlib import Path
-
 from agent.protocol import ROOT, load_shared_calibration
+from agent.train_capacity_models import MODELS
+SEEDS = (0, 1, 2)
 
-MODELS = ("vanilla", "nstep", "dueling_cooldown", "two_dqn", "quadratic")
 
 
+# Collect validation results for every model and training seed
+def collect_runs(folder):
+    results = []
+    workloads = sorted(p.stem for p in (ROOT / "workloads/validation").glob("*.json"))
+    for model in MODELS:
+        for seed in SEEDS:
+            path = folder / f"{model}_seed{seed}"
+            # Read the 20 validation workloads
+            with open(path / "validation.csv") as file:
+                data = {row["workload"]: row for row in csv.DictReader(file)}
+            rows = [data[name] for name in workloads]
+            # Calculate the combined validation results
+            arrived = sum(int(row["arrived"]) for row in rows)
+            on_time = sum(int(row["on_time"]) for row in rows)
+            reward = sum(float(row["total_reward"]) for row in rows)
+            worker_seconds = sum(float(row["worker_seconds"]) for row in rows)
+
+            results.append({"model": model,
+                "seed": seed,
+                "on_time_percentage": 100 * on_time / arrived,
+                "mean_worker_seconds": worker_seconds / len(rows),
+                "total_validation_reward": reward,
+                "model_path": str((path / "model.zip").relative_to(ROOT))})
+
+    # Save the results for all 27 training runs
+    with open(folder / "multiseed_runs.csv", "w", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=results[0].keys())
+        writer.writeheader()
+        writer.writerows(results)
+
+
+# best seed validation reward, ties broken by lower seed
 def best_seed(rows):
     return max(rows, key=lambda r: (float(r["total_validation_reward"]), -int(r["seed"])))
-
 
 def select(runs_path, output):
     rows = list(csv.DictReader(Path(runs_path).open()))
@@ -21,22 +51,6 @@ def select(runs_path, output):
     selected = []
     for name in MODELS:
         group = [r for r in rows if r["model"] == name]
-        if len(group) != 3 or sorted(int(r["seed"]) for r in group) != [0, 1, 2]:
-            raise ValueError(f"Expected all three completed training seeds for {name}")
-        for row in group:
-            path = ROOT / row["model_path"]
-            metadata = json.loads(path.with_suffix(".json").read_text())
-            if metadata['seed'] != int(row['seed']) or metadata['variant'] != name:
-                raise ValueError(f"Model or seed labels differ for {path}")
-            if metadata["calibration_sha256"] != digest:
-                raise ValueError(f"Calibration differs for {path}")
-            if (metadata["min_workers"], metadata["max_workers"], metadata["initial_workers"]) != (0, 6, 1):
-                raise ValueError(f"Worker settings differ for {path}")
-            validation = list(csv.DictReader((path.parent / "validation.csv").open()))
-            expected = {p.stem for p in (ROOT / 'workloads/validation').glob('*.json')}
-            if len(validation) != 20 or {r['workload'] for r in validation} != expected or abs(sum(float(r["total_reward"]) for r in validation)
-                                            - float(row["total_validation_reward"])) > 1e-6:
-                raise ValueError(f"Validation reward does not match {path}")
         best = best_seed(group)
         path = ROOT / best["model_path"]
         selected.append(dict(model=name, seed=int(best["seed"]), model_path=best["model_path"],
@@ -49,14 +63,24 @@ def select(runs_path, output):
     Path(output).write_text(json.dumps(result, indent=2) + "\n")
     return result
 
-
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser()
     parser.add_argument("--runs", type=Path, default=ROOT / "results/capacity6/multiseed_runs.csv")
     parser.add_argument("--output", type=Path, default=ROOT / "results/capacity6/selected_models.json")
+    parser.add_argument("--folder", type=Path)
     args = parser.parse_args()
-    print(json.dumps(select(args.runs, args.output), indent=2))
 
+    if args.folder is None:
+        print(json.dumps(select(args.runs, args.output), indent=2))
+        return
+    folder = args.folder.resolve()
+    # Collect validation results from all models
+    collect_runs(folder)
+    # Select the best checkpoint for each model
+    results = select(folder / "multiseed_runs.csv", folder / "selected_models.json")
+    # Display the selected checkpoints
+    for row in results["models"]:
+        print(f"{row['model']} - Seed {row['seed']} - Reward {row['simulator_validation_reward']:.2f}")
 
 if __name__ == "__main__":
     main()

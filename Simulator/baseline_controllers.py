@@ -1,6 +1,3 @@
-"""Queue controller shared by standalone runs and validation tuning."""
-
-
 class QueueThresholdController:
     def __init__(self, add_threshold=3, remove_threshold=1, scale_down_steps=10):
         self.add_threshold = add_threshold

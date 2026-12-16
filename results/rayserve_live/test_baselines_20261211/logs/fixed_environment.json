@@ -1,0 +1,31 @@
+{
+  "cpu_percent": 8.0,
+  "available_memory_bytes": 9019027456,
+  "busiest_processes": [
+    {
+      "pid": 418691,
+      "name": "MainThread",
+      "cpu_percent": 42.6
+    },
+    {
+      "pid": 214197,
+      "name": "ray::DashboardAgent",
+      "cpu_percent": 36.2
+    },
+    {
+      "pid": 213678,
+      "name": "ray-dashboard-EventHead-0",
+      "cpu_percent": 30.6
+    },
+    {
+      "pid": 418992,
+      "name": "pet",
+      "cpu_percent": 6.0
+    },
+    {
+      "pid": 214124,
+      "name": "python3",
+      "cpu_percent": 3.0
+    }
+  ]
+}

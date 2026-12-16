@@ -1,0 +1,12 @@
+Controller: dqn Duration: 300 Frames: 19260
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/jasba/ECERL/true/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 760, in <module>
+    main()
+  File "/home/jasba/ECERL/true/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 736, in main
+    summary, records, history, scaling = run_experiment(args, workload, images, model)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jasba/ECERL/true/rl-inference-autoscaling/Rayserve/live_autoscale.py", line 521, in run_experiment
+    time.sleep(0.01)
+KeyboardInterrupt

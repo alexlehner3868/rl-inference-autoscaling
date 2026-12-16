@@ -1,0 +1,14 @@
+Controller: dqn Duration: 300 Frames: 6700
+
+Validation Summary
+On-time: 84.48 %
+On-time frames: 5660 / 6700
+Completed late: 14
+Failed requests: 0
+Unfinished at cutoff: 0
+Average workers: 7.98
+Total reward: 1170.71
+Average ready workers: 7.18
+Dropped (full/deadline): 0 / 1026
+Scaling changes: 65
+Results saved in: /home/jasba/ECERL/true/rl-inference-autoscaling/results/rayserve_live/test_dueling_cooldown_20261211/dqn_dueling_cooldown_flash_crowds_01
